@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: Niet gevonden
 permalink: /404.html
+eleventyExcludeFromCollections: true
 ---
 <h1>Niet gevonden</h1>
-<p>Deze pagina bestaat niet (meer). Misschien staat wat je zoekt bij <a href="/stukken/">alle stukken</a>.</p>
+<p>{{ t.nietGevonden | safe }}</p>

@@ -94,6 +94,28 @@ betaallink: "https://…"
 
 `/portfolio/` (en `/en/portfolio/`) toont de sites en apps die ik heb gebouwd, in twee groepen: *Op het web* en *Eigen gereedschap*. Alles staat in `src/_data/portfolio.js`: per site de naam, eventueel een `url` (zonder url geen link, zoals bij apps achter een inlog), de techniek, en per taal de soort, een korte tekst en eventueel een `status`-label (*Demo*, *Nog niet online*). De volgorde in het bestand is de volgorde op de pagina. Onderaan staat het contactblok van de consultancy.
 
+## Over, colofon, privacy en voorwaarden
+
+- `/over/` (`/en/about/`): wie Aldus Lab schrijft, met een link naar pieter.regoort.me. Tekst in `src/over.md` en `src/en/over.md`.
+- `/colofon/`, `/privacy/` en `/voorwaarden/` (Engels: `/en/colophon/`, `/en/privacy/`, `/en/terms/`) halen naam, e-mail, KvK, btw en adres uit `src/_data/juridisch.js`. Lege velden verschijnen niet. **Vul KvK, btw en adres in zodra je verkoopt.**
+- De voorwaarden zijn een concept: alleen zichtbaar bij `npm start`, tot `voorwaardenKlaar: true` in `src/_data/juridisch.js`.
+- De privacyverklaring noemt veertien dagen serverlogs (de nginx op de server). De container houdt zelf geen logboek bij (`access_log off` in `docker/nginx.conf`). Het blok over de nieuwsbrief verschijnt vanzelf zodra de lijst-UUID is ingevuld.
+- Alle links staan in de voet van elke pagina.
+
+## Feed, sitemap en delen
+
+- **RSS:** `/feed.xml` en `/en/feed.xml` (Atom), met de twintig nieuwste stukken in volledige tekst.
+- **Zoekmachines:** `/sitemap.xml` en `/robots.txt` worden bij het bouwen gemaakt.
+- **Delen:** elke pagina heeft Open Graph-tags. De deelafbeelding is `src/og.png` (1200×630).
+
+## Beveiliging
+
+`docker/nginx.conf` stuurt HSTS, `nosniff`, `Referrer-Policy`, `Permissions-Policy` en een strikte Content-Security-Policy mee.
+
+- **Geen inline scripts of stijlen.** JavaScript staat in `src/js/`; een test controleert dat er geen inline scripts zijn.
+- **`add_header` niet in een `location`.** Zet je daar toch een `add_header`, dan vervallen de headers van de server; gebruik `expires` voor caching.
+- **Formulieren naar een ander domein:** voeg dat domein toe aan `form-action` in de CSP.
+
 ## Engelse versie
 
 De hele site bestaat ook in het Engels, onder `/en/`: homepage, stukken (`/en/articles/`), zoeken (`/en/search/`), consultancy (`/en/consulting/`), portfolio (`/en/portfolio/`), winkel (`/en/shop/`) en nieuwsbrief (`/en/newsletter/`). Rechtsboven in elke pagina staat een link naar dezelfde pagina in de andere taal; bestaat die nog niet, dan gaat de link naar de homepage.
@@ -134,6 +156,10 @@ src/
   _data/nieuwsbrief.js    adres van Listmonk, lijst-UUID, tekst bij het formulier
   _includes/partials/     aanmeldformulier, contactblok
   index.njk               homepage
+  over.md, colofon.md, privacy.md, voorwaarden.md   vaste pagina's (en in src/en/)
+  feed.njk, sitemap.njk, robots.njk                RSS, sitemap en robots.txt
+  js/zoeken.js            zoekbalk (Pagefind)
+  _data/juridisch.js      naam, KvK, btw, adres voor colofon, privacy en voorwaarden
   stukken.njk             overzicht van alle stukken
   zoeken.njk              zoekpagina (Pagefind)
   nieuwsbrief.njk         pagina om je aan te melden

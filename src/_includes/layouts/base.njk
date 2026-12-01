@@ -11,6 +11,22 @@
   <link rel="alternate" hreflang="{{ taal }}" href="{{ site.url }}{{ page.url }}">
   <link rel="alternate" hreflang="{{ t.andere.taal }}" href="{{ site.url }}{{ vertaling }}">
   {%- endif %}
+  <meta property="og:site_name" content="{{ site.titel }}">
+  <meta property="og:type" content="{{ ogType or 'website' }}">
+  <meta property="og:title" content="{{ title or site.titel }}">
+  <meta property="og:description" content="{{ samenvatting or site.ondertitel }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:locale" content="{{ t.locale | replace('-', '_') }}">
+  <meta property="og:image" content="{{ site.url }}/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.titel }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if ogType == 'article' %}
+  <meta name="author" content="{{ site.auteur }}">
+  <meta property="article:published_time" content="{{ page.date | isoDatum }}">
+  {%- endif %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.titel }}" href="{{ t.url.feed }}">
   <meta name="theme-color" content="#0d3793">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -35,6 +51,14 @@
     {{ content | safe }}
   </main>
   <footer class="voet">
+    <nav aria-label="{{ t.voetmenu }}">
+      <a href="{{ t.url.over }}">{{ t.over }}</a>
+      <a href="{{ t.url.colofon }}">{{ t.colofon }}</a>
+      <a href="{{ t.url.privacy }}">{{ t.privacy }}</a>
+      {% if juridisch.voorwaardenKlaar or eleventy.env.runMode != "build" %}<a href="{{ t.url.voorwaarden }}">{{ t.voorwaarden }}</a>{% endif %}
+      <a href="{{ t.url.feed }}">{{ t.rss }}</a>
+      <a href="{{ site.auteurUrl }}/{{ taal }}/">{{ site.auteurUrl | replace("https://", "") }}</a>
+    </nav>
     <p>{{ site.titel }} · {{ site.url | replace("https://", "") }}</p>
   </footer>
 </body>

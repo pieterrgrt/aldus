@@ -1,6 +1,6 @@
 ---
 title: De regelgevingsradar
-samenvatting: Het script waarmee ik elke week mijn nieuwsbrief voorbereid. Het leest je feeds en laat Claude samenvatten wat er veranderde, voor wie, en welke deadlines eraan komen.
+samenvatting: Het script waarmee ik elke week bijhoud wat er in regelgeving verandert. Het leest je feeds en laat Claude samenvatten wat er veranderde, voor wie, en welke deadlines eraan komen.
 prijs: "€ 49"
 soort: Download
 levering: Direct, als zip

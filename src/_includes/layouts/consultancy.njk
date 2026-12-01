@@ -50,4 +50,15 @@ layout: layouts/base.njk
 </section>
 {% endif %}
 
+{% if consultancy.achtergrond.punten.length %}
+<section aria-labelledby="achtergrond">
+  <h2 id="achtergrond" class="sectiekop">{{ consultancy.achtergrond.titel }}</h2>
+  <ul class="achtergrond">
+  {% for punt in consultancy.achtergrond.punten %}
+    <li>{{ punt | safe }}</li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 {% include "partials/contact.njk" %}

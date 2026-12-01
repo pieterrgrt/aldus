@@ -135,7 +135,17 @@ main { padding-block: calc(var(--ruimte) * 3) calc(var(--ruimte) * 2); }
   font-size: 0.75rem;
   font-weight: 500;
 }
-.voet p { border-top: 1px solid var(--lijn); padding-top: var(--ruimte); margin: 0; }
+.voet nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  border-top: 1px solid var(--lijn);
+  padding-top: var(--ruimte);
+  margin-bottom: 0.6rem;
+}
+.voet a { color: inherit; text-decoration: none; }
+.voet a:hover { color: var(--blauw); text-decoration: underline; }
+.voet p { margin: 0; }
 
 /* Koppen */
 h1, h2, h3 {
@@ -253,6 +263,7 @@ hr.footnotes-sep::after { content: none; }
 .lijst--compact time { flex-shrink: 0; font-variant-numeric: tabular-nums; }
 
 .intro { margin-bottom: calc(var(--ruimte) * 2); }
+.intro .wie { color: var(--inkt-zacht); max-width: 38rem; }
 .intro h1 { font-size: clamp(2.6rem, 1.8rem + 3.5vw, 3.8rem); }
 .terug { margin-top: calc(var(--ruimte) * 2); font-family: var(--sans); font-size: 0.8rem; font-weight: 600; }
 .terug a { text-decoration: none; color: var(--inkt-zacht); }

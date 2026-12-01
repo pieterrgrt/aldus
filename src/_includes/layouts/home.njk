@@ -4,6 +4,7 @@ layout: layouts/base.njk
 <section class="intro">
   <h1>{{ site.titel }}</h1>
   <p class="lead">{{ site.ondertitel }}</p>
+  {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
 </section>
 
 <section aria-labelledby="recent">
