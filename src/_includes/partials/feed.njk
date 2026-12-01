@@ -1,0 +1,26 @@
+{#- Atom-feed met de nieuwste stukken in één taal. Gebruikt door src/feed.njk en src/en/feed.njk. -#}
+{%- set stukken = collections["stukken_" + taal] | eerste(20) -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ taal }}">
+  <title>{{ site.titel }}</title>
+  <subtitle>{{ site.ondertitel }}</subtitle>
+  <link href="{{ site.url }}{{ page.url }}" rel="self"/>
+  <link href="{{ site.url }}{{ t.url.home }}"/>
+  <id>{{ site.url }}{{ t.url.home }}</id>
+  <updated>{{ (stukken[0].date if stukken.length else juridisch.bijgewerkt) | atomDatum }}</updated>
+  <author><name>{{ site.auteur }}</name><uri>{{ site.auteurUrl }}</uri></author>
+  <icon>{{ site.url }}/favicon-32.png</icon>
+  {%- for stuk in stukken %}
+  <entry>
+    <title>{{ stuk.data.title }}</title>
+    <link href="{{ site.url }}{{ stuk.url }}"/>
+    <id>{{ site.url }}{{ stuk.url }}</id>
+    <published>{{ stuk.date | atomDatum }}</published>
+    <updated>{{ stuk.date | atomDatum }}</updated>
+    {%- if stuk.data.samenvatting %}
+    <summary>{{ stuk.data.samenvatting }}</summary>
+    {%- endif %}
+    <content type="html">{{ stuk.content | absoluteLinks(site.url) }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

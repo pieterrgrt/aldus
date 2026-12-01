@@ -18,6 +18,8 @@ export default function (eleventyConfig) {
     [`${fontDir}/source-serif-4-latin-opsz-italic.woff2`]: "fonts/source-serif-4-italic.woff2",
   });
   eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/js");
+  eleventyConfig.addPassthroughCopy({ "src/og.png": "og.png" });
   eleventyConfig.addPassthroughCopy("src/merk");
   eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg", "src/favicon-32.png": "favicon-32.png", "src/apple-touch-icon.png": "apple-touch-icon.png" });
   // Voor de server: /health geeft 200 zolang de site gebouwd en online is.
@@ -29,13 +31,15 @@ export default function (eleventyConfig) {
   // Concepten zie je tijdens `npm start`, maar ze komen niet op de echte site (`npm run build`).
   // Het consultancy-gedeelte blijft offline tot `klaar: true` in src/_data/consultancy.js,
   // de nieuwsbriefpagina tot de lijst-UUID in src/_data/nieuwsbrief.js staat,
-  // de winkel tot `klaar: true` in src/_data/winkel.js.
+  // de winkel tot `klaar: true` in src/_data/winkel.js,
+  // de voorwaarden tot `voorwaardenKlaar: true` in src/_data/juridisch.js.
   eleventyConfig.addPreprocessor("concepten", "*", (data) => {
     if (process.env.ELEVENTY_RUN_MODE !== "build") return;
     if (data.concept) return false;
     if (data.onderdeel === "consultancy" && !data.consultancy.klaar) return false;
     if (data.onderdeel === "nieuwsbrief" && !inTaal(data.nieuwsbrief, data.taal).lijst) return false;
     if (data.onderdeel === "winkel" && !data.winkel.klaar) return false;
+    if (data.onderdeel === "voorwaarden" && !data.juridisch.voorwaardenKlaar) return false;
   });
 
   // Per taal: stukken_nl uit src/stukken/, stukken_en uit src/en/stukken/, enzovoort.
@@ -80,6 +84,13 @@ export default function (eleventyConfig) {
     }
     return [...groepen];
   });
+
+  // Relatieve links en afbeeldingen absoluut maken, voor de RSS-feed: href="/x" → href="https://alduslab.eu/x".
+  eleventyConfig.addFilter("absoluteLinks", (html, basis) =>
+    String(html).replace(/(\s(?:href|src))="\/(?!\/)/g, `$1="${basis}/`)
+  );
+  // Datum en tijd voor Atom: 2026-08-02T00:00:00Z.
+  eleventyConfig.addFilter("atomDatum", (d) => d.toISOString().replace(/\.\d{3}Z$/, "Z"));
 
   // Geschatte leestijd op basis van ca. 230 woorden per minuut.
   eleventyConfig.addFilter("leestijd", (html) => {

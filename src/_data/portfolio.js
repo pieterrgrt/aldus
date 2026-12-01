@@ -70,16 +70,16 @@ const groepen = [
         },
       },
       {
-        naam: "Aldus",
+        naam: "Aldus Lab",
         url: "https://alduslab.eu",
-        techniek: "Eleventy, Listmonk, Pagefind",
+        techniek: "Eleventy, Pagefind, nginx",
         nl: {
           soort: "Deze site",
-          tekst: "Stukken, een nieuwsbrief via een eigen Listmonk, zoeken, consultancy en een winkel, in het Nederlands en het Engels. Zonder trackers en zonder lettertypes van een ander.",
+          tekst: "Stukken, zoeken, een RSS-feed, consultancy en een winkel, in het Nederlands en het Engels. Zonder trackers en zonder lettertypes van een ander.",
         },
         en: {
           soort: "This site",
-          tekst: "Articles, a newsletter on a self-hosted Listmonk, search, consulting and a shop, in Dutch and English. No trackers and no fonts from anyone else.",
+          tekst: "Articles, search, an RSS feed, consulting and a shop, in Dutch and English. No trackers and no fonts from anyone else.",
         },
       },
     ],
@@ -147,11 +147,11 @@ const groepen = [
         techniek: "FastAPI, JMAP",
         nl: {
           soort: "E-mail",
-          tekst: "Een webmailclient in de stijl van Aldus, rechtstreeks op mijn eigen mailserver. Drie kolommen op de computer, één op de telefoon, sneltoetsen, en berichten in een afgeschermde omgeving.",
+          tekst: "Een webmailclient in de stijl van Aldus Lab, rechtstreeks op mijn eigen mailserver. Drie kolommen op de computer, één op de telefoon, sneltoetsen, en berichten in een afgeschermde omgeving.",
         },
         en: {
           soort: "Email",
-          tekst: "A webmail client in the style of Aldus, straight on my own mail server. Three columns on the computer, one on the phone, keyboard shortcuts, and messages in a sandbox.",
+          tekst: "A webmail client in the style of Aldus Lab, straight on my own mail server. Three columns on the computer, one on the phone, keyboard shortcuts, and messages in a sandbox.",
         },
       },
       {

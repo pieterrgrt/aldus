@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+---
+{#- Een gewone pagina met een kop en lopende tekst: over, colofon, privacy, voorwaarden. -#}
+<article class="artikel pagina">
+  <header>
+    <h1>{{ kop or title }}</h1>
+    {% if samenvatting %}<p class="lead">{{ samenvatting }}</p>{% endif %}
+  </header>
+  <div class="tekst">
+    {{ content | safe }}
+  </div>
+</article>

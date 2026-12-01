@@ -1,7 +1,7 @@
 ---
 title: The regulation radar
 slug: regulation-radar
-samenvatting: The script I use every week to prepare my newsletter. It reads your feeds and has Claude summarise what changed, for whom, and which deadlines are coming up.
+samenvatting: The script I use every week to keep track of what changes in regulation. It reads your feeds and has Claude summarise what changed, for whom, and which deadlines are coming up.
 prijs: "€ 49"
 soort: Download
 levering: Immediately, as a zip

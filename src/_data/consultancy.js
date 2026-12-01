@@ -43,9 +43,19 @@ export default {
   ],
   aanbodNoot: "Prijzen exclusief btw.",
 
+  // Achtergrond: waarom ik dit kan. Zolang er geen projecten online staan, is dit het bewijs.
+  achtergrond: {
+    titel: "Achtergrond",
+    punten: [
+      "DORA in de praktijk: bij Ariadnah Solutions (2025–26) hielp ik financiële dienstverleners te bepalen of en hoe de Digital Operational Resilience Act op hen van toepassing is.",
+      "Europees recht als vak: LL.M. Europees en rechtsvergelijkend recht aan de Humboldt-Universität zu Berlin, na een jaar Europees economisch en digitaal recht aan Paris-Panthéon-Assas.",
+      'Agents die ik zelf elke dag gebruik, op mijn eigen server: zie het <a href="/portfolio/">portfolio</a>.',
+    ],
+  },
+
   // Contact. Leeg e-mailadres = geen contactblok.
   contact: {
-    email: "regoortp@proton.me",
+    email: "pieter@regoort.me",
     tekst: "Een vraag of een idee? Stuur een mail met een paar zinnen over de situatie; ik antwoord binnen twee werkdagen.",
     onderwerp: "Vraag via alduslab.eu",
   },
@@ -87,6 +97,14 @@ export default {
       },
     ],
     aanbodNoot: "Prices exclude VAT.",
+    achtergrond: {
+      titel: "Background",
+      punten: [
+        "DORA in practice: at Ariadnah Solutions (2025–26) I helped financial-services firms establish whether and how the Digital Operational Resilience Act applies to them.",
+        "European law as a discipline: LL.M. in European and Comparative Law at Humboldt-Universität zu Berlin, after a year of European business and digital law at Paris-Panthéon-Assas.",
+        'Agents I use every day myself, on my own server: see the <a href="/en/portfolio/">portfolio</a>.',
+      ],
+    },
     contact: {
       tekst: "A question or an idea? Send an email with a few sentences about the situation; I reply within two working days.",
       onderwerp: "Question via alduslab.eu",
