@@ -1,10 +1,14 @@
 ---
 layout: layouts/base.njk
 ---
-<section class="intro">
-  <h1>{{ site.titel }}</h1>
-  <p class="lead">{{ site.ondertitel }}</p>
-  {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
+<section class="intro intro--kast">
+  <div class="intro-tekst">
+    <h1>{{ site.titel }}</h1>
+    <p class="lead">{{ site.ondertitel }}</p>
+    {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
+  </div>
+  {#- De letterkast (Hairline): versiering, getekend door /js/letterkast.js; zonder script blijft dit leeg. -#}
+  <div class="letterkast-plek" aria-hidden="true"><div class="letterkast" data-letterkast></div></div>
 </section>
 
 <section aria-labelledby="recent">
@@ -18,7 +22,8 @@ layout: layouts/base.njk
     </li>
   {% endfor %}
   </ol>
-  <p class="terug"><a href="{{ t.url.stukken }}">{{ t.alleStukken }} →</a></p>
+  <p class="terug"><a href="{{ t.url.stukken }}">{{ t.alleStukken }}</a></p>
 </section>
 
 {% include "partials/aanmelden.njk" %}
+<script type="module" src="/js/letterkast.js"></script>

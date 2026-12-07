@@ -12,7 +12,7 @@ layout: layouts/base.njk
   {% for product in collections["producten_" + taal] %}
     <li>
       <a href="{{ product.url }}">{{ product.data.title }}</a>{% if product.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
-      <p class="projectregel">{{ product.data.prijs }} · {{ product.data.soort }}</p>
+      <p class="projectregel"><span>{{ product.data.prijs }}</span><span>{{ product.data.soort }}</span></p>
       {% if product.data.samenvatting %}<p>{{ product.data.samenvatting }}</p>{% endif %}
     </li>
   {% endfor %}

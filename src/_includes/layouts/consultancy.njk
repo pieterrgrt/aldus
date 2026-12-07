@@ -42,7 +42,7 @@ layout: layouts/base.njk
   {% for project in projecten %}
     <li>
       <a href="{{ project.url }}">{{ project.data.title }}</a>{% if project.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
-      <p class="projectregel">{{ project.data.opdrachtgever }} · {{ project.data.periode }}</p>
+      <p class="projectregel"><span>{{ project.data.opdrachtgever }}</span><span>{{ project.data.periode }}</span></p>
       {% if project.data.samenvatting %}<p>{{ project.data.samenvatting }}</p>{% endif %}
     </li>
   {% endfor %}
