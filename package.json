@@ -21,9 +21,8 @@
   "homepage": "https://github.com/pieterrgrt/aldus#readme",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
-    "@fontsource-variable/bodoni-moda": "^5.3.1",
-    "@fontsource-variable/geist": "^5.3.1",
-    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource/spectral": "^5.3.1",
+    "@fontsource/zilla-slab": "^5.3.1",
     "markdown-it-footnote": "^4.0.0",
     "pagefind": "^1.5.2"
   },

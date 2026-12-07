@@ -13,15 +13,14 @@ const datumNotatie = Object.fromEntries(
 
 export default function (eleventyConfig) {
   // Lettertypes rechtstreeks uit het npm-pakket, zodat er niets van een CDN komt.
-  const fs = "node_modules/@fontsource-variable";
+  const fs = "node_modules/@fontsource";
   eleventyConfig.addPassthroughCopy({
-    [`${fs}/bodoni-moda/files/bodoni-moda-latin-opsz-normal.woff2`]: "fonts/bodoni-moda-latin.woff2",
-    [`${fs}/bodoni-moda/files/bodoni-moda-latin-ext-opsz-normal.woff2`]: "fonts/bodoni-moda-latin-ext.woff2",
-    [`${fs}/bodoni-moda/files/bodoni-moda-latin-opsz-italic.woff2`]: "fonts/bodoni-moda-latin-italic.woff2",
-    [`${fs}/geist/files/geist-latin-wght-normal.woff2`]: "fonts/geist-latin.woff2",
-    [`${fs}/geist/files/geist-latin-ext-wght-normal.woff2`]: "fonts/geist-latin-ext.woff2",
-    [`${fs}/geist/files/geist-latin-wght-italic.woff2`]: "fonts/geist-latin-italic.woff2",
-    [`${fs}/geist-mono/files/geist-mono-latin-wght-normal.woff2`]: "fonts/geist-mono-latin.woff2",
+    [`${fs}/zilla-slab/files/zilla-slab-latin-700-normal.woff2`]: "fonts/zilla-slab-latin-700.woff2",
+    [`${fs}/zilla-slab/files/zilla-slab-latin-ext-700-normal.woff2`]: "fonts/zilla-slab-latin-ext-700.woff2",
+    [`${fs}/spectral/files/spectral-latin-400-normal.woff2`]: "fonts/spectral-latin-400.woff2",
+    [`${fs}/spectral/files/spectral-latin-ext-400-normal.woff2`]: "fonts/spectral-latin-ext-400.woff2",
+    [`${fs}/spectral/files/spectral-latin-400-italic.woff2`]: "fonts/spectral-latin-400-italic.woff2",
+    [`${fs}/spectral/files/spectral-latin-500-normal.woff2`]: "fonts/spectral-latin-500.woff2",
   });
   // De letterkast op de homepage (Hairline): kern, gastheer en figuur samen in één module.
   eleventyConfig.on("eleventy.after", ({ dir }) => {
