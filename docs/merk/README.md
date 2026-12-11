@@ -8,6 +8,6 @@ De SVG's in `src/merk/` zijn daaruit nagetrokken: geen lettertype, maar de vorme
 - De letters staan bewust niet op één lijn: de **l** zweeft boven de basislijn van de **A**.
 - Kleur: `#0d3793` (gemeten). Rand: `#e5e5e5`, 1,5 eenheid.
 
-Het origineel is gezet in Helvetica (vet). Sinds december 2026 gebruikt de site Bodoni Moda voor koppen en Geist voor tekst en merknaam; het blauw van het beeldmerk is het enige accent (zie src/css/tokens.css). De A in de afbeelding is breder dan de gewone Helvetica Bold; mogelijk is die horizontaal opgerekt.
+Het origineel is gezet in Helvetica (vet). De site gebruikt Helvetica ook voor de uitgeschreven merknaam en de koppen. De A in de afbeelding is breder dan de gewone Helvetica Bold; mogelijk is die horizontaal opgerekt.
 
 Heb je het originele ontwerpbestand of lettertype nog, vervang de SVG's dan door een export daarvan.

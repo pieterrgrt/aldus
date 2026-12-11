@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ---
 <article class="artikel product" data-pagefind-body>
   <header>
-    <p class="sectiekop"><a href="{{ t.url.winkel }}">{{ winkel.titel }}</a>{% if concept %} <span class="label">{{ t.concept }}</span>{% endif %}</p>
+    <p class="sectiekop"><a href="{{ t.url.winkel }}">{{ winkel.titel }}</a>{% if concept %} · {{ t.concept }}{% endif %}</p>
     <h1>{{ title }}</h1>
     {% if samenvatting %}<p class="lead">{{ samenvatting }}</p>{% endif %}
     <dl class="feiten">
@@ -22,4 +22,4 @@ layout: layouts/base.njk
   {% include "partials/bestellen.njk" %}
   <p class="meta">{{ winkel.disclaimer }}</p>
 </section>
-<nav class="terug"><a href="{{ t.url.winkel }}">{{ t.alleProducten }}</a></nav>
+<nav class="terug"><a href="{{ t.url.winkel }}">← {{ t.alleProducten }}</a></nav>

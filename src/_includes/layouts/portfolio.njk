@@ -14,7 +14,7 @@ layout: layouts/base.njk
   {% for site in groep.sites %}
     <li>
       {% if site.url %}<a href="{{ site.url }}">{{ site.naam }}</a>{% else %}<span class="naam">{{ site.naam }}</span>{% endif %}{% if site.status %} <span class="label">{{ site.status }}</span>{% endif %}
-      <p class="projectregel">{% if site.url %}<span>{{ site.url | replace("https://", "") }}</span>{% endif %}<span>{{ site.soort }}</span></p>
+      <p class="projectregel">{% if site.url %}{{ site.url | replace("https://", "") }} · {% endif %}{{ site.soort }}</p>
       <p>{{ site.tekst }}</p>
       <p class="techniek">{{ site.techniek }}</p>
     </li>

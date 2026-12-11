@@ -1,4 +1,3 @@
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import markdownItFootnote from "markdown-it-footnote";
 import { inTaal } from "./lib/in-taal.js";
 import teksten from "./src/_data/teksten.js";
@@ -13,20 +12,10 @@ const datumNotatie = Object.fromEntries(
 
 export default function (eleventyConfig) {
   // Lettertypes rechtstreeks uit het npm-pakket, zodat er niets van een CDN komt.
-  const fs = "node_modules/@fontsource";
+  const fontDir = "node_modules/@fontsource-variable/source-serif-4/files";
   eleventyConfig.addPassthroughCopy({
-    [`${fs}/zilla-slab/files/zilla-slab-latin-700-normal.woff2`]: "fonts/zilla-slab-latin-700.woff2",
-    [`${fs}/zilla-slab/files/zilla-slab-latin-ext-700-normal.woff2`]: "fonts/zilla-slab-latin-ext-700.woff2",
-    [`${fs}/spectral/files/spectral-latin-400-normal.woff2`]: "fonts/spectral-latin-400.woff2",
-    [`${fs}/spectral/files/spectral-latin-ext-400-normal.woff2`]: "fonts/spectral-latin-ext-400.woff2",
-    [`${fs}/spectral/files/spectral-latin-400-italic.woff2`]: "fonts/spectral-latin-400-italic.woff2",
-    [`${fs}/spectral/files/spectral-latin-500-normal.woff2`]: "fonts/spectral-latin-500.woff2",
-  });
-  // De letterkast op de homepage (Hairline): kern, gastheer en figuur samen in één module.
-  eleventyConfig.on("eleventy.after", ({ dir }) => {
-    const delen = ["kernel.js", "host.js", "letterkast.js"].map((f) => readFileSync(`hairline/${f}`, "utf8"));
-    mkdirSync(`${dir.output}/js`, { recursive: true });
-    writeFileSync(`${dir.output}/js/letterkast.js`, delen.join("\n"));
+    [`${fontDir}/source-serif-4-latin-opsz-normal.woff2`]: "fonts/source-serif-4-normal.woff2",
+    [`${fontDir}/source-serif-4-latin-opsz-italic.woff2`]: "fonts/source-serif-4-italic.woff2",
   });
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/js");
