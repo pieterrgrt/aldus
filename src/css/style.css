@@ -284,6 +284,39 @@ img { max-width: 100%; height: auto; }
   .held .wie { margin-left: calc((100% + var(--goot)) * 4 / 12); }
 }
 
+/* "Aldus" + wiel (js/wiel.js). Smal scherm: het wiel op een eigen regel, zodat
+   de kop niet verspringt als een woord langer wordt. */
+.held h1.aldus { max-width: none; }
+.aldus .vast, .aldus .wiel { white-space: nowrap; }
+.aldus .wiel.draait {
+  display: inline-block;
+  position: relative;
+  height: 1lh;
+  vertical-align: top;
+  transition: width 0.45s var(--zacht);
+}
+.aldus .rol {
+  position: absolute;
+  inset: -0.42lh -0.1em;
+  overflow: hidden;
+  perspective: 3em;
+  -webkit-mask-image: linear-gradient(transparent, #000 34%, #000 66%, transparent);
+  mask-image: linear-gradient(transparent, #000 34%, #000 66%, transparent);
+}
+.aldus .regel {
+  position: absolute;
+  top: 0.42lh;
+  left: 0.1em;
+  white-space: nowrap;
+  transform-origin: 50% 50%;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+.aldus .maat { position: absolute; visibility: hidden; white-space: nowrap; }
+@media (max-width: 47.99rem) {
+  .aldus .vast { display: block; margin-bottom: 0.12em; }
+}
+
 /* Paginaopening op de overige pagina's */
 .intro h1 { font-size: var(--display); letter-spacing: -0.045em; line-height: 0.98; max-width: 14ch; }
 .intro .lead { max-width: 36ch; }

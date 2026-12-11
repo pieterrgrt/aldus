@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 ---
 <section class="held">
-  <h1><span class="verborgen">{{ site.titel }}: </span>{{ site.ondertitel }}</h1>
+  <h1 class="aldus"><span class="verborgen">{{ site.titel }}: </span><span class="vast">Aldus</span> <span class="wiel" data-woorden='{{ site.wiel | dump }}'>{{ site.wiel | last }}.</span></h1>
   {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
 </section>
 
