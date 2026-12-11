@@ -1,7 +1,8 @@
 {#- Aanmeldformulier voor de nieuwsbrief. Stuurt rechtstreeks naar Listmonk; Listmonk
-    stuurt daarna een bevestigingsmail (double opt-in) en toont zelf de bedankpagina. -#}
+    stuurt daarna een bevestigingsmail (double opt-in) en toont zelf de bedankpagina.
+    Met `alsBlok` staat de titel links in het raster (homepage). -#}
 {% if nieuwsbrief.lijst or eleventy.env.runMode != "build" %}
-<section class="aanmelden" aria-labelledby="aanmelden-kop">
+<section class="aanmelden{% if alsBlok %} blok{% endif %}" aria-labelledby="aanmelden-kop">
   <h2 id="aanmelden-kop" class="sectiekop">{{ nieuwsbrief.titel }}</h2>
   {% if not zonderTekst %}<p>{{ nieuwsbrief.tekst }}</p>{% endif %}
   {% if not nieuwsbrief.lijst %}<p class="meta"><span class="label">{{ t.concept }}</span> Vul de lijst-UUID in bij <code>src/_data/nieuwsbrief.js</code>; tot dan werkt dit formulier niet.</p>{% endif %}

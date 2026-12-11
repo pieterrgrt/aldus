@@ -33,6 +33,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/verschijn.js" defer></script>
 </head>
 <body>
   <header class="kop">
@@ -60,6 +61,7 @@
       <a href="{{ site.auteurUrl }}/{{ taal }}/">{{ site.auteurUrl | replace("https://", "") }}</a>
     </nav>
     <p>{{ site.titel }} · {{ site.url | replace("https://", "") }}</p>
+    <span class="woordmerk" aria-hidden="true">{{ site.titel }}</span>
   </footer>
 </body>
 </html>
