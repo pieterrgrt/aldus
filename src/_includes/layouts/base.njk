@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title %}{{ title }} | {% endif %}{{ site.titel }}</title>
+  <title>{% if title %}{{ title }} — {% endif %}{{ site.titel }}</title>
   <meta name="description" content="{{ samenvatting or site.ondertitel }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   {%- if vertaling %}
@@ -31,8 +31,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -60,7 +59,7 @@
       <a href="{{ t.url.feed }}">{{ t.rss }}</a>
       <a href="{{ site.auteurUrl }}/{{ taal }}/">{{ site.auteurUrl | replace("https://", "") }}</a>
     </nav>
-    <p class="colofonregel"><span>{{ site.titel }}</span><span>{{ site.url | replace("https://", "") }}</span></p>
+    <p>{{ site.titel }} · {{ site.url | replace("https://", "") }}</p>
   </footer>
 </body>
 </html>
