@@ -6,13 +6,13 @@ layout: layouts/base.njk
   <p class="lead">{{ winkel.intro }}</p>
 </section>
 
-<section aria-labelledby="producten">
+<section class="blok" aria-labelledby="producten">
   <h2 id="producten" class="sectiekop">{{ t.producten }}</h2>
-  <ol class="lijst producten">
+  <ol class="rijen producten">
   {% for product in collections["producten_" + taal] %}
     <li>
-      <a href="{{ product.url }}">{{ product.data.title }}</a>{% if product.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
-      <p class="projectregel">{{ product.data.prijs }} · {{ product.data.soort }}</p>
+      <a class="naam" href="{{ product.url }}">{{ product.data.title }}</a>{% if product.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
+      <p class="regel">{{ product.data.prijs }} · {{ product.data.soort }}</p>
       {% if product.data.samenvatting %}<p>{{ product.data.samenvatting }}</p>{% endif %}
     </li>
   {% endfor %}

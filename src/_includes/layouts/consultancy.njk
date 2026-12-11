@@ -6,20 +6,22 @@ layout: layouts/base.njk
   <p class="lead">{{ consultancy.intro }}</p>
 </section>
 
-<section aria-labelledby="werk">
+<section class="blok" aria-labelledby="werk">
   <h2 id="werk" class="sectiekop">{{ t.watIkDoe }}</h2>
   <ol class="werk">
   {% for soort in consultancy.werk %}
     <li>
-      <h3>{{ soort.titel }}</h3>
-      <p>{{ soort.tekst }}</p>
+      <div>
+        <h3>{{ soort.titel }}</h3>
+        <p>{{ soort.tekst }}</p>
+      </div>
     </li>
   {% endfor %}
   </ol>
 </section>
 
 {% if consultancy.aanbod.length %}
-<section aria-labelledby="aanbod">
+<section class="blok" aria-labelledby="aanbod">
   <h2 id="aanbod" class="sectiekop">{{ t.aanbod }}</h2>
   <ul class="aanbod">
   {% for product in consultancy.aanbod %}
@@ -36,13 +38,13 @@ layout: layouts/base.njk
 
 {% set projecten = collections["projecten_" + taal] %}
 {% if projecten.length %}
-<section aria-labelledby="projecten">
+<section class="blok" aria-labelledby="projecten">
   <h2 id="projecten" class="sectiekop">{{ t.projecten }}</h2>
-  <ol class="lijst projecten">
+  <ol class="rijen projecten">
   {% for project in projecten %}
     <li>
-      <a href="{{ project.url }}">{{ project.data.title }}</a>{% if project.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
-      <p class="projectregel">{{ project.data.opdrachtgever }} · {{ project.data.periode }}</p>
+      <a class="naam" href="{{ project.url }}">{{ project.data.title }}</a>{% if project.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
+      <p class="regel">{{ project.data.opdrachtgever }} · {{ project.data.periode }}</p>
       {% if project.data.samenvatting %}<p>{{ project.data.samenvatting }}</p>{% endif %}
     </li>
   {% endfor %}
@@ -51,7 +53,7 @@ layout: layouts/base.njk
 {% endif %}
 
 {% if consultancy.achtergrond.punten.length %}
-<section aria-labelledby="achtergrond">
+<section class="blok" aria-labelledby="achtergrond">
   <h2 id="achtergrond" class="sectiekop">{{ consultancy.achtergrond.titel }}</h2>
   <ul class="achtergrond">
   {% for punt in consultancy.achtergrond.punten %}

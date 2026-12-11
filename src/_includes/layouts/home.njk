@@ -1,24 +1,42 @@
 ---
 layout: layouts/base.njk
 ---
-<section class="intro">
-  <h1>{{ site.titel }}</h1>
-  <p class="lead">{{ site.ondertitel }}</p>
+<section class="held">
+  <h1><span class="verborgen">{{ site.titel }}: </span>{{ site.ondertitel }}</h1>
   {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
 </section>
 
-<section aria-labelledby="recent">
+<section class="blok" aria-labelledby="recent">
   <h2 id="recent" class="sectiekop">{{ t.recent }}</h2>
-  <ol class="lijst">
+  <ol class="rijen">
   {% for stuk in collections["stukken_" + taal] | eerste(5) %}
     <li>
-      <a href="{{ stuk.url }}">{{ stuk.data.title }}</a>
+      <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>
       {% if stuk.data.samenvatting %}<p>{{ stuk.data.samenvatting }}</p>{% endif %}
       <time datetime="{{ stuk.date | isoDatum }}">{{ stuk.date | datum(taal) }}</time>
     </li>
   {% endfor %}
   </ol>
-  <p class="terug"><a href="{{ t.url.stukken }}">{{ t.alleStukken }} →</a></p>
+  <p class="verder"><a href="{{ t.url.stukken }}">{{ t.alleStukken }} →</a></p>
 </section>
 
+{% if consultancy.klaar or eleventy.env.runMode != "build" %}
+<section class="blok" aria-labelledby="consultancy">
+  <h2 id="consultancy" class="sectiekop"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }}</a></h2>
+  <p class="lead">{{ consultancy.intro }}</p>
+  <ol class="werk">
+  {% for soort in consultancy.werk %}
+    <li>
+      <div>
+        <h3>{{ soort.titel }}</h3>
+        <p>{{ soort.tekst }}</p>
+      </div>
+    </li>
+  {% endfor %}
+  </ol>
+  <p class="verder"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }} →</a></p>
+</section>
+{% endif %}
+
+{% set alsBlok = true %}
 {% include "partials/aanmelden.njk" %}
