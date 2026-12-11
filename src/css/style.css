@@ -297,9 +297,11 @@ img { max-width: 100%; height: auto; }
 }
 .aldus .rol {
   position: absolute;
-  inset: -0.42lh -0.1em;
-  overflow: hidden;
+  /* naar rechts ruim breder dan het woord, zodat langere buurwoorden niet worden afgesneden */
+  inset: -0.42lh -12em -0.42lh -0.1em;
+  pointer-events: none;
   perspective: 3em;
+  perspective-origin: 2.5em 50%;
   -webkit-mask-image: linear-gradient(transparent, #000 34%, #000 66%, transparent);
   mask-image: linear-gradient(transparent, #000 34%, #000 66%, transparent);
 }
@@ -312,9 +314,14 @@ img { max-width: 100%; height: auto; }
   backface-visibility: hidden;
   will-change: transform, opacity;
 }
+.aldus .wiel.stil .regel { transition: opacity 0.6s var(--zacht); }
+.aldus .wiel.stil .regel:not(.midden) { opacity: 0 !important; }
 .aldus .maat { position: absolute; visibility: hidden; white-space: nowrap; }
 @media (max-width: 47.99rem) {
   .aldus .vast { display: block; margin-bottom: 0.12em; }
+  .aldus .vast.wiel.draait { display: block; }
+  .aldus .rol { inset: -0.3lh -12em -0.3lh -0.1em; }
+  .aldus .regel { top: 0.3lh; }
 }
 
 /* Paginaopening op de overige pagina's */
