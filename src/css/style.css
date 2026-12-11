@@ -510,9 +510,6 @@ hr.footnotes-sep::after { content: none; }
   white-space: nowrap;
 }
 
-/* ── Portfolio ─────────────────────────────────────────────────────── */
-.portfolio .techniek { font-family: var(--sans); font-size: var(--klein); color: var(--inkt-zacht); }
-
 /* ── Zoeken (Pagefind) ─────────────────────────────────────────────── */
 .zoeken {
   --pagefind-ui-scale: 0.9;

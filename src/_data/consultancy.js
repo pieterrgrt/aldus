@@ -49,7 +49,7 @@ export default {
     punten: [
       "DORA in de praktijk: bij Ariadnah Solutions (2025–26) hielp ik financiële dienstverleners te bepalen of en hoe de Digital Operational Resilience Act op hen van toepassing is.",
       "Europees recht als vak: LL.M. Europees en rechtsvergelijkend recht aan de Humboldt-Universität zu Berlin, na een jaar Europees economisch en digitaal recht aan Paris-Panthéon-Assas.",
-      'Agents die ik zelf elke dag gebruik, op mijn eigen server: zie het <a href="/portfolio/">portfolio</a>.',
+      'Agents die ik zelf elke dag gebruik, op mijn eigen server: zie wat ik bouwde op <a href="https://pieter.regoort.me/nl/#agents">pieter.regoort.me</a>.',
     ],
   },
 
@@ -102,7 +102,7 @@ export default {
       punten: [
         "DORA in practice: at Ariadnah Solutions (2025–26) I helped financial-services firms establish whether and how the Digital Operational Resilience Act applies to them.",
         "European law as a discipline: LL.M. in European and Comparative Law at Humboldt-Universität zu Berlin, after a year of European business and digital law at Paris-Panthéon-Assas.",
-        'Agents I use every day myself, on my own server: see the <a href="/en/portfolio/">portfolio</a>.',
+        'Agents I use every day myself, on my own server: see what I built at <a href="https://pieter.regoort.me/en/#agents">pieter.regoort.me</a>.',
       ],
     },
     contact: {
