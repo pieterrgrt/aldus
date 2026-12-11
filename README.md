@@ -46,7 +46,7 @@ citaten met `>`, en voetnoten.[^1]
 De bestandsnaam wordt het adres: `mijn-stuk.md` → `/stukken/mijn-stuk/`.
 Het stuk verschijnt vanzelf op de homepage (vijf nieuwste) en in *Alle stukken* (per jaar).
 
-## Consultancy en portfolio
+## Consultancy
 
 Het consultancy-gedeelte staat op `/consultancy/`: een korte introductie, de drie soorten werk, je projecten (zoals de Yakiniku-casus) en een contactblok. Introductie, soorten werk, aanbod en contact-e-mail staan in `src/_data/consultancy.js`; het contactblok staat ook onder elk project. Elk project is een Markdown-bestand in `src/consultancy/`:
 
@@ -92,7 +92,7 @@ betaallink: "https://…"
 
 ## Portfolio
 
-`/portfolio/` (en `/en/portfolio/`) toont de sites en apps die ik heb gebouwd, in twee groepen: *Op het web* en *Eigen gereedschap*. Alles staat in `src/_data/portfolio.js`: per site de naam, eventueel een `url` (zonder url geen link, zoals bij apps achter een inlog), de techniek, en per taal de soort, een korte tekst en eventueel een `status`-label (*Demo*, *Nog niet online*). De volgorde in het bestand is de volgorde op de pagina. Onderaan staat het contactblok van de consultancy.
+Het portfolio (sites en apps) staat sinds 11-12-2026 op pieter.regoort.me, onder *hulp met agents* (`~/repos/portfolio/projecten.py`). `/portfolio/` en `/en/portfolio/` sturen daar met een 301 naartoe (`docker/nginx.conf`).
 
 ## Over, colofon, privacy en voorwaarden
 
@@ -118,7 +118,7 @@ betaallink: "https://…"
 
 ## Engelse versie
 
-De hele site bestaat ook in het Engels, onder `/en/`: homepage, stukken (`/en/articles/`), zoeken (`/en/search/`), consultancy (`/en/consulting/`), portfolio (`/en/portfolio/`), winkel (`/en/shop/`) en nieuwsbrief (`/en/newsletter/`). Rechtsboven in elke pagina staat een link naar dezelfde pagina in de andere taal; bestaat die nog niet, dan gaat de link naar de homepage.
+De hele site bestaat ook in het Engels, onder `/en/`: homepage, stukken (`/en/articles/`), zoeken (`/en/search/`), consultancy (`/en/consulting/`), winkel (`/en/shop/`) en nieuwsbrief (`/en/newsletter/`). Rechtsboven in elke pagina staat een link naar dezelfde pagina in de andere taal; bestaat die nog niet, dan gaat de link naar de homepage.
 
 - **Een stuk vertalen.** Zet de vertaling in `src/en/stukken/` met **dezelfde bestandsnaam** als het Nederlandse stuk; zo weet de site welke twee bij elkaar horen. Het Engelse adres kies je met `slug`:
 
@@ -152,7 +152,6 @@ src/
   winkel/*.md             de producten in de winkel
   _data/consultancy.js    introductie, soorten werk, contact, aan/uit
   _data/winkel.js         introductie winkel, bestel-e-mail, disclaimer, aan/uit
-  _data/portfolio.js      de sites en apps op /portfolio/
   _data/nieuwsbrief.js    adres van Listmonk, lijst-UUID, tekst bij het formulier
   _includes/partials/     aanmeldformulier, contactblok
   index.njk               homepage
