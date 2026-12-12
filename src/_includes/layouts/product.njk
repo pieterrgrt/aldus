@@ -18,7 +18,7 @@ layout: layouts/base.njk
   </div>
 </article>
 <section class="contact bestellen" aria-label="{{ t.bestellen }}">
-  {% set product = { title: title, prijs: prijs, betaallink: betaallink } %}
+  {% set product = { title: title, prijs: prijs, betaallink: betaallink, wachtlijst: wachtlijst } %}
   {% include "partials/bestellen.njk" %}
   <p class="meta">{{ winkel.disclaimer }}</p>
 </section>

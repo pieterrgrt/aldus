@@ -9,7 +9,9 @@ export default {
   // Wie geen betaallink heeft, krijgt een knop om per mail te bestellen.
   email: "pieter@regoort.me",
   onderwerp: "Bestelling via alduslab.eu",
+  // Onderwerp van de mail voor producten met `wachtlijst: true`.
+  wachtlijstOnderwerp: "Wachtlijst via alduslab.eu",
 
   // Staat onder elk product en onder de winkel. Laat dit staan: Claude is een merk van Anthropic.
-  disclaimer: "Aldus Lab is een zelfstandige site en niet verbonden aan Anthropic. Claude is een merk van Anthropic. Je hebt voor deze producten je eigen Claude-account of API-sleutel nodig.",
+  disclaimer: "Aldus Lab is een zelfstandige site en niet verbonden aan Anthropic. Claude is een merk van Anthropic. Voor de producten die met Claude werken, heb je je eigen Claude-account of API-sleutel nodig.",
 };

@@ -36,6 +36,30 @@ export default {
       titel: "Agent met papieren",
       tekst: "Scan, regelcheck en pilot samen, met een dossier waarin staat wat de agent doet en op welke regels dat steunt.",
     },
+    {
+      titel: "AI-register",
+      tekst: "Een ingevuld register van de AI-systemen in je organisatie. Per systeem staan erin: de risicoklasse onder de AI Act, de plichten die nu gelden (met datum) en wie verantwoordelijk is. Je houdt het daarna zelf bij.",
+    },
+    {
+      titel: "AI Act- en DORA-check",
+      tekst: "Voor kleine financiële partijen. Welke systemen vallen onder bijlage III van de AI Act, wat eisen DORA en de AVG nu al, en wat moet er klaar zijn vóór 2 december 2027?",
+    },
+    {
+      titel: "Aanbestedingscheck soevereine cloud",
+      tekst: "Voor aanbestedende diensten: een checklist en een conceptclausule voor clouddiensten. Welk SEAL-niveau, met welk bewijs, wat gebeurt er bij een buitenlands bevel, en wie beheert de sleutels?",
+    },
+    {
+      titel: "Minder afhankelijk",
+      tekst: "Per soort gegevens zoeken we uit waar ze nu staan en welke stap past: andere instellingen, een Europese aanbieder of een eigen server. Bij elke stap staat een inschatting van tijd en kosten.",
+    },
+    {
+      titel: "Eigen AI-werkomgeving",
+      tekst: "Voor een zelfstandige of klein kantoor zet ik een AI-werkomgeving op een server in de EU op, met het geheugen in gewone bestanden, een agent en koppelingen met agenda en mail. Onderhoud daarna in overleg.",
+    },
+    {
+      titel: "Workshop AI Act",
+      tekst: "Een halve dag met je team: wat geldt er sinds 2 augustus 2026, wat is uitgesteld, en wat betekent dat voor de systemen die jullie gebruiken?",
+    },
   ],
   aanbodNoot: "Omvang en prijs spreek ik per opdracht af met de organisatie.",
 

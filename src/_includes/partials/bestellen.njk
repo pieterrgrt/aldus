@@ -1,6 +1,11 @@
 {#- Bestelknop voor één product: de betaallink (Mollie, Stripe, Gumroad) als die er is,
     anders een mail. Verwacht de variabele `product` met title, prijs en betaallink. -#}
-{% if product.betaallink %}
+{#- Een product dat er nog niet is, heeft `wachtlijst`: een adres (eigen wachtlijst) of `true` (per mail). -#}
+{% if product.wachtlijst and (product.wachtlijst | string).startsWith("http") %}
+<a class="knop" href="{{ product.wachtlijst }}">{{ t.wachtlijst }}</a>
+{% elif product.wachtlijst and winkel.email %}
+<a class="knop" href="mailto:{{ winkel.email }}?subject={{ (winkel.wachtlijstOnderwerp + ': ' + product.title) | urlencode }}">{{ t.wachtlijst }}</a>
+{% elif product.betaallink %}
 <a class="knop" href="{{ product.betaallink }}">{{ t.bestellen }}{% if product.prijs %} · {{ product.prijs }}{% endif %}</a>
 {% elif winkel.email %}
 <a class="knop" href="mailto:{{ winkel.email }}?subject={{ (winkel.onderwerp + ': ' + product.title) | urlencode }}">{{ t.bestellenPerMail }}{% if product.prijs %} · {{ product.prijs }}{% endif %}</a>
