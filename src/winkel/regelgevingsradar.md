@@ -13,15 +13,15 @@ Wie regelgeving volgt, leest elke week tientallen berichten van de Autoriteit Pe
 
 ## Wat je krijgt
 
-- **Het script** (Node.js), dat de artikelen uit je [Miniflux](https://miniflux.app)-feeds ophaalt en naar de Claude-API stuurt.
-- **De instructies** die ik zelf gebruik: wat er gebeurde, voor wie het gevolgen heeft, invalshoeken om over te schrijven en deadlines om in de gaten te houden. Je past ze aan in één tekstbestand.
-- **Een lijst Nederlandse en Europese feeds** over regelgeving, om mee te beginnen.
-- **Een stappenplan** om het elke week vanzelf te laten draaien, op je laptop of een eigen server.
+- Het script (Node.js), dat de artikelen uit je [Miniflux](https://miniflux.app)-feeds ophaalt en naar de Claude-API stuurt.
+- De instructies die ik zelf gebruik: wat er gebeurde, voor wie het gevolgen heeft, invalshoeken om over te schrijven en deadlines om in de gaten te houden. Je past ze aan in één tekstbestand.
+- Een lijst Nederlandse en Europese feeds over regelgeving, om mee te beginnen.
+- Een stappenplan om het elke week vanzelf te laten draaien, op je laptop of een eigen server.
 
 ## Wat het kost om te draaien
 
 Je gebruikt je eigen API-sleutel van Anthropic. Eén radar kost ruwweg een paar tientallen centen, afhankelijk van het aantal artikelen. Zet een bestedingslimiet op je sleutel, dan weet je zeker waar je aan toe bent.
 
-## Wat het niet is
+## Beperkingen
 
-Een startpunt, geen juridisch advies. Claude vat samen; jij beoordeelt. Controleer wat ertoe doet altijd bij de bron.
+De radar is een startpunt en geen juridisch advies. Claude maakt samenvattingen; controleer wat ertoe doet altijd bij de bron.

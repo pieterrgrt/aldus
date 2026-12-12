@@ -4,13 +4,13 @@ export default {
   klaar: true,
 
   titel: "Consultancy",
-  intro: "Agents die werken en die mogen. Ik ben jurist met een Europese opleiding en ik bouw de pijplijnen zelf, voor familiebedrijven, mkb en kleine financiële partijen in Nederland en Vlaanderen.",
+  intro: "Ik help familiebedrijven, mkb en kleine financiële partijen in Nederland en Vlaanderen om AI-agents in te zetten op een manier die de AI Act, de AVG en DORA toestaan. Ik ben jurist en bouw de agents zelf.",
 
   // De soorten werk. Kort: een kop en twee, drie zinnen per soort.
   werk: [
     {
       titel: "Naar een agentic organisatie",
-      tekst: "Ik zoek met je uit welk werk een agent kan doen, bouw een eerste agent met een menselijke poort ervoor en zet die in productie, EU-gehost. Je houdt een werkende agent over, met de documentatie erbij.",
+      tekst: "Ik zoek met je uit welk werk een agent kan doen. Daarna bouw ik een eerste agent, waarbij een medewerker goedkeurt wat hij doet, en zet ik die in gebruik op een server in de EU. Je houdt een werkende agent over, met documentatie.",
     },
     {
       titel: "Regelwerk",
@@ -32,12 +32,12 @@ export default {
     },
     {
       titel: "Pilot",
-      tekst: "Eén agent in productie, EU-gehost, met een menselijke poort en documentatie. Ongeveer zes dagen.",
+      tekst: "Ongeveer zes dagen. Eén agent in gebruik, op een server in de EU, met een goedkeuringsstap voor een medewerker en documentatie.",
       prijs: "vanaf € 2.600",
     },
     {
       titel: "Agent met papieren",
-      tekst: "Scan, regelcheck en pilot samen, met een dossier dat de agent verantwoordt.",
+      tekst: "Scan, regelcheck en pilot samen, met een dossier waarin staat wat de agent doet en op welke regels dat steunt.",
       prijs: "vanaf € 3.900",
     },
   ],
@@ -47,16 +47,16 @@ export default {
   achtergrond: {
     titel: "Achtergrond",
     punten: [
-      "DORA in de praktijk: bij Ariadnah Solutions (2025–26) hielp ik financiële dienstverleners te bepalen of en hoe de Digital Operational Resilience Act op hen van toepassing is.",
-      "Europees recht als vak: LL.M. Europees en rechtsvergelijkend recht aan de Humboldt-Universität zu Berlin, na een jaar Europees economisch en digitaal recht aan Paris-Panthéon-Assas.",
-      'Agents die ik zelf elke dag gebruik, op mijn eigen server: zie wat ik bouwde op <a href="https://pieter.regoort.me/nl/#agents">pieter.regoort.me</a>.',
+      "Bij Ariadnah Solutions (2025–26) hielp ik financiële dienstverleners te bepalen of en hoe de Digital Operational Resilience Act (DORA) op hen van toepassing is.",
+      "Ik volg de LL.M. Europees en rechtsvergelijkend recht aan de Humboldt-Universität zu Berlin, na een jaar Europees economisch en digitaal recht aan Paris-Panthéon-Assas.",
+      'Ik gebruik zelf elke dag agents op mijn eigen server. Wat ik bouwde, staat op <a href="https://pieter.regoort.me/nl/#agents">pieter.regoort.me</a>.',
     ],
   },
 
   // Contact. Leeg e-mailadres = geen contactblok.
   contact: {
     email: "pieter@regoort.me",
-    tekst: "Een vraag of een idee? Stuur een mail met een paar zinnen over de situatie; ik antwoord binnen twee werkdagen.",
+    tekst: "Stuur een mail met een paar zinnen over je situatie. Ik antwoord binnen twee werkdagen.",
     onderwerp: "Vraag via alduslab.eu",
   },
 };
