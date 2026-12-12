@@ -1,7 +1,6 @@
 ---
 title: Instelsessie
 samenvatting: Anderhalf uur samen achter het scherm. We richten Claude in voor je eigen werk, met projecten, instructies en bronnen.
-prijs: "€ 195"
 soort: Sessie van 90 minuten
 levering: Online, binnen twee weken
 voor: Zelfstandigen en kleine teams

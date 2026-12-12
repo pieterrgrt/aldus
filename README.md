@@ -69,7 +69,7 @@ date: 2026-03-01
 
 `date` bepaalt de volgorde (nieuwste bovenaan).
 
-**Concepten.** Zet `concept: true` bovenaan een stuk of project. Dan zie je het wel tijdens `npm start` (met het label *Concept*), maar komt het niet op de echte site. Het consultancy-gedeelte staat aan (`klaar: true` in `src/_data/consultancy.js`); met `false` haal je het, inclusief de link in de kop, weer van alduslab.eu. De vaste soorten opdrachten (agentscan, regelcheck, …) staan onder `aanbod` in hetzelfde bestand, zonder prijs: die spreekt Pieter per organisatie af (sinds 12-12-2026). De kop *Projecten* verschijnt pas als er een project zonder `concept: true` is.
+**Concepten.** Zet `concept: true` bovenaan een stuk of project. Dan zie je het wel tijdens `npm start` (met het label *Concept*), maar komt het niet op de echte site. Het consultancy-gedeelte staat aan (`klaar: true` in `src/_data/consultancy.js`); met `false` haal je het, inclusief de link in de kop, weer van alduslab.eu. De vaste soorten opdrachten (agentscan, regelcheck, …) staan onder `aanbod` in hetzelfde bestand. Sinds 12-12-2026 staan er op de site geen prijzen, ook niet in de winkel: Pieter spreekt ze per opdracht of bestelling af. `prijs` mag nog in een product of aanbod staan; leeg laten en het verschijnt nergens. De kop *Projecten* verschijnt pas als er een project zonder `concept: true` is.
 
 ## Winkel
 
@@ -79,7 +79,6 @@ De winkel staat op `/winkel/`: downloads en sessies rond werken met Claude. Intr
 ---
 title: Naam van het product
 samenvatting: Eén zin over wat het is en voor wie.
-prijs: "€ 29"
 soort: Download
 levering: Direct, als zip
 voor: Voor wie het is
