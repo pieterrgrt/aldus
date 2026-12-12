@@ -18,30 +18,26 @@ export default {
     },
   ],
 
-  // Vaste producten met een vaste prijs. Leeg = geen blok "Aanbod".
+  // Vaste soorten opdrachten, zonder prijs: die spreekt Pieter per organisatie af. Leeg = geen blok "Aanbod".
   aanbod: [
     {
       titel: "Agentscan",
       tekst: "Twee dagen. Welke taken zijn geschikt voor een agent, welke niet, en waarom. Eindigt met een rapport en een voorstel voor één pilot.",
-      prijs: "€ 950",
     },
     {
       titel: "Regelcheck",
       tekst: "Anderhalve dag. Een lijst van de AI-systemen in huis, hun risicoklasse en de plichten die nu gelden.",
-      prijs: "€ 700",
     },
     {
       titel: "Pilot",
       tekst: "Ongeveer zes dagen. Eén agent in gebruik, op een server in de EU, met een goedkeuringsstap voor een medewerker en documentatie.",
-      prijs: "vanaf € 2.600",
     },
     {
       titel: "Agent met papieren",
       tekst: "Scan, regelcheck en pilot samen, met een dossier waarin staat wat de agent doet en op welke regels dat steunt.",
-      prijs: "vanaf € 3.900",
     },
   ],
-  aanbodNoot: "Prijzen exclusief btw.",
+  aanbodNoot: "Omvang en prijs spreek ik per opdracht af met de organisatie.",
 
   // Achtergrond: waarom ik dit kan. Zolang er geen projecten online staan, is dit het bewijs.
   achtergrond: {
