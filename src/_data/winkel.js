@@ -4,7 +4,7 @@ export default {
   klaar: true,
 
   titel: "Winkel",
-  intro: "Hier staat wat ik zelf gebruik om met Claude aan regelgeving en teksten te werken: downloads die je meteen hebt, en sessies voor wie het liever samen opzet.",
+  intro: "Hier staat wat ik zelf gebruik om met Claude aan regelgeving en teksten te werken: downloads die je meteen hebt, en sessies voor wie het liever samen opzet. De prijs spreek ik per bestelling af.",
 
   // Wie geen betaallink heeft, krijgt een knop om per mail te bestellen.
   email: "pieter@regoort.me",

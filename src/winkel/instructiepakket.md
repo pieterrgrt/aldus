@@ -2,7 +2,6 @@
 concept: true
 title: Claude op kantoor — instructiepakket
 samenvatting: Kant-en-klare projectinstructies en werkwijzen voor Claude, in het Nederlands, voor wie met wet- en regelgeving en zorgvuldige tekst werkt.
-prijs: "€ 29"
 soort: Download
 levering: Direct, als zip
 voor: Juristen, adviseurs, schrijvers
