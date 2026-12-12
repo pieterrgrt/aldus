@@ -22,4 +22,4 @@ Een Claude-account (liefst een betaald abonnement) en een laptop. We oefenen met
 
 ## Met een team
 
-Voor een workshop met meerdere mensen: [stuur een mail](mailto:{{ winkel.email }}), dan maken we iets op maat.
+Voor meerdere mensen tegelijk is er de [teamsessie](/winkel/teamsessie/).

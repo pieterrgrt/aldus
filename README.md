@@ -87,7 +87,7 @@ betaallink: "https://…"
 ---
 ```
 
-`volgorde` bepaalt de volgorde op de overzichtspagina. De knop *Bestellen* gaat naar de `betaallink` (bijvoorbeeld een betaallink van Mollie, Stripe of Gumroad; die regelen ook btw en de download). Zonder betaallink wordt het een knop om per mail te bestellen, als `email` in `src/_data/winkel.js` staat. De winkel staat aan (`klaar: true` in `src/_data/winkel.js`); een los product verberg je met `concept: true`, zoals nu het instructiepakket.
+`volgorde` bepaalt de volgorde op de overzichtspagina. Een product dat er nog niet is, krijgt `wachtlijst`: een adres (zoals `https://synoptikon.regoort.me/wachtlijst`) of `true`, dan wordt de knop een mail met onderwerp *Wachtlijst*. De knop *Bestellen* gaat naar de `betaallink` (bijvoorbeeld een betaallink van Mollie, Stripe of Gumroad; die regelen ook btw en de download). Zonder betaallink wordt het een knop om per mail te bestellen, als `email` in `src/_data/winkel.js` staat. De winkel staat aan (`klaar: true` in `src/_data/winkel.js`); een los product verberg je met `concept: true`, zoals nu het instructiepakket.
 
 ## Portfolio
 
