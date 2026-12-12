@@ -1,4 +1,4 @@
-// Zoekbalk op /zoeken/ en /en/search/, met Pagefind. Staat in een eigen bestand (niet inline)
+// Zoekbalk op /zoeken/, met Pagefind. Staat in een eigen bestand (niet inline)
 // omdat de Content-Security-Policy in docker/nginx.conf geen inline scripts toestaat.
 window.addEventListener("DOMContentLoaded", () => {
   const plek = document.getElementById("zoeken");

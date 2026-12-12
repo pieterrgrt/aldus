@@ -1,5 +1,5 @@
 // Kiest per pagina de teksten in de juiste taal (`taal`: nl, of en onder src/en/).
-// De gegevensbestanden hebben hun Engelse teksten onder `en`; zie lib/in-taal.js.
+// Een gegevensbestand kan teksten voor een andere taal onder die taalcode hebben; zie lib/in-taal.js.
 import { inTaal } from "../../lib/in-taal.js";
 import teksten from "./teksten.js";
 import site from "./site.js";

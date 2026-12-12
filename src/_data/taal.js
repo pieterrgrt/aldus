@@ -1,2 +1,2 @@
-// Standaardtaal van elke pagina. Alles onder src/en/ is Engels (zie src/en/en.11tydata.js).
+// Taal van elke pagina. De site is sinds 12-12-2026 alleen Nederlands.
 export default "nl";

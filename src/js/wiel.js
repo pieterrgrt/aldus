@@ -1,7 +1,7 @@
 // Homepage-kop: "Aldus" + een wiel dat draait zoals de wekker op de iPhone.
 // Elk .wiel in de kop draait bij het laden één keer langs al zijn woorden en valt stil
-// op het laatste. Een wiel met data-eenmaal="ja" blijft daarna staan (links in het Engels:
-// "Per"); de andere schuiven elke paar seconden één woord door.
+// op het laatste. Een wiel met data-eenmaal="ja" blijft daarna staan (het linkerwiel, als
+// site.wielLinks is ingevuld); de andere schuiven elke paar seconden één woord door.
 // Zonder JavaScript of met "minder beweging" staat er gewoon de eindtekst ("Aldus de tekst.").
 (() => {
   const wielen = document.querySelectorAll(".aldus .wiel");
