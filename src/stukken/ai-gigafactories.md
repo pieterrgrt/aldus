@@ -10,23 +10,23 @@ Het plan gaat terug op InvestAI, het initiatief dat de Commissie in februari 202
 
 ## Waarom Europa dit wil
 
-De redenering is duidelijk. Wie grote AI-modellen wil trainen of op grote schaal wil draaien, heeft rekenkracht nodig, en die staat nu grotendeels in de Verenigde Staten. Het voorstel voor de Cloud and AI Development Act van juni noemt het tekort aan datacentercapaciteit in de EU uitdrukkelijk een bedreiging, en zet als doel die capaciteit binnen vijf tot zeven jaar te verdrievoudigen.
+Wie grote AI-modellen wil trainen of op grote schaal wil draaien, heeft rekenkracht nodig, en die staat nu grotendeels in de Verenigde Staten. Het voorstel voor de Cloud and AI Development Act van juni noemt het tekort aan datacentercapaciteit in de EU uitdrukkelijk een bedreiging, en zet als doel die capaciteit binnen vijf tot zeven jaar te verdrievoudigen.
 
 ## Wat eronder ligt
 
-Een gigafabriek is in de eerste plaats een gebouw met heel veel chips, heel veel stroom en heel veel koeling. Drie dingen bepalen of de plannen slagen, en geen ervan staat centraal in de tender.
+Een gigafabriek is in de eerste plaats een gebouw met heel veel chips, dat heel veel stroom en koeling nodig heeft. Of de plannen slagen, hangt af van stroom, vergunningen en chips, en geen van die drie staat centraal in de tender.
 
-**Stroom.** Een installatie van deze omvang vraagt een aansluiting die in veel Europese regio's jaren wachttijd heeft. Netcongestie is in Nederland al een bekend probleem voor gewone bedrijven.
+Eerst de stroom. Een installatie van deze omvang vraagt een aansluiting die in veel Europese regio's jaren wachttijd heeft. Netcongestie is in Nederland al een bekend probleem voor gewone bedrijven.
 
-**Vergunningen.** Het CADA-voorstel wil lidstaten verplichten om *data centre acceleration zones* aan te wijzen, met snellere vergunningsprocedures (artikelen 10 tot en met 13). Dat erkent het probleem, maar het voorstel is nog geen wet, en de gigafabrieken moeten nu al gepland worden.
+Dan de vergunningen. Het CADA-voorstel wil lidstaten verplichten om *data centre acceleration zones* aan te wijzen, met snellere vergunningsprocedures (artikelen 10 tot en met 13). Dat erkent het probleem, maar het voorstel is nog geen wet, en de gigafabrieken moeten nu al gepland worden.
 
-**Chips.** De processors komen vrijwel allemaal van één Amerikaanse fabrikant, en worden buiten Europa geproduceerd. Een Europese gigafabriek is dus Europees in eigendom en locatie, maar niet in haar belangrijkste onderdeel. De aankondiging van de tender zegt ook niets over eisen aan Europese zeggenschap over de consortia.
+En de chips: de processors komen vrijwel allemaal van één Amerikaanse fabrikant, en worden buiten Europa geproduceerd. Een Europese gigafabriek is dus Europees in eigendom en locatie, maar niet in haar belangrijkste onderdeel. De aankondiging van de tender zegt ook niets over eisen aan Europese zeggenschap over de consortia.
 
 ## Voor wie het bedoeld is
 
-De vraag die ik het interessantst vind, is wie de klanten worden. Europa heeft een paar bedrijven die modellen op deze schaal trainen. Voor het grootste deel van de Europese economie is de vraag niet waar een model wordt getraind, maar of je het kunt gebruiken op infrastructuur waar je controle over hebt. Daarvoor zijn kleinere, verspreide datacenters en goede open modellen misschien belangrijker dan zeven reuzen.
+De vraag die ik het interessantst vind, is wie de klanten worden. Europa heeft een paar bedrijven die modellen op deze schaal trainen. Voor het grootste deel van de Europese economie telt vooral of je een model kunt gebruiken op infrastructuur waar je controle over hebt. Daarvoor zijn kleinere, verspreide datacenters en goede open modellen misschien belangrijker dan zeven reuzen.
 
-De gigafabrieken kunnen een goede investering zijn. Maar wie ze beoordeelt, moet niet alleen naar het aantal chips kijken. De vragen zijn: wie levert de stroom, wie mag erop draaien, en wie bepaalt dat?
+De gigafabrieken kunnen een goede investering zijn. Wie ze beoordeelt, zou naast het aantal chips ook moeten vragen wie de stroom levert, wie erop mag draaien en wie dat bepaalt.
 
 ## Bronnen
 

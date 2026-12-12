@@ -14,23 +14,23 @@ De Europese Commissie gaf vorig jaar zelf een eerste antwoord. In oktober 2025 p
 
 Op 3 juni 2026 ging de Commissie een stap verder met het voorstel voor de Cloud and AI Development Act (CADA). Artikel 16 voert een Unie-breed kader in met vier zekerheidsniveaus voor clouddiensten. Lidstaten moeten per overheidsactiviteit een risicobeoordeling maken (artikel 29). Aanbestedende diensten moeten minimaal niveau 1 eisen, en voor activiteiten met relevantie voor de openbare orde niveau 2, 3 of 4 (artikel 30).
 
-Dat is een goede stap. Een gemeenschappelijke maatstaf maakt het verschil tussen marketing en controle zichtbaar. Maar twee details verdienen aandacht.
+Dat is een goede stap: een gemeenschappelijke maatstaf maakt het verschil tussen marketing en controle zichtbaar.
 
 ## Twee zwakke plekken
 
-De eerste is **niveau 1**. Voor de niveaus 2 tot en met 4 is een audit door een derde partij vereist (artikel 20). Niveau 1 berust op een zelfbeoordeling van de aanbieder (artikel 19). En dat is precies het niveau dat het voorstel als minimum voor alle overheidsaanbestedingen voorschrijft. Daarmee krijgt elke aanbieder die het formulier invult een Europees label. Dat is geen oplossing voor sovereign washing; het geeft er een officieel stempel aan.
+De eerste is niveau 1. Voor de niveaus 2 tot en met 4 is een audit door een derde partij vereist (artikel 20). Niveau 1 berust op een zelfbeoordeling van de aanbieder (artikel 19). En dat is precies het niveau dat het voorstel als minimum voor alle overheidsaanbestedingen voorschrijft. Daarmee krijgt elke aanbieder die het formulier invult een Europees label, en krijgt sovereign washing een officieel stempel.
 
-De tweede is **artikel 18**. Diensten die vanuit een derde land worden beheerd, kunnen niveau 3 halen als de Commissie dat land voldoende waarborgen toekent. De vraag welke waarborgen voldoende zijn, is juridisch niet nieuw. Het Gerecht wees in september 2025 in *Latombe* het beroep tegen het EU-VS-gegevensbeschermingskader af; de zaak ligt in hoger beroep bij het Hof (C-703/25 P). Wie soevereiniteit afhankelijk maakt van een adequaatheidsoordeel over een derde land, maakt haar afhankelijk van de politiek van dat land.
+De tweede is artikel 18. Diensten die vanuit een derde land worden beheerd, kunnen niveau 3 halen als de Commissie dat land voldoende waarborgen toekent. De vraag welke waarborgen voldoende zijn, is juridisch niet nieuw. Het Gerecht wees in september 2025 in *Latombe* het beroep tegen het EU-VS-gegevensbeschermingskader af; de zaak ligt in hoger beroep bij het Hof (C-703/25 P). Wie soevereiniteit afhankelijk maakt van een adequaatheidsoordeel over een derde land, maakt haar afhankelijk van de politiek van dat land.
 
 ## Wat ik zou voorstellen
 
 Voor aanbestedende diensten, nu al, ook zonder CADA:
 
-1. Vraag niet of een dienst soeverein is, maar welk SEAL-niveau de aanbieder onderbouwt, en met welk bewijs.
-2. Eis voor alles met persoonsgegevens minimaal een extern geaudit niveau, niet een zelfverklaring.
+1. Vraag welk SEAL-niveau de aanbieder onderbouwt, en met welk bewijs.
+2. Eis voor alles met persoonsgegevens minimaal een niveau met een externe audit.
 3. Neem in het contract op wat er gebeurt als de aanbieder onder een buitenlands bevel komt te vallen, en wie de sleutels beheert.
 
-En voor de wetgever: laat niveau 1 niet het minimum zijn zonder dat iemand het controleert. Een label dat iedereen krijgt, beschermt niemand.
+En voor de wetgever: laat niveau 1 niet het minimum zijn zonder dat iemand het controleert.
 
 ## Bronnen
 

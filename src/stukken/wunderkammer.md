@@ -18,9 +18,9 @@ Het herhalen zelf laat ik over aan FSRS, een open algoritme dat inmiddels ook in
 
 Wat begon als opvolger van mijn decks met algemene kennis, werd al snel breder.
 
-- **Calque** is de taalmodule. Woorden staan er in een graaf van verwanten, leenvertalingen en valse vrienden, over mijn talen heen. Wat ik onderweg tegenkom, zet ik in een inbox, en de app maakt er kaarten van met zinnen die de vorm toetsen.
-- **Jura** krijgt zijn kaarten uit Synoptikon, mijn rechtsvergelijkingsapp. Wat ik daar in een wetsartikel of uitspraak markeer, wordt hier een kaart, geordend per vak en per semesterweek.
-- **Philosophie** volgt mijn filosofievakken.
+- Calque is de taalmodule. Woorden staan er in een graaf van verwanten, leenvertalingen en valse vrienden, over mijn talen heen. Wat ik onderweg tegenkom, zet ik in een inbox, en de app maakt er kaarten van met zinnen die de vorm toetsen.
+- Jura krijgt zijn kaarten uit Synoptikon, mijn rechtsvergelijkingsapp. Wat ik daar in een wetsartikel of uitspraak markeer, wordt hier een kaart, geordend per vak en per semesterweek.
+- Philosophie volgt mijn filosofievakken.
 
 ## Hoe het gebouwd is
 

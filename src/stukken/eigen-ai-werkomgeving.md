@@ -10,16 +10,16 @@ Deze week zet ik die omgeving over naar mijn eigen server.
 
 ## Wat "AI-onafhankelijk" hier betekent
 
-Eerlijk gezegd: ik blijf Claude gebruiken, via Claude Code, dat zelf een product van Anthropic is. Onafhankelijk betekent hier dus niet dat ik geen Amerikaans model meer gebruik. Het betekent dat mijn gegevens, mijn geheugen, mijn taken en mijn koppelingen niet in een app opgesloten zitten. Als ik morgen een ander model of een andere agent wil, moet ik alleen dat programma vervangen, en niets van de rest.
+Ik blijf Claude gebruiken, via Claude Code, dat ook een product van Anthropic is. Onafhankelijk betekent hier dat mijn gegevens, mijn geheugen, mijn taken en mijn koppelingen niet in een app opgesloten zitten. Als ik morgen een ander model of een andere agent wil, moet ik alleen dat programma vervangen, en niets van de rest.
 
 ## De opzet
 
 Vier uitgangspunten:
 
-- **Eigen formaten.** Het geheugen wordt een map met gewone Markdown-bestanden in mijn Obsidian-vault: een profiel, voorkeuren, en een bestand per lopend project, onderwerp of persoon. Code staat in git. Koppelingen met agenda, herinneringen en mail lopen via MCP-servers die ik zelf draai.
-- **Eigen server.** Alles draait op mijn Hetzner-server in Neurenberg, onder een aparte gebruiker, alleen bereikbaar via een eigen netwerk.
-- **Telefoon eerst.** Ik moet alles vanaf mijn iPhone kunnen doen. Dat lukt met een mobiele app die met de server verbonden is.
-- **De agent is vervangbaar.** Ik gebruik geen functies die alleen in één agent bestaan als het ook anders kan.
+- Eigen formaten. Het geheugen wordt een map met gewone Markdown-bestanden in mijn Obsidian-vault: een profiel, voorkeuren, en een bestand per lopend project, onderwerp of persoon. Code staat in git. Koppelingen met agenda, herinneringen en mail lopen via MCP-servers die ik zelf draai.
+- Eigen server. Alles draait op mijn Hetzner-server in Neurenberg, onder een aparte gebruiker, alleen bereikbaar via een eigen netwerk.
+- Telefoon eerst. Ik moet alles vanaf mijn iPhone kunnen doen. Dat lukt met een mobiele app die met de server verbonden is.
+- De agent is vervangbaar. Ik gebruik geen functies die alleen in één agent bestaan als het ook anders kan.
 
 De ochtendbriefing en de weekplanning draaien nu als geplande taken op de server, met dezelfde bronnen als eerst.
 
@@ -29,7 +29,7 @@ De Data Act geeft sinds 12 september 2025 rechten bij het overstappen tussen clo
 
 Maar die rechten gaan over gegevens die een dienst al in een bruikbare vorm heeft. Het geheugen van een AI-assistent, de manier waarop die je projecten heeft geordend en wat hij over je voorkeuren heeft geleerd, past daar slecht in. Wat je kunt exporteren, is vaak een lijst gesprekken, niet de structuur die het bruikbaar maakte.
 
-De les voor organisaties die nu AI-assistenten invoeren: denk vóór de invoering na over waar het geheugen komt te staan. Wie het in eigen formaten bijhoudt, kan later van aanbieder wisselen. Wie het in de app laat groeien, ontdekt pas bij het vertrek hoeveel er in zat.
+Organisaties die nu AI-assistenten invoeren, doen er goed aan vooraf te bepalen waar het geheugen komt te staan. Wie het in eigen formaten bijhoudt, kan later van aanbieder wisselen; wat in de app groeit, krijg je bij vertrek maar voor een deel mee.
 
 ## Wat het kostte
 
