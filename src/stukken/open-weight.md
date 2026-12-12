@@ -4,7 +4,7 @@ samenvatting: Europa heeft nu een open-weight model van een biljoen parameters. 
 date: 2026-11-23
 ---
 
-In oktober bracht Mistral zijn grootste model, Mistral Large 4, uit met open gewichten: een model van een biljoen parameters dat volgens het bedrijf volledig in Europa is getraind. Iedereen kan de gewichten downloaden, aanpassen en gebruiken. Voor het Europese debat over digitale soevereiniteit is dat een belangrijk moment. Voor het eerst is er een Europees model op deze schaal dat je niet bij één aanbieder hoeft af te nemen.
+In oktober bracht Mistral zijn grootste model, Mistral Large 4, uit met open gewichten: een model van een biljoen parameters dat volgens het bedrijf volledig in Europa is getraind. Iedereen kan de gewichten downloaden, aanpassen en gebruiken. Voor het eerst is er een Europees model op deze schaal dat je niet bij één aanbieder hoeft af te nemen.
 
 Toch verschuift het de afhankelijkheid eerder dan dat het haar opheft.
 
@@ -28,7 +28,7 @@ Daarnaast is niet elke open-weight-licentie een open-sourcelicentie. De licentie
 
 ## Waar het naartoe moet
 
-Mijn stelling: soevereiniteit stopt bij de chip, maar dat is geen reden om bij het model te stoppen. Open Europese modellen zijn de voorwaarde om rekenkracht zinvol te kunnen inzetten. Wat ontbreekt, is de laag ertussen: betaalbare, Europese infrastructuur waarop een gewone organisatie zo'n model kan draaien zonder het aan een hyperscaler terug te geven. Daar zou het publieke geld voor de gigafabrieken zich ook op moeten richten.
+Ook als Europa de chips niet zelf maakt, heeft het open Europese modellen nodig: zonder die modellen valt er met eigen rekenkracht weinig te doen. Wat ontbreekt, is de laag ertussen: betaalbare, Europese infrastructuur waarop een gewone organisatie zo'n model kan draaien zonder het aan een hyperscaler terug te geven. Daar zou het publieke geld voor de gigafabrieken zich ook op moeten richten.
 
 ## Bronnen
 

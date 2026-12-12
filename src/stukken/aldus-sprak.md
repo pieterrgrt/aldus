@@ -8,7 +8,7 @@ Wie *aldus* schrijft, sluit iets af. Het woord staat aan het eind van een uitspr
 
 ## Citeren is kiezen
 
-Elk citaat is een keuze. Je kiest waar je begint en waar je ophoudt, en die grenzen bepalen de betekenis. Een zin als
+Wie citeert, kiest waar hij begint en waar hij ophoudt, en die grenzen bepalen de betekenis. Een zin als
 
 > Ik zeg niet dat het onmogelijk is.
 

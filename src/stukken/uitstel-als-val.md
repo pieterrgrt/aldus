@@ -10,7 +10,7 @@ Voor de meeste sectoren is die opluchting terecht. Voor de financiële sector is
 
 ## De toezichthouder zat er al
 
-De AI Act vervangt de financiële regelgeving niet; hij komt erbovenop. Voor AI-systemen van gereguleerde financiële instellingen wijst artikel 74, lid 6, de financiële toezichthouders aan als markttoezichthouder. De autoriteit die straks controleert of uw kredietmodel aan de AI Act voldoet, is dus dezelfde die nu al uw bedrijfsvoering beoordeelt.
+De AI Act vervangt de financiële regelgeving niet; hij komt erbovenop. Voor AI-systemen van gereguleerde financiële instellingen wijst artikel 74, lid 6, de financiële toezichthouders aan als markttoezichthouder. De autoriteit die straks controleert of een kredietmodel aan de AI Act voldoet, is dus dezelfde die nu al de bedrijfsvoering van de bank beoordeelt.
 
 En die toezichthouder heeft al instrumenten. DORA geldt sinds 17 januari 2025 en eist een kader voor ICT-risicobeheer, inclusief het beheer van derde partijen die die systemen leveren. De EBA bracht in november 2025 zelf in kaart waar de AI Act overlapt met de bestaande bankregels en richtsnoeren. De conclusie van dat stuk is ongeveer: veel van wat de AI Act vraagt, wordt al verwacht.
 
@@ -18,11 +18,11 @@ En die toezichthouder heeft al instrumenten. DORA geldt sinds 17 januari 2025 en
 
 De tweede reden ligt bij de AVG. Het Hof van Justitie oordeelde in december 2023 in *SCHUFA* (C-634/21) dat het berekenen van een kredietscore zelf een geautomatiseerd besluit in de zin van artikel 22 AVG kan zijn, als een bank die score doorslaggevend laat zijn. In februari 2025 voegde het Hof in *Dun & Bradstreet Austria* (C-203/22) daaraan toe dat de betrokkene recht heeft op een uitleg van de procedure en de beginselen die daadwerkelijk zijn toegepast, op een manier die hij kan begrijpen.
 
-Een bank die in 2026 een ondoorzichtig kredietmodel draait, heeft dus nu al een probleem: niet met de AI Act, maar met de AVG en met haar toezichthouder. Het uitstel verandert daar niets aan.
+Een bank die in 2026 een ondoorzichtig kredietmodel draait, heeft dus nu al een probleem met de AVG en met haar toezichthouder, los van de AI Act. Het uitstel verandert daar niets aan.
 
 ## Het uitstel als venster
 
-Daaruit volgt mijn stelling. Het uitstel is geen respijt maar een venster. Een instelling die de komende zestien maanden gebruikt om
+Een instelling die de komende zestien maanden gebruikt om
 
 1. haar AI-systemen te inventariseren en te classificeren,
 2. per systeem vast te leggen waar het draait en wie er controle over heeft,
@@ -32,7 +32,7 @@ doet werk dat ze voor DORA en de AVG grotendeels toch al moet doen. Wie nu opgel
 
 ## De tegenwerping
 
-Het uitstel is wel echt. De Commissie kan bijlage III via gedelegeerde handelingen aanpassen, en het is denkbaar dat bepaalde financiële toepassingen worden versmald. En niet elke instelling gebruikt AI voor beslissingen over klanten. Maar voor wie dat wel doet, verandert dat de rekensom niet: het werk is nodig, met of zonder AI Act.
+Het uitstel is wel echt. De Commissie kan bijlage III via gedelegeerde handelingen aanpassen, en het is denkbaar dat bepaalde financiële toepassingen worden versmald. En niet elke instelling gebruikt AI voor beslissingen over klanten. Voor wie dat wel doet, is het werk met of zonder AI Act nodig.
 
 ## Bronnen
 

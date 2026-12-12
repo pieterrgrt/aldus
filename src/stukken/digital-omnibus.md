@@ -32,7 +32,7 @@ Ten slotte voegt de Omnibus verboden toe aan artikel 5: AI-systemen die bedoeld 
 
 ## Mijn lezing
 
-Wie de Omnibus alleen als deregulering leest, mist dat hij ook iets toevoegt. Maar het zwaartepunt is duidelijk: minder plichten voor kleinere bedrijven, meer tijd voor iedereen, en minder zicht voor de toezichthouder op wat er tussen 'hoogrisico' en 'geen hoogrisico' gebeurt. Juist dat laatste is waar organisaties zelf scherp moeten blijven. Wie een systeem zelf als laag risico beoordeelt, moet die beoordeling kunnen onderbouwen als de toezichthouder er later naar vraagt.
+De Omnibus voegt ook iets toe, zoals het nieuwe verbod. Het zwaartepunt ligt bij minder plichten voor kleinere bedrijven, meer tijd voor iedereen en minder zicht voor de toezichthouder op wat er tussen 'hoogrisico' en 'geen hoogrisico' gebeurt. Op dat laatste punt moeten organisaties zelf opletten. Wie een systeem zelf als laag risico beoordeelt, moet die beoordeling kunnen onderbouwen als de toezichthouder er later naar vraagt.
 
 ## Bronnen
 

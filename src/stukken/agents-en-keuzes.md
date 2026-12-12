@@ -4,13 +4,13 @@ samenvatting: AI-agents gaan namens ons boeken, kopen en afspreken. Daarbij word
 date: 2026-11-30
 ---
 
-Vraag een AI-agent om een hotel in Rome voor volgend weekend, en hij kiest er een. Niet zomaar een: een hotel dat volgens hem bij je past. Maar wat past bij je? Rustig of centraal, goedkoop of mooi, dicht bij het station of bij het Forum Romanum? Dat zijn keuzes die je zelf vaak pas maakt als je de opties ziet. Een agent maakt ze vooraf, op basis van wat hij denkt te weten.
+Vraag een AI-agent om een hotel in Rome voor volgend weekend, en hij kiest er een dat volgens hem bij je past. Maar wat past bij je? Rustig of centraal, goedkoop of mooi, dicht bij het station of bij het Forum Romanum? Dat zijn keuzes die je zelf vaak pas maakt als je de opties ziet. Een agent maakt ze vooraf, op basis van wat hij denkt te weten.
 
-Dat is de kern van wat er verandert nu steeds meer handelingen op internet door agents worden uitgevoerd. Subjectieve keuzes verdwijnen niet; ze worden ingekaderd door het systeem. En wie het kader bepaalt, bepaalt een groot deel van de keuze.
+Naarmate agents meer handelingen op internet uitvoeren, legt het systeem steeds vaker vooraf vast wat de gebruiker zelf had willen kiezen. Wie die criteria vastlegt, bepaalt daarmee een groot deel van de uitkomst.
 
-## Het kader is nooit neutraal
+## Waar de agent zelf invult
 
-Een agent vertaalt een open vraag naar criteria. Die vertaling kan op drie plekken iets toevoegen wat de gebruiker niet zelf koos. In de **standaardinstellingen**: wat de agent aanneemt als je niets zegt. In de **rangschikking**: welke opties bovenaan komen en welke niet getoond worden. En in de **belangen van de aanbieder**: als die betaald wordt voor bepaalde aanbevelingen, stuurt dat de keuze.
+Een agent vertaalt een open vraag naar criteria. Die vertaling kan op drie plekken iets toevoegen wat de gebruiker niet zelf koos. In de standaardinstellingen: wat de agent aanneemt als je niets zegt. In de rangschikking: welke opties bovenaan komen en welke niet getoond worden. En in de belangen van de aanbieder: als die betaald wordt voor bepaalde aanbevelingen, stuurt dat de keuze.
 
 Bij een zoekmachine zie je de lijst nog. Bij een agent die zelf kiest en boekt, zie je alleen de uitkomst.
 
@@ -32,9 +32,9 @@ Het voorstel legt de plichten vooral bij de handelaar die het systeem aanbiedt. 
 
 ## Wat er nog ontbreekt
 
-Het voorstel regelt het moment van bevestigen en de belangenconflicten. Dat is goed. Maar het eigenlijke inkaderen, de vertaling van een vage wens naar harde criteria, blijft buiten beeld. Critici wezen er al op dat het consumentenrecht nog uitgaat van een "gemiddelde consument" die een mens is, terwijl de keuzes steeds vaker door een systeem worden gemaakt.
+Het voorstel regelt het moment van bevestigen en de belangenconflicten, maar de vertaling van een vage wens naar harde criteria blijft buiten beeld. Critici wezen er al op dat het consumentenrecht nog uitgaat van een "gemiddelde consument" die een mens is, terwijl de keuzes steeds vaker door een systeem worden gemaakt.
 
-Mijn voorstel zou zijn om agents te verplichten te tonen welke voorkeuren de gebruiker zelf gaf en welke de agent heeft aangenomen. Een kort keuzelog bij elke transactie: dit vroeg je, dit heb ik verondersteld, dit waren de alternatieven. Dan blijft de subjectieve keuze van de gebruiker, ook als een machine haar uitvoert.
+Ik zou agents willen verplichten te tonen welke voorkeuren de gebruiker zelf gaf en welke de agent heeft aangenomen. Bijvoorbeeld met een kort keuzelog bij elke transactie: dit vroeg je, dit heb ik verondersteld, dit waren de alternatieven.
 
 ## Bronnen
 

@@ -6,21 +6,21 @@ date: 2026-10-05
 
 Een van de eerste dingen die me in Berlijn opvielen, is wat mensen met lege flessen doen. Ze gooien ze niet weg. Ze zetten ze naast de vuilnisbak, of op de rand ervan, zodat iemand anders ze kan meenemen. Er is zelfs een campagne voor: *Pfand gehört daneben*, statiegeld hoort ernaast.
 
-Het is een kleine handeling die veel zegt. Een lege fles is 25 cent waard. Voor mij is dat de moeite niet om ermee naar de supermarkt te lopen; voor iemand die flessen verzamelt wel. Door de fles neer te zetten in plaats van weg te gooien, geef ik iets. Zonder dat er een organisatie tussen zit, zonder dat iemand hoeft te vragen.
+Een lege fles is 25 cent waard. Voor mij is dat de moeite niet om ermee naar de supermarkt te lopen; voor iemand die flessen verzamelt wel. Door de fles neer te zetten in plaats van weg te gooien, geef ik iets. Er zit geen organisatie tussen, en niemand hoeft erom te vragen.
 
 ## Hoe Pfand werkt
 
 Duitsland heeft sinds 2003 statiegeld op wegwerpverpakkingen: 25 cent per fles of blikje. In 2022 werd dat uitgebreid naar vrijwel alle plastic wegwerpflessen en blikjes, en sinds 2024 vallen ook zuiveldranken in plastic flessen eronder. Nederland volgde later: statiegeld op kleine plastic flesjes sinds 2021, op blikjes sinds 2023. En de Europese verpakkingsverordening (Verordening (EU) 2025/40) verplicht alle lidstaten om uiterlijk in 2029 een statiegeldsysteem te hebben voor plastic flessen en metalen blikjes.
 
-Statiegeld is dus vooral een milieumaatregel. Maar het heeft een bijeffect dat minder aandacht krijgt: het geeft een voorwerp een vaste, kleine waarde die iedereen kent. En wat een bekende waarde heeft, kun je weggeven.
+Statiegeld is dus vooral een milieumaatregel, maar het geeft een voorwerp ook een vaste, kleine waarde die iedereen kent. En wat een bekende waarde heeft, kun je weggeven.
 
 ## Wat als we verder gingen?
 
 Stel je voor dat dit niet alleen voor flessen gold. Een paar voorbeelden:
 
-- **Glazen potten en bekers.** Een jampot, een koffiebeker om mee te nemen. Wie hem niet terugbrengt, zet hem neer en een ander brengt hem.
-- **Batterijen en kleine elektronica.** Oude telefoons en opladers liggen nu in laden, omdat terugbrengen moeite kost en niets oplevert. Met een statiegeld van een paar euro worden ze iets wat je kunt doorgeven.
-- **Gereedschap en apparaten die je één keer gebruikt.** Een boor, een stoomreiniger. Met statiegeld wordt lenen en doorgeven aantrekkelijker dan kopen en bewaren.
+- Glazen potten en bekers. Een jampot, een koffiebeker om mee te nemen. Wie hem niet terugbrengt, zet hem neer en een ander brengt hem.
+- Batterijen en kleine elektronica. Oude telefoons en opladers liggen nu in laden, omdat terugbrengen moeite kost en niets oplevert. Met een statiegeld van een paar euro worden ze iets wat je kunt doorgeven.
+- Gereedschap en apparaten die je één keer gebruikt. Een boor, een stoomreiniger. Met statiegeld wordt lenen en doorgeven aantrekkelijker dan kopen en bewaren.
 
 In alle gevallen doet statiegeld twee dingen tegelijk. Het zorgt dat spullen terugkomen in de kringloop. En het maakt van wat je zelf niet meer wilt iets wat een ander kan gebruiken.
 

@@ -6,7 +6,7 @@ date: 2026-07-06
 
 Wie zich een paar weken in digitale soevereiniteit verdiept, krijgt vroeg of laat de vraag van vrienden: mag je je iPhone dan nog wel gebruiken? En WhatsApp? En Claude, dat toch ook gewoon een Amerikaans bedrijf is?
 
-Het korte antwoord is ja. Het langere antwoord is dat de vraag verkeerd gesteld is. Soevereiniteit is geen lijst met verboden merken. Het is de vraag wie er controle heeft over gegevens, over software en over de mogelijkheid om weg te gaan.
+Het korte antwoord is ja. Soevereiniteit gaat over de vraag wie er controle heeft over gegevens, over software en over de mogelijkheid om weg te gaan.
 
 ## Drie lagen
 
@@ -22,11 +22,11 @@ Mijn eigen foto's staan in iCloud, met Advanced Data Protection aan, zodat Apple
 
 De vuistregel sluit aan bij hoe de AVG zelf redeneert. Wie gegevens van anderen verwerkt, moet passende maatregelen nemen (artikel 32 AVG) en blijft verantwoordelijk voor de keuze van zijn verwerker (artikel 28 AVG). Voor je eigen vakantiefoto's gelden die plichten niet; de huishoudelijke exceptie van artikel 2, lid 2, onder c, haalt ze buiten de verordening.
 
-## Wat dat betekent voor de vraag van vrienden
+## Terug naar de vraag van vrienden
 
 Dus ja: de iPhone blijft, en ook WhatsApp, omdat mijn vrienden daar zitten en een boodschappenlijstje geen staatsgeheim is. Wat verandert, is waar het werk staat. Notities, taken en documenten van Aldus Lab gaan naar een eigen server in Neurenberg. Wat ik niet kan vervangen zonder mensen kwijt te raken, houd ik, maar met de instellingen die het meeste beschermen.
 
-Soevereiniteit wordt pas een boycot als je haar als zuiverheidsproef behandelt. Dan verlies je het van iedereen die gewoon een werkende telefoon wil. Als spectrum werkt het beter: per dienst nagaan wat je weggeeft, en kiezen waar dat zwaar weegt.
+Wie soevereiniteit als zuiverheidsproef behandelt, maakt er een boycot van en verliest het van iedereen die gewoon een werkende telefoon wil. Ik ga liever per dienst na wat ik weggeef, en kies waar dat zwaar weegt.
 
 ## Bronnen
 

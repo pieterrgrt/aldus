@@ -14,28 +14,28 @@ Een deel van de verordening gold al. Sinds 2 februari 2025 zijn de verboden prak
 
 ## Wat sinds gisteren geldt
 
-Het belangrijkste nieuwe deel zijn de **transparantieverplichtingen van artikel 50**. Wie een AI-systeem aanbiedt dat rechtstreeks met mensen communiceert, moet ervoor zorgen dat mensen weten dat ze met een machine praten. Aanbieders van systemen die synthetische tekst, beeld, audio of video maken, moeten die uitvoer machineleesbaar markeren. Wie deepfakes inzet, moet dat kenbaar maken.
+Het belangrijkste nieuwe deel zijn de transparantieverplichtingen van artikel 50. Wie een AI-systeem aanbiedt dat rechtstreeks met mensen communiceert, moet ervoor zorgen dat mensen weten dat ze met een machine praten. Aanbieders van systemen die synthetische tekst, beeld, audio of video maken, moeten die uitvoer machineleesbaar markeren. Wie deepfakes inzet, moet dat kenbaar maken.
 
 Voor die markeringsplicht geldt een overgangstermijn. Systemen die al vóór 2 augustus op de markt waren, hebben tot 2 december 2026 om eraan te voldoen (het nieuwe artikel 111, lid 4).
 
-Daarnaast heeft de Europese Commissie sinds gisteren haar **handhavingsbevoegdheden tegenover aanbieders van AI-modellen voor algemene doeleinden**. De boetes van artikel 101 gelden vanaf deze datum. De verplichtingen zelf bestonden al een jaar; nu kunnen er ook boetes op volgen.
+Daarnaast heeft de Europese Commissie sinds gisteren haar handhavingsbevoegdheden tegenover aanbieders van AI-modellen voor algemene doeleinden. De boetes van artikel 101 gelden vanaf deze datum. De verplichtingen zelf bestonden al een jaar; nu kunnen er ook boetes op volgen.
 
 ## Wat is uitgesteld
 
 De eisen voor hoogrisicosystemen (hoofdstuk III, afdelingen 1 tot en met 3) gelden nu:
 
-- vanaf **2 december 2027** voor systemen uit bijlage III, zoals kredietbeoordeling, werving en selectie, onderwijs en toegang tot essentiële diensten;
-- vanaf **2 augustus 2028** voor systemen die onder de productwetgeving van bijlage I vallen, zoals medische hulpmiddelen en machines.
+- vanaf 2 december 2027 voor systemen uit bijlage III, zoals kredietbeoordeling, werving en selectie, onderwijs en toegang tot essentiële diensten;
+- vanaf 2 augustus 2028 voor systemen die onder de productwetgeving van bijlage I vallen, zoals medische hulpmiddelen en machines.
 
 Ook de nationale regulatory sandboxes hoeven pas op 2 augustus 2027 operationeel te zijn.
 
 ## Wat nieuw is
 
-De Omnibus schuift niet alleen op. Hij voegt ook iets toe: een verbod op AI-systemen die niet-consensueel intiem beeldmateriaal of beeldmateriaal van seksueel misbruik van kinderen maken, de zogenoemde nudify-apps. Dat verbod geldt vanaf 2 december 2026.
+De Omnibus voegt ook een verbod toe op AI-systemen die niet-consensueel intiem beeldmateriaal of beeldmateriaal van seksueel misbruik van kinderen maken, de zogenoemde nudify-apps. Dat verbod geldt vanaf 2 december 2026.
 
-## Wat dit betekent
+## Voor organisaties
 
-Voor de meeste organisaties is de vraag van deze week dus niet "wat moeten we in 2027?", maar "zit er ergens een chatbot, een tekstgenerator of een beeldgenerator in onze producten?" Zo ja, dan gelden de transparantieplichten nu. Wie hoogrisicosystemen bouwt of inzet, heeft zestien maanden extra gekregen. Hoe je die tijd het beste gebruikt, is het onderwerp van een volgend stuk.
+Voor de meeste organisaties is de vraag van deze week dus of er ergens een chatbot, een tekstgenerator of een beeldgenerator in hun producten zit. Zo ja, dan gelden de transparantieplichten nu. Wie hoogrisicosystemen bouwt of inzet, heeft zestien maanden extra gekregen. Hoe je die tijd het beste gebruikt, is het onderwerp van een volgend stuk.
 
 ## Bronnen
 
