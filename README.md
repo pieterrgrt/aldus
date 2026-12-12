@@ -69,7 +69,7 @@ date: 2026-03-01
 
 `date` bepaalt de volgorde (nieuwste bovenaan).
 
-**Concepten.** Zet `concept: true` bovenaan een stuk of project. Dan zie je het wel tijdens `npm start` (met het label *Concept*), maar komt het niet op de echte site. Het consultancy-gedeelte staat aan (`klaar: true` in `src/_data/consultancy.js`); met `false` haal je het, inclusief de link in de kop, weer van alduslab.eu. De vaste producten met prijs (agentscan, regelcheck, …) staan onder `aanbod` in hetzelfde bestand. De kop *Projecten* verschijnt pas als er een project zonder `concept: true` is.
+**Concepten.** Zet `concept: true` bovenaan een stuk of project. Dan zie je het wel tijdens `npm start` (met het label *Concept*), maar komt het niet op de echte site. Het consultancy-gedeelte staat aan (`klaar: true` in `src/_data/consultancy.js`); met `false` haal je het, inclusief de link in de kop, weer van alduslab.eu. De vaste soorten opdrachten (agentscan, regelcheck, …) staan onder `aanbod` in hetzelfde bestand, zonder prijs: die spreekt Pieter per organisatie af (sinds 12-12-2026). De kop *Projecten* verschijnt pas als er een project zonder `concept: true` is.
 
 ## Winkel
 
