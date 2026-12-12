@@ -1,9 +1,8 @@
 // Vaste teksten van de site (menu, knoppen, kopjes) en de adressen van de vaste pagina's,
-// per taal. De teksten van stukken, projecten en producten staan in hun eigen bestanden.
+// per taal (nu alleen Nederlands). De teksten van stukken, projecten en producten staan in hun eigen bestanden.
 export default {
   nl: {
     locale: "nl-NL",
-    andere: { taal: "en", naam: "English" },
     url: {
       home: "/",
       stukken: "/stukken/",
@@ -56,62 +55,5 @@ export default {
     voetmenu: "Over deze site",
     geenZoekindex: "De zoekindex ontbreekt. Die ontstaat bij npm run build, niet bij npm start.",
     nietGevonden: "Deze pagina bestaat niet (meer). Probeer te <a href=\"/zoeken/\">zoeken</a>, of kijk bij <a href=\"/stukken/\">alle stukken</a>.",
-  },
-
-  en: {
-    locale: "en-GB",
-    andere: { taal: "nl", naam: "Nederlands" },
-    url: {
-      home: "/en/",
-      stukken: "/en/articles/",
-      zoeken: "/en/search/",
-      consultancy: "/en/consulting/",
-      winkel: "/en/shop/",
-      nieuwsbrief: "/en/newsletter/",
-      over: "/en/about/",
-      colofon: "/en/colophon/",
-      privacy: "/en/privacy/",
-      voorwaarden: "/en/terms/",
-      feed: "/en/feed.xml",
-    },
-    hoofdmenu: "Main menu",
-    zoeken: "Search",
-    alleStukken: "All articles",
-    nieuwsbrief: "Newsletter",
-    recent: "Recent",
-    minLezen: "min read",
-    concept: "Draft",
-
-    watIkDoe: "What I do",
-    aanbod: "Services",
-    projecten: "Projects",
-    alleProjecten: "All projects",
-    opdrachtgever: "Client",
-    periode: "Period",
-    rol: "Role",
-    werk: "Work",
-    contact: "Contact",
-
-    producten: "Products",
-    alleProducten: "All products",
-    prijs: "Price",
-    soort: "Type",
-    levering: "Delivery",
-    voor: "For",
-    bestellen: "Order",
-    bestellenPerMail: "Order by email",
-
-    emailadres: "Email address",
-    emailVoorbeeld: "you@example.com",
-    aanmelden: "Subscribe",
-
-    over: "About",
-    colofon: "Colophon",
-    privacy: "Privacy",
-    voorwaarden: "Terms",
-    rss: "RSS",
-    voetmenu: "About this site",
-    geenZoekindex: "The search index is missing. It is created by npm run build, not by npm start.",
-    nietGevonden: "This page does not exist (any more). Try <a href=\"/en/search/\">searching</a>, or look among <a href=\"/en/articles/\">all articles</a>.",
   },
 };

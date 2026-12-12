@@ -1,4 +1,4 @@
-{#- Atom-feed met de nieuwste stukken in één taal. Gebruikt door src/feed.njk en src/en/feed.njk. -#}
+{#- Atom-feed met de nieuwste stukken in één taal. Gebruikt door src/feed.njk. -#}
 {%- set stukken = collections["stukken_" + taal] | eerste(20) -%}
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ taal }}">

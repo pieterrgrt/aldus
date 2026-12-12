@@ -17,18 +17,9 @@ const routes = [
   "winkel/index.html",
   "consultancy/index.html",
   "404.html",
-  "en/index.html",
-  "en/articles/index.html",
-  "en/search/index.html",
-  "en/shop/index.html",
-  "en/consulting/index.html",
-  "en/404.html",
   "over/index.html",
   "colofon/index.html",
   "privacy/index.html",
-  "en/about/index.html",
-  "en/colophon/index.html",
-  "en/privacy/index.html",
 ];
 
 for (const route of routes) {
@@ -43,8 +34,9 @@ test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
 
-test("de Engelse homepage is Engels", () => {
-  assert.match(pagina("en/index.html"), /<html[^>]+lang="en"/);
+test("de site is alleen Nederlands", () => {
+  assert.match(pagina("index.html"), /<html[^>]+lang="nl"/);
+  assert.ok(!existsSync(new URL("../_site/en/", import.meta.url)), "er staat nog een /en/-map");
 });
 
 test("de zoekindex van Pagefind is gebouwd", () => {
@@ -78,10 +70,9 @@ test("de voet linkt naar over, colofon, privacy en de persoonlijke site", () => 
   for (const href of ["/over/", "/colofon/", "/privacy/", "/feed.xml", "https://pieter.regoort.me/nl/"]) {
     assert.ok(html.includes(`href="${href}"`), href);
   }
-  assert.ok(pagina("en/index.html").includes('href="/en/about/"'));
 });
 
-for (const feed of ["feed.xml", "en/feed.xml"]) {
+for (const feed of ["feed.xml"]) {
   test(`/${feed} is een Atom-feed met de stukken`, () => {
     const xml = pagina(feed);
     assert.match(xml, /^<\?xml/);
@@ -99,7 +90,6 @@ test("sitemap en robots.txt", () => {
 
 test("de 404-pagina wijst naar zoeken", () => {
   assert.match(pagina("404.html"), /href="\/zoeken\/"/);
-  assert.match(pagina("en/404.html"), /href="\/en\/search\/"/);
 });
 
 test("de concept-voorwaarden staan niet op de echte site", () => {

@@ -92,19 +92,19 @@ betaallink: "https://…"
 
 ## Portfolio
 
-Het portfolio (sites en apps) staat sinds 11-12-2026 op pieter.regoort.me, onder *hulp met agents* (`~/repos/portfolio/projecten.py`). `/portfolio/` en `/en/portfolio/` sturen daar met een 301 naartoe (`docker/nginx.conf`).
+Het portfolio (sites en apps) staat sinds 11-12-2026 op pieter.regoort.me, onder *hulp met agents* (`~/repos/portfolio/projecten.py`). `/portfolio/` (en het oude `/en/portfolio/`) sturen daar met een 301 naartoe (`docker/nginx.conf`).
 
 ## Over, colofon, privacy en voorwaarden
 
-- `/over/` (`/en/about/`): wie Aldus Lab schrijft, met een link naar pieter.regoort.me. Tekst in `src/over.md` en `src/en/over.md`.
-- `/colofon/`, `/privacy/` en `/voorwaarden/` (Engels: `/en/colophon/`, `/en/privacy/`, `/en/terms/`) halen naam, e-mail, KvK, btw en adres uit `src/_data/juridisch.js`. Lege velden verschijnen niet. **Vul KvK, btw en adres in zodra je verkoopt.**
+- `/over/`: wie Aldus Lab schrijft, met een link naar pieter.regoort.me. Tekst in `src/over.md`.
+- `/colofon/`, `/privacy/` en `/voorwaarden/` halen naam, e-mail, KvK, btw en adres uit `src/_data/juridisch.js`. Lege velden verschijnen niet. **Vul KvK, btw en adres in zodra je verkoopt.**
 - De voorwaarden zijn een concept: alleen zichtbaar bij `npm start`, tot `voorwaardenKlaar: true` in `src/_data/juridisch.js`.
 - De privacyverklaring noemt veertien dagen serverlogs (de nginx op de server). De container houdt zelf geen logboek bij (`access_log off` in `docker/nginx.conf`). Het blok over de nieuwsbrief verschijnt vanzelf zodra de lijst-UUID is ingevuld.
 - Alle links staan in de voet van elke pagina.
 
 ## Feed, sitemap en delen
 
-- **RSS:** `/feed.xml` en `/en/feed.xml` (Atom), met de twintig nieuwste stukken in volledige tekst.
+- **RSS:** `/feed.xml` (Atom), met de twintig nieuwste stukken in volledige tekst.
 - **Zoekmachines:** `/sitemap.xml` en `/robots.txt` worden bij het bouwen gemaakt.
 - **Delen:** elke pagina heeft Open Graph-tags. De deelafbeelding is `src/og.png` (1200×630).
 
@@ -116,26 +116,9 @@ Het portfolio (sites en apps) staat sinds 11-12-2026 op pieter.regoort.me, onder
 - **`add_header` niet in een `location`.** Zet je daar toch een `add_header`, dan vervallen de headers van de server; gebruik `expires` voor caching.
 - **Formulieren naar een ander domein:** voeg dat domein toe aan `form-action` in de CSP.
 
-## Engelse versie
+## Eén taal
 
-De hele site bestaat ook in het Engels, onder `/en/`: homepage, stukken (`/en/articles/`), zoeken (`/en/search/`), consultancy (`/en/consulting/`), winkel (`/en/shop/`) en nieuwsbrief (`/en/newsletter/`). Rechtsboven in elke pagina staat een link naar dezelfde pagina in de andere taal; bestaat die nog niet, dan gaat de link naar de homepage.
-
-- **Een stuk vertalen.** Zet de vertaling in `src/en/stukken/` met **dezelfde bestandsnaam** als het Nederlandse stuk; zo weet de site welke twee bij elkaar horen. Het Engelse adres kies je met `slug`:
-
-  ```markdown
-  ---
-  title: In praise of white space
-  slug: in-praise-of-white-space
-  samenvatting: Why a page that says nothing sometimes says the most.
-  date: 2026-08-02
-  ---
-  ```
-
-  Projecten en producten gaan net zo, in `src/en/consultancy/` en `src/en/winkel/`. Een stuk zonder vertaling staat gewoon alleen op de Nederlandse site.
-- **Vaste teksten** (menu, knoppen, kopjes) en de adressen van de vaste pagina's staan per taal in `src/_data/teksten.js`.
-- **Teksten in de gegevensbestanden** (`site.js`, `consultancy.js`, `nieuwsbrief.js`, `winkel.js`) hebben hun Engelse versie onder `en`. Wat daar niet staat, zoals e-mailadres of `klaar`, geldt voor beide talen.
-- **Nieuwsbrief.** Engelse lezers melden zich aan voor dezelfde lijst; de pagina zegt dat de nieuwsbrief in het Nederlands is. Een aparte Engelse lijst: zet `lijst` onder `en` in `src/_data/nieuwsbrief.js`.
-- **Zoeken** maakt vanzelf een aparte index per taal.
+Sinds 12-12-2026 is de site alleen Nederlands. De Engelse versie onder `/en/` is weg; de oude Engelse adressen sturen met een 301 door naar dezelfde pagina in het Nederlands, of anders naar de homepage (`docker/nginx.conf`, blok `location ^~ /en/`). Een stuk staat er in één taal en wordt niet meer vertaald. De code kan nog meer talen aan (`teksten.js` per taal, `lib/in-taal.js`, collecties per taal in `eleventy.config.js`), maar er staat er één in.
 
 ## Indeling
 
@@ -143,11 +126,10 @@ De hele site bestaat ook in het Engels, onder `/en/`: homepage, stukken (`/en/ar
 src/
   _data/site.js           titel, ondertitel, domein
   _includes/layouts/      base.njk (elke pagina), artikel.njk (een stuk), en de opbouw
-                          van homepage, overzicht, consultancy en winkel (voor beide talen)
-  _data/teksten.js        vaste teksten en adressen, per taal
+                          van homepage, overzicht, consultancy en winkel
+  _data/teksten.js        vaste teksten (menu, knoppen) en adressen
   css/style.css           alle typografie en kleuren
   stukken/*.md            de artikelen
-  en/                     de Engelse versie, met dezelfde indeling (en.11tydata.js zet de taal)
   consultancy/*.md        de projecten
   winkel/*.md             de producten in de winkel
   _data/consultancy.js    introductie, soorten werk, contact, aan/uit
@@ -155,7 +137,7 @@ src/
   _data/nieuwsbrief.js    adres van Listmonk, lijst-UUID, tekst bij het formulier
   _includes/partials/     aanmeldformulier, contactblok
   index.njk               homepage
-  over.md, colofon.md, privacy.md, voorwaarden.md   vaste pagina's (en in src/en/)
+  over.md, colofon.md, privacy.md, voorwaarden.md   vaste pagina's
   feed.njk, sitemap.njk, robots.njk                RSS, sitemap en robots.txt
   js/zoeken.js            zoekbalk (Pagefind)
   _data/juridisch.js      naam, KvK, btw, adres voor colofon, privacy en voorwaarden
@@ -174,7 +156,7 @@ listmonk/                 Docker-opzet voor Listmonk
 radar/                    regelgevingsradar (Miniflux → Claude → overzicht)
 scripts/                  hulpscripts, zoals de Substack-import
 eleventy.config.js        Eleventy-instellingen
-lib/in-taal.js            kiest de Engelse of Nederlandse teksten uit de gegevensbestanden
+lib/in-taal.js            kiest teksten per taal uit de gegevensbestanden (nu alleen nl)
 ```
 
 ## Huisstijl

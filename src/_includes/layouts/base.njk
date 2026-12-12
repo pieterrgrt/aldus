@@ -1,4 +1,3 @@
-{%- set vertaling = collections.all | vertaling(page.inputPath) -%}
 <!doctype html>
 <html lang="{{ taal }}">
 <head>
@@ -7,10 +6,6 @@
   <title>{% if title %}{{ title }} — {% endif %}{{ site.titel }}</title>
   <meta name="description" content="{{ samenvatting or site.ondertitel }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  {%- if vertaling %}
-  <link rel="alternate" hreflang="{{ taal }}" href="{{ site.url }}{{ page.url }}">
-  <link rel="alternate" hreflang="{{ t.andere.taal }}" href="{{ site.url }}{{ vertaling }}">
-  {%- endif %}
   <meta property="og:site_name" content="{{ site.titel }}">
   <meta property="og:type" content="{{ ogType or 'website' }}">
   <meta property="og:title" content="{{ title or site.titel }}">
@@ -45,7 +40,6 @@
       {% if consultancy.klaar or eleventy.env.runMode != "build" %}<a href="{{ t.url.consultancy }}"{% if onderdeel == "consultancy" %} aria-current="page"{% endif %}>{{ consultancy.titel }}</a>{% endif %}
       {% if winkel.klaar or eleventy.env.runMode != "build" %}<a href="{{ t.url.winkel }}"{% if onderdeel == "winkel" %} aria-current="page"{% endif %}>{{ winkel.titel }}</a>{% endif %}
       {% if nieuwsbrief.lijst or eleventy.env.runMode != "build" %}<a href="{{ t.url.nieuwsbrief }}"{% if onderdeel == "nieuwsbrief" %} aria-current="page"{% endif %}>{{ t.nieuwsbrief }}</a>{% endif %}
-      <a class="taal" href="{{ vertaling or teksten[t.andere.taal].url.home }}" hreflang="{{ t.andere.taal }}" lang="{{ t.andere.taal }}">{{ t.andere.naam }}</a>
     </nav>
   </header>
   <main id="inhoud">

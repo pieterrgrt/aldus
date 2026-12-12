@@ -60,15 +60,6 @@ export default function (eleventyConfig) {
     );
   }
 
-  // Adres van dezelfde pagina in de andere taal, of niets als die (nog) niet bestaat.
-  // Een pagina en zijn vertaling hebben dezelfde bestandsnaam: src/x ↔ src/en/x.
-  eleventyConfig.addFilter("vertaling", (alle, inputPath) => {
-    const ander = inputPath.startsWith("./src/en/")
-      ? inputPath.replace("./src/en/", "./src/")
-      : inputPath.replace("./src/", "./src/en/");
-    return alle.find((p) => p.inputPath === ander)?.url;
-  });
-
   eleventyConfig.addFilter("datum", (d, taal = "nl") => datumNotatie[taal].format(d));
   eleventyConfig.addFilter("isoDatum", (d) => d.toISOString().slice(0, 10));
   eleventyConfig.addFilter("jaar", (d) => d.getUTCFullYear());
