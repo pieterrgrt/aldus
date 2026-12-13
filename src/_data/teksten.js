@@ -17,6 +17,7 @@ export default {
       feed: "/feed.xml",
     },
     hoofdmenu: "Hoofdmenu",
+    naarInhoud: "Naar de inhoud",
     zoeken: "Zoeken",
     alleStukken: "Alle stukken",
     nieuwsbrief: "Nieuwsbrief",

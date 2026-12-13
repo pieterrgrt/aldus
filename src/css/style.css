@@ -103,6 +103,21 @@ body {
 
 :focus-visible { outline: 2px solid var(--blauw); outline-offset: 3px; border-radius: 2px; }
 
+/* Skiplink: onzichtbaar tot hij focus krijgt (Tab als eerste toets). */
+.naar-inhoud {
+  position: absolute;
+  left: var(--marge);
+  top: 0;
+  transform: translateY(-120%);
+  padding: 0.5rem 0.75rem;
+  background: var(--papier);
+  color: var(--blauw);
+  font-family: var(--sans);
+  font-size: var(--klein);
+  z-index: 10;
+}
+.naar-inhoud:focus { transform: none; }
+
 /* ── Kop: woordmerk „aldus”, menu rechts ─────────────────────────── */
 .kop {
   display: flex;
