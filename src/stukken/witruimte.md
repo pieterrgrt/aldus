@@ -16,6 +16,6 @@ Drie dingen maken het verschil tussen een tekst die je leest en een tekst die je
 
 Het is verleidelijk om een pagina te vullen. Er is altijd nog een blok, een knop, een aanbeveling die erbij kan. Maar elke toevoeging vraagt aandacht, en aandacht is precies wat de lezer aan de tekst wil geven.
 
-### Een proef
+## Een proef
 
 Lees deze alinea en let op hoe vaak je oog terugspringt. Is de regel te lang, dan zoek je het begin van de volgende regel; is hij te kort, dan hakkelt het ritme. Op deze site staat de maat op ongeveer vijfenzestig tekens.

@@ -30,6 +30,22 @@ for (const route of routes) {
   });
 }
 
+test("geen stuk slaat een kopniveau over", () => {
+  const map = new URL("../_site/stukken/", import.meta.url);
+  for (const naam of readdirSync(map, { withFileTypes: true })) {
+    if (!naam.isDirectory()) continue;
+    const pad = `stukken/${naam.name}/index.html`;
+    if (!existsSync(new URL(`../_site/${pad}`, import.meta.url))) continue;
+    const html = pagina(pad);
+    const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+    let vorige = 1;
+    for (const [, n] of main.matchAll(/<h([1-6])[\s>]/g)) {
+      assert.ok(Number(n) <= vorige + 1, `${pad}: h${vorige} gevolgd door h${n}`);
+      vorige = Number(n);
+    }
+  }
+});
+
 test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
