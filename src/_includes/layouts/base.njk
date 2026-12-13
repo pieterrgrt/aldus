@@ -33,7 +33,7 @@
 </head>
 <body>
   <header class="kop">
-    <a class="merk" href="{{ t.url.home }}"><img src="/merk/aldus-beeldmerk.svg" alt="" width="40" height="40">{{ site.titel }}</a>
+    <a class="merk" href="{{ t.url.home }}" aria-label="{{ site.titel }}">{% set klasse = "woordmerk-kop" %}{% include "partials/woordmerk.njk" %}</a>
     <nav aria-label="{{ t.hoofdmenu }}">
       <a href="{{ t.url.zoeken }}"{% if page.url == t.url.zoeken %} aria-current="page"{% endif %}>{{ t.zoeken }}</a>
       <a href="{{ t.url.stukken }}"{% if page.url == t.url.stukken %} aria-current="page"{% endif %}>{{ t.alleStukken }}</a>
@@ -55,7 +55,7 @@
       <a href="{{ site.auteurUrl }}/{{ taal }}/">{{ site.auteurUrl | replace("https://", "") }}</a>
     </nav>
     <p>{{ site.titel }} · {{ site.url | replace("https://", "") }}</p>
-    <span class="woordmerk" aria-hidden="true">{{ site.titel }}</span>
+    <span class="woordmerk">{% set klasse = "woordmerk-voet" %}{% include "partials/woordmerk.njk" %}</span>
   </footer>
 </body>
 </html>

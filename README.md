@@ -160,9 +160,10 @@ lib/in-taal.js            kiest teksten per taal uit de gegevensbestanden (nu al
 
 ## Huisstijl
 
-Afgeleid van het beeldmerk (zie `docs/merk/`).
+Merk sinds december 2026: het woordmerk „aldus” en het losse teken van aanhalingstekens (zie `docs/merk/`).
 
-- **Beeldmerk:** `src/merk/aldus-beeldmerk.svg` (wit rondje, blauwe letters) en `aldus-beeldmerk-rand.svg` (met de grijze rand, voor op wit). Ook favicon en app-icoon.
+- **Woordmerk:** `src/merk/aldus-woordmerk.svg` (tekens blauw, woord inkt), `-blauw` en `-wit`. In kop en voet staat het inline (`src/_includes/partials/woordmerk.njk`), zodat het de kleuren van het donkere thema volgt.
+- **Beeldmerk:** `src/merk/aldus-beeldmerk.svg` (blauw), `-wit`, en `aldus-tegel.svg` (wit teken op blauw vlak) voor favicon, app-icoon en profielfoto.
 - **Kleur:** Aldus-blauw `#0d3793` op wit. Tekst `#161a26`, gedempt `#555c70`, lijnen `#e5e5e5`. Donkere modus volgt de systeeminstelling.
 - **Letters:** Helvetica (vet) voor merknaam, koppen en interface, net als het logo. Source Serif 4 voor lopende tekst, zelf gehost vanuit een npm-pakket. Helvetica is een licentieletter en wordt niet meegeleverd: Apple-apparaten tonen de echte Helvetica, Windows en Android vallen terug op Arial.
 - **Maat:** ca. 65 tekens per regel, tekst 18–21 px, regelafstand 1,6. Verticale afstanden zijn veelvouden van één regel (`--ruimte`).

@@ -74,7 +74,7 @@ In Listmonk, onder **Settings**:
 
 Onder **Lists → New**: naam `Aldus`, type **Public**, opt-in **Double**. Open de lijst en kopieer het lange ID (UUID) en het getal (ID); die heb je zo nodig.
 
-Onder **Campaigns → Templates**: pas de standaardtemplate aan (logo `https://alduslab.eu/merk/aldus-beeldmerk-512.png`, blauw `#0d3793`) en zet hem als standaard.
+Onder **Campaigns → Templates**: pas de standaardtemplate aan (logo `https://alduslab.eu/merk/aldus-woordmerk-1200.png`, blauw `#0d3793`) en zet hem als standaard.
 
 ## 3. Abonnees overzetten van Substack
 
