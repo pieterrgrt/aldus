@@ -30,6 +30,15 @@ for (const route of routes) {
   });
 }
 
+test("elke pagina begint met een skiplink naar #inhoud", () => {
+  for (const route of routes) {
+    const html = pagina(route);
+    const body = html.slice(html.indexOf("<body"));
+    assert.match(body, /^<body[^>]*>\s*<a class="naar-inhoud" href="#inhoud">/, route);
+    assert.match(html, /<main id="inhoud">/, route);
+  }
+});
+
 test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
