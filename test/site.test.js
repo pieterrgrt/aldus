@@ -120,3 +120,11 @@ test("de 404-pagina wijst naar zoeken", () => {
 test("de concept-voorwaarden staan niet op de echte site", () => {
   assert.ok(!existsSync(new URL("../_site/voorwaarden/index.html", import.meta.url)));
 });
+
+// Synoptikon en Wunderkammer staan voorlopig niet in de winkel (concept: true).
+test("Synoptikon en Wunderkammer staan niet in de winkel", () => {
+  for (const product of ["synoptikon", "wunderkammer"]) {
+    assert.ok(!existsSync(new URL(`../_site/winkel/${product}/index.html`, import.meta.url)));
+    assert.doesNotMatch(pagina("winkel/index.html"), new RegExp(`/winkel/${product}/`));
+  }
+});

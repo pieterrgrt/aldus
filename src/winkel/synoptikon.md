@@ -1,4 +1,5 @@
 ---
+concept: true
 title: Synoptikon
 samenvatting: Een webapp voor rechtsvergelijking. Per rechtsvraag staan de stelsels in kolommen naast elkaar, met de originele wettekst, een vertaling en een eigen analyse.
 soort: Webapp
