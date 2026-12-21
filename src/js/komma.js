@@ -32,6 +32,7 @@
         .then(() => k.animate(
           [{ transform: `translate(${-vx * s * 0.6}px, ${-vy * s * 0.6}px) rotate(${-rot / 2}deg) scale(${groei / 2})` }, { transform: "none" }],
           { duration: 700, delay: 200 + Math.random() * 300, easing: "cubic-bezier(.1,.6,.2,1)", fill: "backwards" }).finished)
+        .catch(() => {})
         .then(() => { uit.cancel(); if (++klaar === komma.length) bezig = false; });
     }
   });
