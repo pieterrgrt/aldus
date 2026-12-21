@@ -30,11 +30,12 @@
   <link rel="stylesheet" href="/css/style.css">
   <script src="/js/verschijn.js" defer></script>
   <script src="/js/wiel.js" defer></script>
+  <script src="/js/komma.js" defer></script>
 </head>
 <body>
   <a class="naar-inhoud" href="#inhoud">{{ t.naarInhoud }}</a>
   <header class="kop">
-    <a class="merk" href="{{ t.url.home }}" aria-label="{{ site.titel }}">{% set klasse = "woordmerk-kop" %}{% include "partials/woordmerk.njk" %}</a>
+    <a class="merk" href="{{ t.url.home }}" aria-label="{{ site.titel }}">{% include "partials/kommalogo.njk" %}</a>
     <nav aria-label="{{ t.hoofdmenu }}">
       <a href="{{ t.url.zoeken }}"{% if page.url == t.url.zoeken %} aria-current="page"{% endif %}>{{ t.zoeken }}</a>
       <a href="{{ t.url.stukken }}"{% if page.url == t.url.stukken %} aria-current="page"{% endif %}>{{ t.alleStukken }}</a>
