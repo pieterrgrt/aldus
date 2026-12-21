@@ -1,5 +1,17 @@
 # Merk
 
+## Komma van komma's (sinds 21 december 2026)
+
+Gekozen door Pieter na drie rondes (stekker, speling, kommaveld; zie `docs/merk/komma/`).
+
+- **Het teken:** één grote harde komma, gevuld met 138 kleine rechtopstaande komma's. Linksboven zijn ze hard (vierkante kop, rechte staart: de komma uit het merk van 13-12), naar rechtsonder gaan ze geleidelijk over in een serifkomma (ronde kop, gebogen staart met punt).
+- **Klein:** op 16–32 px vloeit het veld samen tot één massieve harde komma. De favicon en het app-icoon zijn daarom die ene komma, wit op een blauw vlak.
+- **In de kop:** het teken naast het woord „aldus” (zonder aanhalingstekens). Met de muis erop vliegen de komma's van de cursor weg door het scherm, groeien onderweg en komen terug (`src/js/komma.js`). Niet op aanraakschermen en niet bij *minder beweging*.
+- **Bestanden:** `src/merk/aldus-komma.svg` (blauw), `-wit.svg`, `-profiel.svg` en `aldus-komma-profiel-1080.png` (profielfoto Substack, Instagram; wit op blauwe cirkel). Alles komt uit `docs/merk/komma/maak.py`; draai dat opnieuw na een wijziging, ook voor de kop (`src/_includes/partials/kommalogo.njk`).
+- Het woordmerk „aldus” hieronder blijft in de voet en de nieuwsbrief tot er een besluit over is.
+
+## Merk van 13 december 2026
+
 Sinds 13 december 2026 heeft Aldus een nieuw merk, gekozen door Pieter uit zes richtingen (canvas *Aldus – logorichtingen*, varianten A en F).
 
 ## Twee vormen

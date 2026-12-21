@@ -130,9 +130,19 @@ body {
 }
 .merk {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-end;
+  gap: 0.45rem;
   text-decoration: none;
+  position: relative;
+  z-index: 50;
 }
+/* Niets mag de pagina opzij laten scrollen: het woordwiel (.rol) is bewust breder
+   dan zijn woord, en de komma's uit de kop vliegen tot buiten het scherm. */
+html { overflow-x: clip; }
+/* Komma van komma's (docs/merk/README.md); bij hover vliegen de komma's weg (js/komma.js) */
+.komma-logo { display: block; height: 2.6rem; width: auto; overflow: visible; fill: var(--blauw); }
+.komma-logo use { transform-box: fill-box; transform-origin: center; }
+.komma-woord { display: block; height: 1.45rem; width: auto; margin-bottom: 0.55rem; }
 .woordmerk-kop { display: block; height: 1.9rem; width: auto; }
 .wm-tekens { fill: var(--blauw); }
 .wm-woord { fill: var(--inkt); transition: fill 0.15s; }
