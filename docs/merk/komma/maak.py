@@ -48,7 +48,8 @@ wm = open(os.path.join(ROOT, "src/_includes/partials/woordmerk.njk")).read()
 woord = re.search(r'<path class="wm-woord" d="([^"]+)"', wm).group(1)
 partial = ('{# Merk: komma van komma\'s + woord "aldus". Gemaakt door docs/merk/komma/maak.py; niet met de hand bewerken. #}\n'
   f'<svg class="komma-logo" viewBox="{vb}" aria-hidden="true" focusable="false"><defs>{defs}</defs><g class="kl-veld">{uses}</g></svg>'
-  f'<svg class="komma-woord" viewBox="45 23 173 55" aria-hidden="true" focusable="false"><path class="wm-woord" d="{woord}"/></svg>\n')
+  # Het woord is bewust boven de x-hoogte afgesneden: l en d staan even hoog als a, u, s (Pieter, 21-12-2026).
+  f'<svg class="komma-woord" viewBox="37 36 182 52" aria-hidden="true" focusable="false"><path class="wm-woord" d="{woord}"/></svg>\n')
 open(os.path.join(ROOT, "src/_includes/partials/kommalogo.njk"), "w").write(partial)
 
 # Losse bestanden
