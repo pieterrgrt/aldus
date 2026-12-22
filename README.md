@@ -34,7 +34,6 @@ Maak een nieuw bestand in `src/stukken/`, bijvoorbeeld `src/stukken/mijn-stuk.md
 ---
 title: Titel van het stuk
 samenvatting: Eén zin die onder de titel en in het overzicht staat.
-stekker: Woord
 date: 2026-10-01
 ---
 
@@ -45,7 +44,7 @@ citaten met `>`, en voetnoten.[^1]
 ```
 
 De bestandsnaam wordt het adres: `mijn-stuk.md` → `/stukken/mijn-stuk/`.
-Het stuk verschijnt vanzelf op de homepage (schakelbord: vijf nieuwste, lijst: acht nieuwste) en in *Alle stukken* (per jaar).
+Het stuk verschijnt vanzelf op de homepage (rolodex: een kaart per stuk, lijst: acht nieuwste) en in *Alle stukken* (per jaar).
 
 ## Consultancy
 
@@ -164,9 +163,9 @@ lib/in-taal.js            kiest teksten per taal uit de gegevensbestanden (nu al
 Stijl sinds 22 december 2026: Nu-Brutalism. Uitgewerkt in `docs/merk/README.md`.
 
 - **Merk:** de komma van komma's met het woord „aldus”, wit op blauw, in kop en voet (`src/_includes/partials/kommalogo.njk`, gemaakt door `docs/merk/komma/maak.py`).
-- **Kleur:** volle vlakken in Aldus-blauw `#0d3793`, wit en zwart. Geel `#ffd800` alleen voor de kabel, de focusrand en gemarkeerde tekst. De donkere modus volgt de systeeminstelling: het blauw blijft, het papier wordt zwart.
+- **Kleur:** volle vlakken in Aldus-blauw `#0d3793`, wit en zwart. Geel `#ffd800` alleen voor de focusrand en gemarkeerde tekst. De donkere modus volgt de systeeminstelling: het blauw blijft, het papier wordt zwart.
 - **Letters:** Archivo (koppen, cijfers, bediening) en Source Serif 4 (lopende tekst), allebei SIL Open Font License en zelf gehost vanuit een npm-pakket. Licenties in `lib/fonts/`.
 - **Maat:** vier vaste maten voor Archivo (`--reus`, `--groot`, `--kop`, `--klein`); lopende tekst ca. 65 tekens per regel, 17–20 px, regelafstand 1,6. Lijnen 2 px, geen ronde hoeken, geen schaduw.
-- **Schakelbord:** de homepage toont de vijf nieuwste stukken als stekkers (`src/js/schakelbord.js`). Het woord staat als `stekker` bovenaan het stuk (hooguit 9 tekens); zonder `stekker` staat de datum er.
+- **Rolodex:** de homepage opent met een rolodex, één kaart per stuk (`src/js/molen.js`, tekening in `src/js/rolodex.js`). De tekenengine is [Hairline](https://github.com/lucasmarkes/hairline) (MIT, `src/js/hairline.js`, ongewijzigd).
 
 Alles staat als variabelen bovenaan `src/css/style.css`.

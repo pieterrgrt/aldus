@@ -61,17 +61,17 @@ test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
 
-// Het schakelbord toont de vijf nieuwste stukken; zonder JavaScript zijn het gewone links.
-test("het schakelbord heeft vijf stukken, met de nieuwste in de kop", () => {
+// De rolodex heeft één kaart per stuk; zonder JavaScript staat het nieuwste stuk er als gewone link.
+test("de rolodex heeft een kaart per stuk, met de nieuwste in de kop", () => {
   const html = pagina("index.html");
-  const bord = html.slice(html.indexOf('<section class="bord"'), html.indexOf("</section>"));
-  const rijen = [...bord.matchAll(/<li><a href="([^"]+)" data-woord="([^"]+)"/g)];
-  assert.equal(rijen.length, 5);
-  for (const [, url, woord] of rijen) {
-    assert.ok(existsSync(new URL(`../_site${url}index.html`, import.meta.url)), url);
-    assert.ok(woord.length <= 9, `stekker "${woord}" is langer dan 9 tekens en past niet op de telefoon`);
-  }
-  assert.match(bord, new RegExp(`<h2 class="bord-titel"><a href="${rijen[0][1]}">`));
+  const molen = html.slice(html.indexOf('<section class="molen"'), html.indexOf("</section>"));
+  const kaarten = [...molen.matchAll(/<li><a href="([^"]+)" data-dag="([\d.]+)" data-datum="[^"]+" data-iso="([^"]+)">/g)];
+  const stukken = htmlPaginas.filter((f) => /^stukken\/[^/]+\/index\.html$/.test(f));
+  assert.equal(kaarten.length, Math.min(30, stukken.length));
+  for (const [, url] of kaarten) assert.ok(existsSync(new URL(`../_site${url}index.html`, import.meta.url)), url);
+  const datums = kaarten.map((k) => k[3]);
+  assert.deepEqual(datums, [...datums].sort().reverse());
+  assert.ok(molen.includes(`<h2 class="molen-titel"><a href="${kaarten[0][1]}">`));
 });
 
 test("de site is alleen Nederlands", () => {
