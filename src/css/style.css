@@ -107,7 +107,8 @@ body {
 
 /* Elk vlak loopt over de volle breedte; de inhoud blijft binnen het raster. */
 .kop, .voet, main > *, .artikel > * { padding-inline: var(--zij); }
-main > .artikel, main > .bord { padding-inline: 0; }
+main > .artikel, main > .bord, main > noscript { padding-inline: 0; }
+noscript > .vlak { padding-inline: var(--zij); border-top: var(--lijn); }
 
 /* Skiplink: onzichtbaar tot hij focus krijgt (Tab als eerste toets). */
 .naar-inhoud {
