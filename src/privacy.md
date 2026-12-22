@@ -10,7 +10,7 @@ permalink: /privacy/
 
 ## Wie
 
-{{ juridisch.naam }} ({{ juridisch.handelsnaam }}) is verantwoordelijk voor de verwerking van persoonsgegevens op deze site. Contact: [{{ juridisch.email }}](mailto:{{ juridisch.email }}). Verdere gegevens staan in het [colofon](/colofon/).
+{{ juridisch.naam }} ({{ juridisch.handelsnaam }}) is verantwoordelijk voor de verwerking van persoonsgegevens op deze site. Adres: Marchlewskistraße 63, 10243 Berlijn, Duitsland. Contact: [{{ juridisch.email }}](mailto:{{ juridisch.email }}). Verdere gegevens staan in het [impressum](/impressum/).
 
 ## Bezoeken
 
@@ -30,6 +30,6 @@ Meld je je aan voor de nieuwsbrief, dan bewaar ik je e-mailadres (en je naam, al
 {% endif %}
 ## Je rechten
 
-Je kunt me vragen welke gegevens ik van je heb, en vragen ze te verbeteren of te verwijderen. Je kunt ook bezwaar maken tegen een verwerking. Mail daarvoor naar [{{ juridisch.email }}](mailto:{{ juridisch.email }}); ik antwoord binnen een maand. Ben je het er niet mee eens, dan kun je een klacht indienen bij de toezichthouder in je land, in Nederland de [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl).
+Je kunt me vragen welke gegevens ik van je heb, en vragen ze te verbeteren of te verwijderen. Je kunt ook bezwaar maken tegen een verwerking. Mail daarvoor naar [{{ juridisch.email }}](mailto:{{ juridisch.email }}); ik antwoord binnen een maand. Ben je het er niet mee eens, dan kun je een klacht indienen bij de [Berliner Beauftragte für Datenschutz und Informationsfreiheit](https://www.datenschutz-berlin.de) of bij de toezichthouder in je eigen land, in Nederland de [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl).
 
 <p class="meta">Bijgewerkt op {{ juridisch.bijgewerkt | datum(taal) }}.</p>

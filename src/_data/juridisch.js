@@ -17,5 +17,5 @@ export default {
   voorwaardenKlaar: false,
 
   // Datum waarop privacyverklaring en voorwaarden het laatst zijn bijgewerkt.
-  bijgewerkt: new Date("2026-12-01"),
+  bijgewerkt: new Date("2026-12-22"),
 };
