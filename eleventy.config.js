@@ -28,7 +28,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/js");
   eleventyConfig.addPassthroughCopy("src/merk");
-  eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg", "src/favicon-32.png": "favicon-32.png", "src/apple-touch-icon.png": "apple-touch-icon.png" });
+  eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg", "src/favicon-32.png": "favicon-32.png", "src/apple-touch-icon.png": "apple-touch-icon.png", "src/favicon.ico": "favicon.ico", "src/icon-192.png": "icon-192.png", "src/icon-512.png": "icon-512.png", "src/manifest.json": "manifest.json" });
   // Voor de server: /health geeft 200 zolang de site gebouwd en online is.
   eleventyConfig.addPassthroughCopy({ "src/health": "health" });
   eleventyConfig.addWatchTarget("src/css/");
