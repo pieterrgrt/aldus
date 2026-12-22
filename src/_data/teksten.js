@@ -12,6 +12,7 @@ export default {
       nieuwsbrief: "/nieuwsbrief/",
       over: "/over/",
       colofon: "/colofon/",
+      impressum: "/impressum/",
       privacy: "/privacy/",
       voorwaarden: "/voorwaarden/",
       termijnen: "/wat-geldt-wanneer/",
@@ -59,6 +60,7 @@ export default {
 
     over: "Over",
     colofon: "Colofon",
+    impressum: "Impressum",
     privacy: "Privacy",
     voorwaarden: "Voorwaarden",
     rss: "RSS",

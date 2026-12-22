@@ -59,6 +59,7 @@
     <nav aria-label="{{ t.voetmenu }}">
       <a href="{{ t.url.over }}">{{ t.over }}</a>
       <a href="{{ t.url.colofon }}">{{ t.colofon }}</a>
+      <a href="{{ t.url.impressum }}">{{ t.impressum }}</a>
       <a href="{{ t.url.privacy }}">{{ t.privacy }}</a>
       {% if juridisch.voorwaardenKlaar or eleventy.env.runMode != "build" %}<a href="{{ t.url.voorwaarden }}">{{ t.voorwaarden }}</a>{% endif %}
       <a href="{{ t.url.feed }}">{{ t.rss }}</a>

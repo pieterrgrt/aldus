@@ -26,6 +26,7 @@ const routes = [
   "over/index.html",
   "colofon/index.html",
   "privacy/index.html",
+  "impressum/index.html",
 ];
 
 for (const route of routes) {
@@ -146,7 +147,7 @@ test("elke pagina heeft Open Graph-gegevens en een link naar de feed", () => {
 
 test("de voet linkt naar over, colofon, privacy en de persoonlijke site", () => {
   const html = pagina("index.html");
-  for (const href of ["/over/", "/colofon/", "/privacy/", "/feed.xml", "https://pieter.regoort.me/nl/"]) {
+  for (const href of ["/over/", "/colofon/", "/impressum/", "/privacy/", "/feed.xml", "https://pieter.regoort.me/nl/"]) {
     assert.ok(html.includes(`href="${href}"`), href);
   }
 });
