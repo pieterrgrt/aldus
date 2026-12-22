@@ -30,7 +30,7 @@ Gekozen door Pieter na drie rondes (stekker, speling, kommaveld; zie `docs/merk/
 - **In de kop:** het teken naast het woord „aldus” (zonder aanhalingstekens). Het woord is bewust afgesneden op y = 36: de stokken van l en d vallen weg, zodat alle letters even hoog zijn. Zo hoort het (Pieter, 21-12-2026); niet „repareren”. Met de muis erop vliegen de komma's van de cursor weg door het scherm, groeien onderweg en komen terug (`src/js/komma.js`). Niet op aanraakschermen en niet bij *minder beweging*.
 - **Bestanden:** `src/merk/aldus-komma.svg` (blauw), `-wit.svg`, `-profiel.svg` en `aldus-komma-profiel-1080.png` (profielfoto Substack, Instagram; wit op blauwe cirkel). Alles komt uit `docs/merk/komma/maak.py`; draai dat opnieuw na een wijziging, ook voor de kop (`src/_includes/partials/kommalogo.njk`).
 - **In de voet:** hetzelfde merk als in de kop, over de volle breedte (Pieter, 22-12-2026). Het woord staat apart in `src/_includes/partials/kommawoord.njk`, ook uit `maak.py`.
-- Het woordmerk „aldus” hieronder wordt alleen nog in de nieuwsbrief gebruikt.
+- Het woordmerk „aldus” hieronder wordt op de site niet meer gebruikt; de nieuwsbrief krijgt de nieuwe kop (`docs/nieuwsbrief.md`).
 
 ## Merk van 13 december 2026
 
@@ -54,8 +54,8 @@ Het idee: Aldus gaat over wat er gezegd is en wat ermee bedoeld werd. Het citaat
 | `aldus-beeldmerk.svg` / `-wit.svg` | los teken, transparant |
 | `aldus-tegel.svg` | wit teken op blauw vlak |
 | `aldus-beeldmerk-512.png`, `aldus-profielfoto-1080.png` | tegel als PNG: avatar, Instagram, Substack |
-| `../favicon.svg`, `../favicon-32.png`, `../apple-touch-icon.png` | tegel, favicon met afgeronde hoeken |
-| `../og.png` | deelbeeld 1200 × 630 |
+| `../favicon.svg`, `../favicon-32.png`, `../apple-touch-icon.png` | de ene harde komma, wit op een blauw vierkant zonder ronde hoeken (`docs/merk/komma/maak.py`, daarna `scripts/merkbeelden.mjs`) |
+| `aldus-nieuwsbriefkop-1200.png` | kop van de nieuwsbrief: het merk wit op blauw (`scripts/merkbeelden.mjs`) |
 
 ## Vorm
 

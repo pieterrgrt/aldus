@@ -64,7 +64,7 @@ open(os.path.join(ROOT, "src/merk/aldus-komma-wit.svg"), "w").write(
   f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="Aldus"><title>Aldus</title><g fill="#fff">{volle}</g></svg>\n')
 # Favicon: op kleine maten valt het veld samen tot één massieve harde komma; wit op blauw.
 fav = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Aldus"><title>Aldus</title>'
-       f'<rect width="256" height="256" rx="60" fill="{BLAUW}"/><path fill="#fff" transform="translate(128 128) scale(112) translate(-0.45 -0.84)" d="{komma(0)}"/></svg>\n')
+       f'<rect width="256" height="256" fill="{BLAUW}"/><path fill="#fff" transform="translate(128 128) scale(112) translate(-0.45 -0.84)" d="{komma(0)}"/></svg>\n')
 open(os.path.join(ROOT, "src/favicon.svg"), "w").write(fav)
 # Profielfoto (Substack, Instagram): wit veld op blauwe cirkel
 prof = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><circle cx="128" cy="128" r="128" fill="{BLAUW}"/>'

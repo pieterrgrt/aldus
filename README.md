@@ -106,7 +106,7 @@ Het portfolio (sites en apps) staat sinds 11-12-2026 op pieter.regoort.me, onder
 
 - **RSS:** `/feed.xml` (Atom), met de twintig nieuwste stukken in volledige tekst.
 - **Zoekmachines:** `/sitemap.xml` en `/robots.txt` worden bij het bouwen gemaakt.
-- **Delen:** elke pagina heeft Open Graph-tags. De deelafbeelding is `src/og.png` (1200×630).
+- **Delen:** elke pagina heeft Open Graph-tags. De deelafbeeldingen (1200×630) maakt `lib/deelbeeld.js` bij het bouwen: per stuk een met titel en datum, en `og.png` voor de andere pagina's.
 
 ## Beveiliging
 

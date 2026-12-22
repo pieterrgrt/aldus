@@ -70,11 +70,23 @@ In Listmonk, onder **Settings**:
 
   Klik daarna op *Test connection* en stuur een testmail naar jezelf.
 - **Privacy:** zet *Individual subscriber tracking* uit en *Allow unsubscribe* aan. Dat past bij Aldus: geen tracking.
-- **Appearance → Public:** eventueel de huisstijl (`#0d3793`, Helvetica) in de CSS, zodat de bevestigings- en afmeldpagina's bij de site passen.
+- **Appearance → Public:** de huisstijl in de CSS, zodat de bevestigings- en afmeldpagina's bij de site passen; zie *Vormgeving* hieronder.
 
 Onder **Lists → New**: naam `Aldus`, type **Public**, opt-in **Double**. Open de lijst en kopieer het lange ID (UUID) en het getal (ID); die heb je zo nodig.
 
-Onder **Campaigns → Templates**: pas de standaardtemplate aan (logo `https://alduslab.eu/merk/aldus-woordmerk-1200.png`, blauw `#0d3793`) en zet hem als standaard.
+Onder **Campaigns → Templates**: pas de standaardtemplate aan (zie *Vormgeving*) en zet hem als standaard.
+
+### Vormgeving (sinds 22 december 2026)
+
+De nieuwsbrief volgt de site (`docs/merk/README.md`). In de template verandert:
+
+- **Kop:** `https://alduslab.eu/merk/aldus-nieuwsbriefkop-1200.png` (merk wit op blauw), getoond op 600 px breed, met `alt="Aldus"`. Niet meer `aldus-woordmerk-1200.png`.
+- **Koppen en knoppen:** `Archivo, Arial, sans-serif`, gewicht 800. De meeste mailprogramma's tonen Arial; zet er geen webfont bij.
+- **Lopende tekst:** `Georgia, serif`, 17 px, regelafstand 1,6, zwart op wit.
+- **Knop:** blauw vlak `#0d3793`, witte tekst, geen ronde hoeken, minstens 44 px hoog.
+- **Lijnen:** 2 px zwart tussen onderdelen, geen grijze lijnen, geen schaduw.
+
+Voor de openbare pagina's (**Appearance → Public**): dezelfde kleuren, knoppen en lijnen, `border-radius: 0`.
 
 ## 3. Abonnees overzetten van Substack
 
