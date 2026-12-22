@@ -6,7 +6,7 @@ Gekozen door Pieter. Naar de [omschrijving van CARI](https://cari.institute/aest
 
 | Onderdeel | Waarde |
 |---|---|
-| Aldus-blauw | `#0d3793`, volle vlakken met witte tekst (contrast 10,8:1), in licht en donker gelijk |
+| Aldus-blauw | `#0d3793`, volle vlakken met witte tekst (contrast 10,6:1), in licht en donker gelijk |
 | Papier en inkt | `#ffffff` en `#000000`; donker: `#000000` en `#f2f2f2` |
 | Geel | `#ffd800`, alleen kabel, focusrand en gemarkeerde tekst |
 | Lijn op blauw | `#7f97cf`, 1 px |

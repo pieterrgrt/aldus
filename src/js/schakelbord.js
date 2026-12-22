@@ -13,7 +13,7 @@
     const knop = document.createElement("button");
     knop.type = "button";
     Object.assign(knop.dataset, a.dataset, { url: a.getAttribute("href") });
-    knop.append(...a.querySelectorAll(".stekker, i"));
+    knop.append(...a.querySelectorAll(".stekker, .verborgen, i"));
     a.replaceWith(knop);
     knop.addEventListener("click", () => kies(knop));
     return knop;
