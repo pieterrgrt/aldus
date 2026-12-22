@@ -75,7 +75,7 @@ function mount({ stage, svg, read }, value, { n = 17, hand = true } = {}) {
   /** Where card i stands when the drum has turned p cards on: the pack wraps round the back, the last step crosses the gap. */
   function angle(i, p) {
     const o = (((i - p) % n) + n) % n, pack = 360 - gap;
-    return FACE + (o <= n - 1 ? (pack * o) / (n - 1) : pack + gap * (o - n + 1));
+    return FACE + (o <= n - 1 ? (pack * o) / Math.max(1, n - 1) : pack + gap * (o - n + 1));
   }
 
   function draw(cd, deg) {

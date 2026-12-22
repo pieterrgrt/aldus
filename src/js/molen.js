@@ -7,6 +7,7 @@ window.hairline = (figuur) => {
   const molen = document.querySelector(".molen");
   if (!molen) return;
   const toneel = molen.querySelector(".molen-toneel");
+  const kop = molen.querySelector(".molen-stuk");
   const dag = molen.querySelector(".molen-dag");
   const link = molen.querySelector(".molen-titel a");
   const tijd = molen.querySelector("time");
@@ -33,12 +34,14 @@ window.hairline = (figuur) => {
     stand = p;
     trommel.turn(p);
     toon(p);
+    kop.ariaBusy = "false";
   }
 
   for (const knop of molen.querySelectorAll("[data-stap]")) {
     knop.addEventListener("click", () => draai(stand + Number(knop.dataset.stap)));
   }
   molen.addEventListener("keydown", (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return; // terug en vooruit blijven van de browser
     const stap = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (!stap) return;
     e.preventDefault();
@@ -57,6 +60,7 @@ window.hairline = (figuur) => {
     const dx = e.clientX - greep.x;
     if (!greep.gesleept && Math.abs(dx) < 6) return;
     greep.gesleept = true;
+    kop.ariaBusy = "true"; // een schermlezer noemt pas de kaart waarop de trommel stilstaat
     stand = greep.van - dx / PER_KAART;
     trommel.turn(stand, true);
     toon(stand);
