@@ -23,12 +23,19 @@ window.hairline = (figuur) => {
   let stand = 0; // aantal kaarten na de eerste
   let getoond = -1;
 
+  /** Hele kalendermaanden tussen vandaag en een datum, vooruit of terug. */
+  function maandenTot(iso) {
+    const [a, b] = [new Date(vandaag), new Date(iso)].sort((x, y) => x - y);
+    const maanden = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + b.getUTCMonth() - a.getUTCMonth();
+    return b.getUTCDate() < a.getUTCDate() ? maanden - 1 : maanden;
+  }
   /** „Geldt sinds 20 dagen”, „Over 11 maanden”: dagen tot twee maanden, maanden tot twee jaar, dan jaren. */
-  function hoeLang(dagen) {
+  function hoeLang(a) {
+    const dagen = dagenTot(a);
     if (dagen === 0) return "Geldt vanaf vandaag";
     const d = Math.abs(dagen);
-    const maanden = Math.floor(d / 30.44);
-    const duur = d === 1 ? "1 dag" : d < 61 ? `${d} dagen` : maanden < 24 ? `${maanden} maanden` : `${Math.floor(maanden / 12)} jaar`;
+    const maanden = maandenTot(a.dataset.iso);
+    const duur = d === 1 ? "1 dag" : maanden < 2 ? `${d} dagen` : maanden < 24 ? `${maanden} maanden` : `${Math.floor(maanden / 12)} jaar`;
     return dagen < 0 ? `Geldt sinds ${duur}` : `Over ${duur}`;
   }
 
@@ -42,7 +49,7 @@ window.hairline = (figuur) => {
     tijd.firstElementChild.textContent = datum;
     vind(".molen-dag").textContent = dag;
     vind(".molen-jaar").textContent = jaar;
-    vind(".molen-stand").textContent = hoeLang(dagenTot(a));
+    vind(".molen-stand").textContent = hoeLang(a);
     vind(".molen-regel span").textContent = regel;
     link.textContent = a.textContent;
     link.href = a.getAttribute("href");
