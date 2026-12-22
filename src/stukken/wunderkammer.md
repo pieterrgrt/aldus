@@ -2,7 +2,6 @@
 title: "Wunderkammer: een eigen leerapp, met kaarten die niet los staan"
 samenvatting: Ik verving Anki door een eigen app voor herhalen. Niet omdat Anki slecht is, maar omdat ik wilde zien hoe dingen samenhangen.
 date: 2026-12-07
-stekker: Kaart
 ---
 
 Jarenlang herhaalde ik met Anki: woordjes, wetsartikelen, schilders, wijnstreken. Anki werkt. Het algoritme zorgt dat je een kaart terugziet vlak voordat je hem zou vergeten. Maar elke kaart staat op zichzelf. Dat Caravaggio en Rubens tijdgenoten waren, dat een Duits woord via het Latijn familie is van een Frans woord, of dat een artikel uit het BGB een tegenhanger heeft in het Burgerlijk Wetboek: dat zie je nergens.

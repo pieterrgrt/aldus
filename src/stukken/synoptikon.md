@@ -2,7 +2,6 @@
 title: "Synoptikon: rechtsvergelijking als app"
 samenvatting: Voor mijn LL.M. in Berlijn bouwde ik een app die wetteksten uit verschillende landen naast elkaar zet. Wat ik leerde over open wetgevingsdata, en over wat vergelijken eigenlijk is.
 date: 2026-11-09
-stekker: App
 ---
 
 Rechtsvergelijking begint met een vraag. Hoe gaat eigendom over bij de verkoop van een roerende zaak? In Nederland is daarvoor levering nodig (artikel 3:84 BW). In Duitsland ook, maar los van de koopovereenkomst (§ 929 BGB). In Frankrijk gaat eigendom in beginsel al over door de overeenkomst zelf (artikel 1196 Code civil). Rechtsvergelijkers noemen die gemeenschappelijke vraag het *tertium comparationis*.

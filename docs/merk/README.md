@@ -8,7 +8,7 @@ Gekozen door Pieter. Naar de [omschrijving van CARI](https://cari.institute/aest
 |---|---|
 | Aldus-blauw | `#0d3793`, volle vlakken met witte tekst (contrast 10,6:1), in licht en donker gelijk |
 | Papier en inkt | `#ffffff` en `#000000`; donker: `#000000` en `#f2f2f2` |
-| Geel | `#ffd800`, alleen kabel, focusrand en gemarkeerde tekst |
+| Geel | `#ffd800`, alleen focusrand en gemarkeerde tekst |
 | Lijn op blauw | `#7f97cf`, 1 px |
 | Blauw als tekst in donker | `#9db4f5` |
 | Koppen, cijfers, bediening | Archivo (variabel, 700 tot 900), SIL OFL 1.1, `lib/fonts/OFL-Archivo.md` |
@@ -17,8 +17,8 @@ Gekozen door Pieter. Naar de [omschrijving van CARI](https://cari.institute/aest
 | Lijnen en hoeken | 2 px zwart tussen vlakken en rijen; geen ronde hoeken, geen schaduw, geen verloop |
 
 - **Datum als beeld:** `23.11` groot, het jaar klein ernaast (`src/_includes/partials/datum.njk`).
-- **Hardware:** het schakelbord op de homepage: vijf stekkergaten en een gele kabel.
-- **Beweging:** één bewegend onderdeel per pagina, dat op een tik reageert. De kabel veert in ongeveer een seconde naar het gekozen gat, het woord klapt in drie harde stappen op zijn breedte. Geen tekst die zacht invalt. Bij *minder beweging* staat meteen het eindbeeld er.
+- **Hardware:** de rolodex op de homepage, een lijntekening op blauw met één kaart per stuk en de nieuwste vooraan (Pieter, 22-12-2026; verving dezelfde dag een schakelbord). Vier lijnkleuren: `#ffffff` voor de kaart vooraan, `#b9c6e8`, `#8fa5d8` en `#5f7bbf`. De ruststand staat los in `src/merk/aldus-rolodex.svg`, voor `og.png`.
+- **Beweging:** één bewegend onderdeel per pagina, dat op een tik reageert. De trommel draait mee met de vinger en klikt in 0,7 seconde vast op een kaart; datum en titel wisselen in één keer. Geen tekst die zacht invalt. Bij *minder beweging* staat meteen het eindbeeld er.
 - **Niet:** expres onhandige knoppen, neonkleuren, streepjescodes als versiering, abstracte AI-beelden, harde maten in de lopende tekst.
 
 ## Komma van komma's (sinds 21 december 2026)

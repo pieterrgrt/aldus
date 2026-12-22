@@ -5,24 +5,29 @@ layout: layouts/base.njk
 {% set stukken = collections["stukken_" + taal] %}
 {% set eerste = stukken[0] %}
 <h1 class="verborgen">{{ site.titel }}</h1>
-{#- Schakelbord met de vijf nieuwste stukken. Het woord per stuk is `stekker` in het stuk,
-    anders de datum. js/schakelbord.js maakt van de links knoppen. -#}
+{#- Rolodex met één kaart per stuk, nieuwste vooraan (js/molen.js en js/rolodex.js). Zonder
+    JavaScript staat het nieuwste stuk er zonder tekening. -#}
 {% if eerste %}
-<section class="bord" aria-label="{{ t.schakelbord }}">
-  <div class="bord-stuk" aria-live="polite">
-    {% set woord = eerste.data.stekker or (eerste.date | dagMaand) %}
-    <p class="bord-woord{% if woord.length > 6 %} lang{% endif %}" aria-hidden="true">{{ woord }}</p>
+<section class="molen" aria-label="{{ t.molen }}">
+  <div class="molen-stuk" aria-live="polite">
+    <p class="molen-dag" aria-hidden="true">{{ eerste.date | dagMaand }}</p>
     <div>
-      <h2 class="bord-titel"><a href="{{ eerste.url }}">{{ eerste.data.title }}</a></h2>
+      <h2 class="molen-titel"><a href="{{ eerste.url }}">{{ eerste.data.title }}</a></h2>
       <time datetime="{{ eerste.date | isoDatum }}">{{ eerste.date | datum(taal) }}</time>
     </div>
   </div>
-  <ul class="bord-rijen">
-  {% for stuk in stukken | eerste(5) %}
-    {% set woord = stuk.data.stekker or (stuk.date | dagMaand) %}
-    <li><a href="{{ stuk.url }}" data-woord="{{ woord }}" data-titel="{{ stuk.data.title }}" data-datum="{{ stuk.date | datum(taal) }}" data-iso="{{ stuk.date | isoDatum }}"><span class="stekker">{{ woord }}</span><span class="verborgen">: {{ stuk.data.title }}</span><i></i></a></li>
+  <div class="molen-kast">
+    <div class="molen-toneel" aria-hidden="true"><svg viewBox="66 18 268 292" focusable="false"></svg></div>
+    <div class="molen-knoppen">
+      <button type="button" data-stap="-1">{{ t.nieuwer }}</button>
+      <button type="button" data-stap="1">{{ t.ouder }}</button>
+    </div>
+  </div>
+  <ol class="molen-kaarten" hidden>
+  {% for stuk in stukken | eerste(30) %}
+    <li><a href="{{ stuk.url }}" data-dag="{{ stuk.date | dagMaand }}" data-datum="{{ stuk.date | datum(taal) }}" data-iso="{{ stuk.date | isoDatum }}">{{ stuk.data.title }}</a></li>
   {% endfor %}
-  </ul>
+  </ol>
 </section>
 {% endif %}
 

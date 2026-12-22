@@ -2,7 +2,7 @@
   Aldus: huisstijl (Nu-Brutalism, sinds 22 december 2026; zie docs/merk/README.md)
   Volle vlakken in Aldus-blauw, wit en zwart, zichtbare lijnen van 2 px, geen ronde hoeken.
   Archivo voor koppen, cijfers en bediening, in vier vaste maten; Source Serif 4 voor lopende tekst.
-  Geel is alleen voor de kabel, de focusrand en gemarkeerde tekst.
+  Geel is alleen voor de focusrand en gemarkeerde tekst.
 */
 
 @font-face {
@@ -94,8 +94,8 @@ body {
 
 ::selection { background: var(--geel); color: #000; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-:is(.kop, .voet, .intro, .bord-rijen, .artikel > header) :focus-visible { outline-color: var(--geel); outline-offset: -3px; }
-.kop nav a[aria-current]:focus-visible, .bord-stuk a:focus-visible { outline-color: var(--blauw); }  /* altijd op wit */
+:is(.kop, .voet, .intro, .molen-knoppen, .artikel > header) :focus-visible { outline-color: var(--geel); outline-offset: -3px; }
+.kop nav a[aria-current]:focus-visible, .molen-stuk a:focus-visible { outline-color: var(--blauw); }  /* altijd op wit */
 
 .verborgen {
   position: absolute !important;
@@ -107,7 +107,7 @@ body {
 
 /* Elk vlak loopt over de volle breedte; de inhoud blijft binnen het raster. */
 .kop, .voet, main > *, .artikel > * { padding-inline: var(--zij); }
-main > .artikel, main > .bord, main > noscript { padding-inline: 0; }
+main > .artikel, main > .molen, main > noscript { padding-inline: 0; }
 noscript > .vlak { padding-inline: var(--zij); border-top: var(--lijn); }
 
 /* Skiplink: onzichtbaar tot hij focus krijgt (Tab als eerste toets). */
@@ -250,57 +250,61 @@ main > * + .vlak { border-top: var(--lijn); }
 .intro h1 { font-size: clamp(2.75rem, 1rem + 7.4vw, 9rem); }
 .intro .cijfer { font: 900 var(--reus)/0.8 var(--sans); letter-spacing: -0.05em; margin: 0; }
 
-/* ── Schakelbord op de homepage (js/schakelbord.js) ────────────────── */
-.bord { position: relative; display: grid; overflow: hidden; background: var(--blauw); color: var(--op-blauw); font-family: var(--sans); }
-.bord-stuk {
+/* ── Rolodex op de homepage (js/molen.js) ──────────────────────────── */
+.molen { display: grid; background: var(--blauw); color: var(--op-blauw); font-family: var(--sans); }
+.molen-stuk {
   container-type: inline-size;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  height: 12.75rem;
-  padding: 0.9rem var(--marge);
+  height: 12.25rem;
+  padding: 1rem var(--marge) 0.9rem;
   overflow: hidden;
   background: #fff;
   color: #000;
 }
-.bord-woord { max-width: none; margin: 0 0 0 -0.04em; font-size: 23cqi; font-weight: 900; line-height: 0.86; letter-spacing: -0.045em; white-space: nowrap; hyphens: none; }
-.bord-woord.lang { font-size: 15cqi; }
-.bord-titel { margin: 0; font-size: 1.3125rem; font-weight: 700; line-height: 1.16; letter-spacing: -0.005em; }
-.bord-titel a { text-decoration-color: var(--blauw); }
-.bord-stuk time { display: block; margin-top: 0.3rem; font-size: var(--klein); font-weight: 500; line-height: 1.3; }
-.bord-rijen { display: grid; list-style: none; margin: 0; padding: 0; }
-.bord-rijen li { display: grid; margin: 0; }
-.bord-rijen li + li { border-top: 1px solid var(--lijn-op-blauw); }
-.bord-rijen :is(a, button) {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  min-height: 2.875rem;
-  padding: 0 4.6rem 0 var(--marge);
+.molen-dag { max-width: none; margin: 0 0 0 -0.04em; font-size: 23cqi; font-weight: 900; line-height: 0.76; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
+.molen-titel { margin: 0; font-size: 1.3125rem; font-weight: 700; line-height: 1.16; letter-spacing: -0.005em; }
+.molen-titel a { display: inline-block; margin-block: -0.7rem; padding-block: 0.7rem; text-decoration-color: var(--blauw); }  /* tikvlak van 44 px, ook op één regel */
+.molen-stuk time { display: block; margin-top: 0.3rem; font-size: var(--klein); font-weight: 500; line-height: 1.3; }
+.molen-kast { display: grid; grid-template-columns: minmax(0, 1fr) 6.5rem; height: 16rem; }
+.molen-toneel { min-width: 0; min-height: 0; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.molen-toneel:active { cursor: grabbing; }
+.molen-toneel svg { display: block; width: 100%; height: 100%; }
+.molen-knoppen { display: grid; grid-template-rows: 1fr 1fr; border-left: 1px solid var(--lijn-op-blauw); }
+.molen-knoppen button {
+  min-height: var(--tik);
+  padding: 0.5rem 0.9rem;
   border: 0;
   background: none;
   color: inherit;
-  font: 800 var(--kop)/1 var(--sans);
-  letter-spacing: -0.01em;
+  font: 800 1.125rem/1 var(--sans);
   text-align: left;
-  text-decoration: none;
   cursor: pointer;
 }
-.bord-rijen :is(a, button):hover { background: #fff; color: #000; }
-.bord-rijen [aria-pressed="true"], .bord-rijen [aria-pressed="true"]:hover { background: #000; color: #fff; }
-.bord-rijen i { flex: none; width: 2rem; height: 2rem; border: 6px solid #b9c6e8; border-radius: 50%; background: #000; }
-.bord-kabel { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: none; stroke-linecap: round; }
-.bord-kabel .rand { stroke: #000; stroke-width: 15; }
-.bord-kabel .draad { stroke: var(--geel); stroke-width: 10; }
+.molen-knoppen button + button { border-top: 1px solid var(--lijn-op-blauw); }
+@media (hover: hover) { .molen-knoppen button:hover { background: #fff; color: #000; } }
+.molen-knoppen button:active { background: #000; color: #fff; }
+@media (scripting: none) { .molen-kast { display: none; } }
 
-@media (min-width: 40rem) { .bord-stuk { height: 19rem; } }
+/* De tekening: platen in de grondkleur en vier lijnkleuren (de klassen van Hairline). */
+.molen svg path { fill: var(--blauw); stroke: #8fa5d8; stroke-width: 1.25; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.molen svg .sil { stroke: #b9c6e8; }
+.molen svg .lo { stroke: #5f7bbf; }
+.molen svg .nf { fill: none; }
+.molen svg .hi { stroke: #fff; }
+
+@media (min-width: 40rem) { .molen-stuk { height: 19rem; } .molen-kast { height: 22rem; } }
 @media (min-width: 60rem) {
-  .bord { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-  .bord-stuk { height: 28rem; padding: 1.5rem var(--marge) 1.5rem max(var(--marge), calc((100vw - var(--breedte)) / 2)); }
-  .bord-titel { font-size: var(--kop); max-width: 24em; }
-  .bord-rijen :is(a, button) { padding-inline: 1.5rem 7rem; }
-  .bord-rijen i { width: 2.5rem; height: 2.5rem; border-width: 8px; }
+  .molen { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .molen-stuk, .molen-kast { height: 30rem; }
+  .molen-stuk { padding: 2rem var(--marge) 1.5rem max(var(--marge), calc((100vw - var(--breedte)) / 2)); }
+  .molen-titel { font-size: var(--kop); max-width: 24em; }
+  .molen-kast { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 4rem; }
+  .molen-toneel { padding-block: 0.75rem; }
+  .molen-knoppen { grid-template: 1fr / 1fr 1fr; border: 0; border-top: 1px solid var(--lijn-op-blauw); }
+  .molen-knoppen button { padding-inline: 1.5rem; }
+  .molen-knoppen button + button { border-top: 0; border-left: 1px solid var(--lijn-op-blauw); }
 }
 
 /* ── Rijen: stukken, projecten, producten ──────────────────────────── */
@@ -439,7 +443,7 @@ main > * + .vlak { border-top: var(--lijn); }
 }
 
 @media print {
-  .kop nav, .voet, .aanmelden, .contact, .terug, .bord { display: none; }
+  .kop nav, .voet, .aanmelden, .contact, .terug, .molen { display: none; }
   .kop, .intro, .artikel > header { background: none; color: #000; }
   .wm-woord, .komma-logo { fill: #000; }
 }

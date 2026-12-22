@@ -2,7 +2,6 @@
 title: Open-weight modellen en de grens van soevereiniteit
 samenvatting: Europa heeft nu een open-weight model van een biljoen parameters. Dat lost de afhankelijkheid van het model op, maar niet die van de rekenkracht om het te draaien.
 date: 2026-11-23
-stekker: Model
 ---
 
 In oktober bracht Mistral zijn grootste model, Mistral Large 4, uit met open gewichten: een model van een biljoen parameters dat volgens het bedrijf volledig in Europa is getraind. Iedereen kan de gewichten downloaden, aanpassen en gebruiken. Voor het eerst is er een Europees model op deze schaal dat je niet bij één aanbieder hoeft af te nemen.
