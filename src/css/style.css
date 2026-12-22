@@ -414,7 +414,7 @@ main > * + .vlak { border-top: var(--lijn); }
 }
 .zoeken > * { max-width: 48rem; }
 .zoeken .pagefind-ui__result-excerpt { font-family: var(--serif); }
-.zoeken .pagefind-ui .pagefind-ui__search-input::placeholder { opacity: 0.7; }
+.zoeken .pagefind-ui .pagefind-ui__search-input::placeholder { color: inherit; opacity: 0.7; }
 .zoeken .pagefind-ui :is(.pagefind-ui__search-input, .pagefind-ui__search-clear, .pagefind-ui__button) { font-family: var(--sans); }
 .zoeken .pagefind-ui .pagefind-ui__search-clear { border: 0; border-radius: 0; background: var(--papier); color: var(--inkt); font-size: var(--klein); font-weight: 700; cursor: pointer; }
 .zoeken .pagefind-ui .pagefind-ui__search-clear:hover { background: var(--blauw); color: var(--op-blauw); }
