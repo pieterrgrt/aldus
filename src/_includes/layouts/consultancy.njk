@@ -24,7 +24,7 @@ layout: layouts/base.njk
   <ul class="aanbod">
   {% for product in consultancy.aanbod %}
     <li>
-      <h3>{{ product.titel }}</h3>
+      <h3 id="{{ product.titel | slugify }}">{{ product.titel }}</h3>
       {% if product.prijs %}<p class="prijs">{{ product.prijs }}</p>{% endif %}
       <p>{{ product.tekst }}</p>
     </li>

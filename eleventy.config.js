@@ -90,11 +90,28 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("jaar", (d) => d.getUTCFullYear());
   eleventyConfig.addFilter("eerste", (arr, n) => arr.slice(0, n));
 
-  // Stukken per jaar groeperen voor het overzicht: [[2026, [...]], [2025, [...]]].
-  eleventyConfig.addFilter("perJaar", (stukken) => {
+  eleventyConfig.addFilter("metOnderwerp", (stukken, slug) => stukken.filter((s) => s.data.onderwerp === slug));
+  eleventyConfig.addFilter("metTitel", (lijst, titel) => lijst.find((x) => x.titel === titel));
+  // Zoekt een onderwerp of stuk op zijn slug. Een onbekende slug is een tikfout: dan stopt de bouw.
+  eleventyConfig.addFilter("metSlug", (lijst, slug) => {
+    const gevonden = lijst.find((x) => (x.slug ?? x.fileSlug) === slug);
+    if (!gevonden) throw new Error(`Onbekende slug: ${slug}`);
+    return gevonden;
+  });
+  // De twee stukken over hetzelfde onderwerp die in tijd het dichtst bij dit stuk liggen.
+  eleventyConfig.addFilter("verwant", (stukken, url, slug) => {
+    const dit = stukken.find((s) => s.url === url);
+    const afstand = (s) => Math.abs(s.date - dit.date);
+    return stukken.filter((s) => s !== dit && s.data.onderwerp === slug).sort((a, b) => afstand(a) - afstand(b)).slice(0, 2);
+  });
+  // De termijn die op de dag van de bouw het laatst is ingegaan; js/molen.js kijkt naar de dag van nu.
+  eleventyConfig.addFilter("laatstIngegaan", (termijnen) => termijnen.findLast((x) => x.datum <= new Date()) ?? termijnen[0]);
+
+  // Per jaar groeperen voor een overzicht: [[2026, [...]], [2025, [...]]].
+  eleventyConfig.addFilter("perJaar", (stukken, veld = "date") => {
     const groepen = new Map();
     for (const stuk of stukken) {
-      const jaar = stuk.date.getUTCFullYear();
+      const jaar = stuk[veld].getUTCFullYear();
       if (!groepen.has(jaar)) groepen.set(jaar, []);
       groepen.get(jaar).push(stuk);
     }

@@ -2,6 +2,7 @@
 title: Van Substack naar een eigen server
 samenvatting: Aldus verhuist naar een eigen site. Waarom een publicatie over digitale soevereiniteit niet op andermans platform hoort, en wat zo'n verhuizing in de praktijk vraagt.
 date: 2026-09-28
+onderwerp: zelf-gebouwd
 ---
 
 Aldus begon op Substack, en dat was een goede keuze om te beginnen. Je hebt in een middag een publicatie met een nieuwsbrief, een archief en een betaalmuur. Maar voor een publicatie die schrijft over afhankelijkheid van platforms, wringt het. Vanaf deze week bouw ik daarom aan een eigen site, op een eigen server in Neurenberg.

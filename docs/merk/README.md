@@ -17,7 +17,7 @@ Gekozen door Pieter. Naar de [omschrijving van CARI](https://cari.institute/aest
 | Lijnen en hoeken | 2 px zwart tussen vlakken en rijen; geen ronde hoeken, geen schaduw, geen verloop |
 
 - **Datum als beeld:** `23.11` groot, het jaar klein ernaast (`src/_includes/partials/datum.njk`).
-- **Hardware:** de rolodex op de homepage, een lijntekening op blauw met één kaart per stuk en de nieuwste vooraan (Pieter, 22-12-2026; verving dezelfde dag een schakelbord). Vier lijnkleuren: `#ffffff` voor de kaart vooraan, `#b9c6e8`, `#8fa5d8` en `#5f7bbf`. De ruststand staat los in `src/merk/aldus-rolodex.svg`, voor `og.png`.
+- **Hardware:** de rolodex op de homepage, een lijntekening op blauw met één kaart per datum waarop een regel gaat gelden; hij opent bij de regel die het laatst is ingegaan (Pieter, 22-12-2026). Vier lijnkleuren: `#ffffff` voor de kaart vooraan, `#b9c6e8`, `#8fa5d8` en `#5f7bbf`. De ruststand staat los in `src/merk/aldus-rolodex.svg`, voor `og.png`.
 - **Beweging:** één bewegend onderdeel per pagina, dat op een tik reageert. De trommel draait mee met de vinger en klikt in 0,7 seconde vast op een kaart; datum en titel wisselen in één keer. Geen tekst die zacht invalt. Bij *minder beweging* staat meteen het eindbeeld er.
 - **Niet:** expres onhandige knoppen, neonkleuren, streepjescodes als versiering, abstracte AI-beelden, harde maten in de lopende tekst.
 

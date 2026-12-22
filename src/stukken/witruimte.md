@@ -2,6 +2,7 @@
 title: Pleidooi voor witruimte
 samenvatting: Waarom een pagina die niets zegt soms het meest zegt.
 date: 2026-08-02
+onderwerp: taal-en-samenleving
 ---
 
 Een goede pagina bestaat voor een groot deel uit lege ruimte. De marges, de ruimte tussen de regels, de lege plek boven een kop: het is allemaal ontwerp, ook al zie je het niet.

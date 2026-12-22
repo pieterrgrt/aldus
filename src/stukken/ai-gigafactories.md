@@ -2,6 +2,7 @@
 title: "AI Gigafactories: de tender en wat eronder ligt"
 samenvatting: Tot 12 november kunnen consortia inschrijven voor de Europese AI Gigafactories. De tender gaat over rekenkracht, maar de knelpunten liggen bij stroom, vergunningen en chips.
 date: 2026-10-12
+onderwerp: soevereiniteit
 ---
 
 Op 30 juli opende de EuroHPC Joint Undertaking de aanbesteding voor de Europese AI Gigafactories. Consortia van bedrijven, overheden en investeerders kunnen tot 12 november inschrijven om er een te bouwen en te exploiteren. Het gaat om maximaal zeven installaties met een zeer groot aantal geavanceerde AI-processors. De selectie volgt begin 2027, en binnen achttien maanden daarna moeten ze draaien.

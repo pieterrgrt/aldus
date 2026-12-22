@@ -35,6 +35,7 @@ Maak een nieuw bestand in `src/stukken/`, bijvoorbeeld `src/stukken/mijn-stuk.md
 title: Titel van het stuk
 samenvatting: Eén zin die onder de titel en in het overzicht staat.
 date: 2026-10-01
+onderwerp: ai-regels
 ---
 
 Hier begint de tekst. Gewone Markdown: *cursief*, **vet**, koppen met `##`,
@@ -44,7 +45,16 @@ citaten met `>`, en voetnoten.[^1]
 ```
 
 De bestandsnaam wordt het adres: `mijn-stuk.md` → `/stukken/mijn-stuk/`.
-Het stuk verschijnt vanzelf op de homepage (rolodex: een kaart per stuk, lijst: acht nieuwste) en in *Alle stukken* (per jaar).
+Het stuk verschijnt vanzelf op de homepage (de vier nieuwste) en in *Alle stukken* (per jaar).
+
+Twee velden in de kop van het bestand:
+
+- `onderwerp:` (verplicht): een slug uit `src/_data/onderwerpen.js`. Bepaalt het filter en welke twee stukken onder *Verwant* staan.
+- `opdracht:` (mag weg): de titel van een opdracht uit `src/_data/consultancy.js`. Die staat dan onder het stuk.
+
+## Wat geldt wanneer
+
+De rolodex op de homepage en de lijst op `/wat-geldt-wanneer/` komen uit `src/_data/termijnen.js`: per datum een titel, wet en artikel, bron en het stuk dat erover gaat. Verandert een datum of komt er een regel bij, pas dan dat bestand aan en houd de datums tegen de wettekst; zet daarna `nagekeken` op die dag.
 
 ## Consultancy
 
@@ -131,6 +141,8 @@ src/
   stukken/*.md            de artikelen
   consultancy/*.md        de projecten
   winkel/*.md             de producten in de winkel
+  _data/termijnen.js      wat geldt wanneer: de kaarten van de rolodex
+  _data/onderwerpen.js    de onderwerpen van de stukken
   _data/consultancy.js    introductie, soorten werk, contact, aan/uit
   _data/winkel.js         introductie winkel, bestel-e-mail, disclaimer, aan/uit
   _data/nieuwsbrief.js    adres van Listmonk, lijst-UUID, tekst bij het formulier
@@ -166,6 +178,6 @@ Stijl sinds 22 december 2026: Nu-Brutalism. Uitgewerkt in `docs/merk/README.md`.
 - **Kleur:** volle vlakken in Aldus-blauw `#0d3793`, wit en zwart. Geel `#ffd800` alleen voor de focusrand en gemarkeerde tekst. De donkere modus volgt de systeeminstelling: het blauw blijft, het papier wordt zwart.
 - **Letters:** Archivo (koppen, cijfers, bediening) en Source Serif 4 (lopende tekst), allebei SIL Open Font License en zelf gehost vanuit een npm-pakket. Licenties in `lib/fonts/`.
 - **Maat:** vier vaste maten voor Archivo (`--reus`, `--groot`, `--kop`, `--klein`); lopende tekst ca. 65 tekens per regel, 17–20 px, regelafstand 1,6. Lijnen 2 px, geen ronde hoeken, geen schaduw.
-- **Rolodex:** de homepage opent met een rolodex, één kaart per stuk (`src/js/molen.js`, tekening in `src/js/rolodex.js`). De tekenengine is [Hairline](https://github.com/lucasmarkes/hairline) (MIT, `src/js/hairline.js`, ongewijzigd).
+- **Rolodex:** de homepage opent met een rolodex, één kaart per datum waarop een regel gaat gelden (`src/js/molen.js`, tekening in `src/js/rolodex.js`). De tekenengine is [Hairline](https://github.com/lucasmarkes/hairline) (MIT, `src/js/hairline.js`, ongewijzigd).
 
 Alles staat als variabelen bovenaan `src/css/style.css`.

@@ -2,6 +2,7 @@
 title: Over de naam Aldus
 samenvatting: Een drukker uit Venetië, een dolfijn om een anker, en waarom dat een goede naam is voor een leessite.
 date: 2026-07-14
+onderwerp: taal-en-samenleving
 ---
 
 Aldus Manutius drukte rond 1500 in Venetië boeken die in een jaszak pasten. Dat klinkt klein, maar het was een omwenteling: tot dan toe waren boeken zware folianten die op een lessenaar lagen. Met Aldus werd lezen iets wat je overal kon doen: onderweg, in bed, alleen.

@@ -94,8 +94,8 @@ body {
 
 ::selection { background: var(--geel); color: #000; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-:is(.kop, .voet, .intro, .molen-knoppen, .artikel > header) :focus-visible { outline-color: var(--geel); outline-offset: -3px; }
-.kop nav a[aria-current]:focus-visible, .molen-stuk a:focus-visible { outline-color: var(--blauw); }  /* altijd op wit */
+:is(.kop, .voet, .intro, .filter, .molen-knoppen, .artikel > header) :focus-visible { outline-color: var(--geel); outline-offset: -3px; }
+:is(.kop nav, .filter) a[aria-current]:focus-visible, .molen-stuk a:focus-visible { outline-color: var(--blauw); }  /* altijd op wit */
 
 .verborgen {
   position: absolute !important;
@@ -250,24 +250,32 @@ main > * + .vlak { border-top: var(--lijn); }
 .intro h1 { font-size: clamp(2.75rem, 1rem + 7.4vw, 9rem); }
 .intro .cijfer { font: 900 var(--reus)/0.8 var(--sans); letter-spacing: -0.05em; margin: 0; }
 
-/* ── Rolodex op de homepage (js/molen.js) ──────────────────────────── */
+/* ── Homepage: één regel over de site, dan de rolodex (js/molen.js) ── */
+main > .opening { max-width: none; margin: 0; padding-block: 0.75rem; background: var(--blauw); color: var(--op-blauw); border-block: 1px solid var(--lijn-op-blauw); font: 500 1.0625rem/1.35 var(--sans); hyphens: manual; }
 .molen { display: grid; background: var(--blauw); color: var(--op-blauw); font-family: var(--sans); }
 .molen-stuk {
   container-type: inline-size;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  height: 12.25rem;
+  height: 13rem;
   padding: 1rem var(--marge) 0.9rem;
   overflow: hidden;
   background: #fff;
   color: #000;
 }
-.molen-dag { max-width: none; margin: 0 0 0 -0.04em; font-size: 23cqi; font-weight: 900; line-height: 0.76; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
-.molen-titel { margin: 0; font-size: 1.3125rem; font-weight: 700; line-height: 1.16; letter-spacing: -0.005em; }
+.molen-kop { margin: 0; font-size: var(--klein); font-weight: 700; line-height: 1.3; letter-spacing: 0; word-spacing: 0; }
+.molen-kop a { display: inline-block; margin-block: -0.8rem; padding-block: 0.8rem; text-decoration-color: var(--blauw); }
+.molen-kaart { flex: 1; display: grid; grid-template-rows: auto 1fr auto; }
+.molen-datum { display: flex; align-items: baseline; gap: 0.5rem; margin: 0.7rem 0 0 -0.04em; line-height: 0.76; font-variant-numeric: tabular-nums; }
+.molen-dag { font-size: 21cqi; font-weight: 900; letter-spacing: -0.045em; }
+.molen-jaar { font-size: 7cqi; font-weight: 800; letter-spacing: -0.02em; }
+.molen-titel { max-width: none; align-self: end; margin: 0; font-size: 1.3125rem; font-weight: 700; line-height: 1.16; letter-spacing: -0.005em; hyphens: manual; text-wrap: balance; }
 .molen-titel a { display: inline-block; margin-block: -0.7rem; padding-block: 0.7rem; text-decoration-color: var(--blauw); }  /* tikvlak van 44 px, ook op één regel */
-.molen-stuk time { display: block; margin-top: 0.3rem; font-size: var(--klein); font-weight: 500; line-height: 1.3; }
-.molen-kast { display: grid; grid-template-columns: minmax(0, 1fr) 6.5rem; height: 16rem; }
+.molen-regel { display: flex; flex-wrap: wrap; gap: 0 0.75rem; max-width: none; margin: 0.35rem 0 0; font-size: var(--klein); font-weight: 500; line-height: 1.3; }
+.molen-stand { font-weight: 800; }
+.molen-stand:empty { display: none; }
+.molen-kast { display: grid; grid-template-columns: minmax(0, 1fr) 6.5rem; height: 13.5rem; }
 .molen-toneel { min-width: 0; min-height: 0; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
 .molen-toneel:active { cursor: grabbing; }
 .molen-toneel svg { display: block; width: 100%; height: 100%; }
@@ -285,6 +293,7 @@ main > * + .vlak { border-top: var(--lijn); }
 .molen-knoppen button + button { border-top: 1px solid var(--lijn-op-blauw); }
 @media (hover: hover) { .molen-knoppen button:hover { background: #fff; color: #000; } }
 .molen-knoppen button:active { background: #000; color: #fff; }
+.molen-knoppen button[aria-disabled="true"] { background: none; color: var(--lijn-op-blauw); cursor: default; }
 @media (scripting: none) { .molen-kast { display: none; } }
 
 /* De tekening: platen in de grondkleur en vier lijnkleuren (de klassen van Hairline). */
@@ -294,12 +303,14 @@ main > * + .vlak { border-top: var(--lijn); }
 .molen svg .nf { fill: none; }
 .molen svg .hi { stroke: #fff; }
 
+@media (max-width: 23rem) { .molen-stuk { height: 14.5rem; } }
 @media (min-width: 40rem) { .molen-stuk { height: 19rem; } .molen-kast { height: 22rem; } }
 @media (min-width: 60rem) {
   .molen { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
   .molen-stuk, .molen-kast { height: 30rem; }
   .molen-stuk { padding: 2rem var(--marge) 1.5rem max(var(--marge), calc((100vw - var(--breedte)) / 2)); }
   .molen-titel { font-size: var(--kop); max-width: 24em; }
+  .molen-datum { margin-top: 1.5rem; }
   .molen-kast { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 4rem; }
   .molen-toneel { padding-block: 0.75rem; }
   .molen-knoppen { grid-template: 1fr / 1fr 1fr; border: 0; border-top: 1px solid var(--lijn-op-blauw); }
@@ -307,11 +318,17 @@ main > * + .vlak { border-top: var(--lijn); }
   .molen-knoppen button + button { border-top: 0; border-left: 1px solid var(--lijn-op-blauw); }
 }
 
+/* ── Filter op onderwerp ───────────────────────────────────────────── */
+main > .filter { display: flex; flex-wrap: wrap; padding-inline: calc(var(--zij) - 0.75rem); background: var(--blauw); color: var(--op-blauw); border-block: 1px solid var(--lijn-op-blauw); font: 700 var(--klein)/1.3 var(--sans); }
+.filter a { display: grid; place-items: center; min-height: var(--tik); padding-inline: 0.75rem; color: inherit; text-decoration: none; }
+.filter a:hover { background: #000; color: #fff; }
+.filter a[aria-current] { background: #fff; color: var(--blauw); }
+
 /* ── Rijen: stukken, projecten, producten ──────────────────────────── */
 .rijen, .werk, .aanbod { list-style: none; padding: 0; }
 .rijen > li, .werk > li, .aanbod > li { position: relative; margin: 0; padding-block: 1.1rem; border-top: var(--lijn); }
 .rijen > li > * + *, :is(.werk, .aanbod) h3 + p { margin: 0.4rem 0 0; }
-.rijen .naam, .werk h3, .aanbod h3 {
+.rijen .naam, .rijen h3, .werk h3, .aanbod h3 {
   display: block;
   margin: 0;
   font: 800 var(--kop)/1.12 var(--sans);
@@ -320,7 +337,9 @@ main > * + .vlak { border-top: var(--lijn); }
   text-decoration: none;
   text-wrap: balance;
 }
-.rijen > li > .datum + .naam { margin-top: 0.4rem; }
+.rijen > li > .datum + :is(.naam, h3) { margin-top: 0.4rem; }
+.termijnen .regel a { display: inline-flex; align-items: center; min-height: var(--tik); }
+.termijnen .regel + .regel { margin: 0; }
 /* De hele rij is klikbaar */
 .rijen a.naam::after { content: ""; position: absolute; inset: 0; }
 .rijen a.naam:hover { background: none; color: inherit; }
@@ -335,14 +354,15 @@ main > * + .vlak { border-top: var(--lijn); }
   .rijen--datum > li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: var(--marge); }
   .rijen--datum .datum { flex-direction: column; gap: 0.3rem; }
   .rijen--datum > li > * { grid-column: 2; }
-  .rijen--datum > li > .datum { grid-column: 1; grid-row: 1 / span 3; align-self: start; margin: 0; }
-  .rijen--datum > li > .datum + .naam { margin: 0; }
+  .rijen--datum > li > .datum { grid-column: 1; grid-row: 1 / span 4; align-self: start; margin: 0; }
+  .rijen--datum > li > .datum + :is(.naam, h3) { margin: 0; }
 }
 .blok > :is(.rijen, .werk, .aanbod) > li:first-child { border-top: 0; padding-top: 0; }
 
 /* ── Artikel en gewone pagina ──────────────────────────────────────── */
 .artikel > header .datum { margin-top: calc(var(--ruimte) * 1.5); }
 .artikel > header .leestijd { margin: 0.4rem 0 0; }
+.tik { display: inline-flex; align-items: center; min-height: var(--tik); }
 .tekst { padding-block: var(--vlak); }
 .tekst > * { max-width: var(--maat); }
 .tekst > :first-child { margin-top: 0; }
@@ -443,7 +463,7 @@ main > * + .vlak { border-top: var(--lijn); }
 }
 
 @media print {
-  .kop nav, .voet, .aanmelden, .contact, .terug, .molen { display: none; }
+  .kop nav, .voet, .aanmelden, .contact, .terug, .filter, .molen { display: none; }
   .kop, .intro, .artikel > header { background: none; color: #000; }
   .wm-woord, .komma-logo { fill: #000; }
 }

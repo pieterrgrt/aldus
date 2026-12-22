@@ -2,6 +2,8 @@
 title: Wat er op 2 augustus wél inging
 samenvatting: De hoogrisicoregels zijn uitgesteld, maar de AI Act is gisteren grotendeels van toepassing geworden. Een overzicht van wat nu geldt.
 date: 2026-08-03
+onderwerp: ai-regels
+opdracht: Regelcheck
 ---
 
 Wie de afgelopen maanden de berichtgeving over de AI Act volgde, kon de indruk krijgen dat 2 augustus 2026 was geschrapt. Dat klopt niet. Gisteren werd de verordening grotendeels van toepassing; alleen het zwaarste deel, de verplichtingen voor hoogrisicosystemen, schuift op.

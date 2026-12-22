@@ -2,6 +2,8 @@
 title: "Digital Omnibus: wat er werkelijk veranderde, en voor wie"
 samenvatting: De Omnibus wordt samengevat als uitstel. Daaronder zitten wijzigingen die voor het mkb, voor overheden en voor de bescherming van persoonsgegevens meer gewicht hebben.
 date: 2026-08-31
+onderwerp: ai-regels
+opdracht: Regelcheck
 ---
 
 Verordening (EU) 2026/1744, de Digital Omnibus on AI, wordt meestal in één zin samengevat: de hoogrisicoregels van de AI Act zijn uitgesteld. Dat klopt, maar het is maar een deel van de 41 pagina's in het Publicatieblad. Een maand na de inwerkingtreding een overzicht van wat er verder veranderde, per groep die het raakt.
