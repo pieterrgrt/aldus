@@ -1,5 +1,5 @@
 {% if consultancy.contact.email %}
-<section class="contact blok" id="contact" aria-labelledby="contact-kop">
+<section class="vlak blok contact" id="contact" aria-labelledby="contact-kop">
   <h2 id="contact-kop" class="sectiekop">{{ t.contact }}</h2>
   <p>{{ consultancy.contact.tekst }}</p>
   <p><a class="groot" href="mailto:{{ consultancy.contact.email }}?subject={{ consultancy.contact.onderwerp | urlencode }}">{{ consultancy.contact.email }}</a></p>

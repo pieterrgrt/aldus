@@ -3,8 +3,8 @@ layout: layouts/base.njk
 ---
 <article class="artikel product" data-pagefind-body>
   <header>
-    <p class="bovenregel"><a href="{{ t.url.winkel }}">{{ winkel.titel }}</a>{% if concept %} · {{ t.concept }}{% endif %}</p>
     <h1>{{ title }}</h1>
+    {% if concept %}<p><span class="label">{{ t.concept }}</span></p>{% endif %}
     {% if samenvatting %}<p class="lead">{{ samenvatting }}</p>{% endif %}
     <dl class="feiten">
       {% if prijs %}<div><dt>{{ t.prijs }}</dt><dd>{{ prijs }}</dd></div>{% endif %}
@@ -17,9 +17,9 @@ layout: layouts/base.njk
     {{ content | safe }}
   </div>
 </article>
-<section class="contact bestellen" aria-label="{{ t.bestellen }}">
+<section class="vlak bestellen" aria-label="{{ t.bestellen }}">
   {% set product = { title: title, prijs: prijs, betaallink: betaallink, wachtlijst: wachtlijst } %}
   {% include "partials/bestellen.njk" %}
   <p class="meta">{{ winkel.disclaimer }}</p>
 </section>
-<nav class="terug"><a href="{{ t.url.winkel }}">← {{ t.alleProducten }}</a></nav>
+<nav class="vlak terug" aria-label="{{ t.terug }}"><a href="{{ t.url.winkel }}">{{ t.alleProducten }}</a></nav>

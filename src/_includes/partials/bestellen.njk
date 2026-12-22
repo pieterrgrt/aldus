@@ -6,9 +6,9 @@
 {% elif product.wachtlijst and winkel.email %}
 <a class="knop" href="mailto:{{ winkel.email }}?subject={{ (winkel.wachtlijstOnderwerp + ': ' + product.title) | urlencode }}">{{ t.wachtlijst }}</a>
 {% elif product.betaallink %}
-<a class="knop" href="{{ product.betaallink }}">{{ t.bestellen }}{% if product.prijs %} · {{ product.prijs }}{% endif %}</a>
+<a class="knop" href="{{ product.betaallink }}">{{ t.bestellen }}{% if product.prijs %} ({{ product.prijs }}){% endif %}</a>
 {% elif winkel.email %}
-<a class="knop" href="mailto:{{ winkel.email }}?subject={{ (winkel.onderwerp + ': ' + product.title) | urlencode }}">{{ t.bestellenPerMail }}{% if product.prijs %} · {{ product.prijs }}{% endif %}</a>
+<a class="knop" href="mailto:{{ winkel.email }}?subject={{ (winkel.onderwerp + ': ' + product.title) | urlencode }}">{{ t.bestellenPerMail }}{% if product.prijs %} ({{ product.prijs }}){% endif %}</a>
 {% elif eleventy.env.runMode != "build" %}
 <p class="meta"><span class="label">{{ t.concept }}</span> Zet een <code>betaallink</code> bij dit product, of vul <code>email</code> in bij <code>src/_data/winkel.js</code>.</p>
 {% endif %}

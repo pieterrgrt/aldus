@@ -1,42 +1,66 @@
 ---
 layout: layouts/base.njk
 ---
-<section class="held">
-  <h1 class="aldus"><span class="verborgen">{{ site.titel }}: </span>{% if site.wielLinks %}<span class="vast wiel" data-woorden='{{ site.wielLinks | dump }}' data-punt="nee" data-eenmaal="ja">{{ site.wielLinks | last }}</span>{% else %}<span class="vast">Aldus</span>{% endif %} <span class="wiel" data-woorden='{{ site.wiel | dump }}'>{{ site.wiel | last }}.</span></h1>
-  {% if site.intro %}<p class="wie">{{ site.intro | safe }}</p>{% endif %}
-</section>
-
-<section class="blok" aria-labelledby="recent">
-  <h2 id="recent" class="sectiekop">{{ t.recent }}</h2>
-  <ol class="rijen">
-  {% for stuk in collections["stukken_" + taal] | eerste(5) %}
-    <li>
-      <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>
-      {% if stuk.data.samenvatting %}<p>{{ stuk.data.samenvatting }}</p>{% endif %}
-      <time datetime="{{ stuk.date | isoDatum }}">{{ stuk.date | datum(taal) }}</time>
-    </li>
+{% from "partials/datum.njk" import datumbeeld %}
+{% set stukken = collections["stukken_" + taal] %}
+{% set eerste = stukken[0] %}
+<h1 class="verborgen">{{ site.titel }}</h1>
+{#- Schakelbord met de vijf nieuwste stukken. Het woord per stuk is `stekker` in het stuk,
+    anders de datum. js/schakelbord.js maakt van de links knoppen. -#}
+{% if eerste %}
+<section class="bord" aria-label="{{ t.schakelbord }}">
+  <div class="bord-stuk" aria-live="polite">
+    {% set woord = eerste.data.stekker or (eerste.date | dagMaand) %}
+    <p class="bord-woord{% if woord.length > 6 %} lang{% endif %}" aria-hidden="true">{{ woord }}</p>
+    <div>
+      <h2 class="bord-titel"><a href="{{ eerste.url }}">{{ eerste.data.title }}</a></h2>
+      <time datetime="{{ eerste.date | isoDatum }}">{{ eerste.date | datum(taal) }}</time>
+    </div>
+  </div>
+  <ul class="bord-rijen">
+  {% for stuk in stukken | eerste(5) %}
+    {% set woord = stuk.data.stekker or (stuk.date | dagMaand) %}
+    <li><a href="{{ stuk.url }}" data-woord="{{ woord }}" data-titel="{{ stuk.data.title }}" data-datum="{{ stuk.date | datum(taal) }}" data-iso="{{ stuk.date | isoDatum }}"><span class="stekker">{{ woord }}</span><span class="verborgen">: {{ stuk.data.title }}</span><i></i></a></li>
   {% endfor %}
-  </ol>
-  <p class="verder"><a href="{{ t.url.stukken }}">{{ t.alleStukken }} →</a></p>
-</section>
-
-{% if consultancy.klaar or eleventy.env.runMode != "build" %}
-<section class="blok" aria-labelledby="consultancy">
-  <h2 id="consultancy" class="sectiekop"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }}</a></h2>
-  <p class="lead">{{ consultancy.intro }}</p>
-  <ol class="werk">
-  {% for soort in consultancy.werk %}
-    <li>
-      <div>
-        <h3>{{ soort.titel }}</h3>
-        <p>{{ soort.tekst }}</p>
-      </div>
-    </li>
-  {% endfor %}
-  </ol>
-  <p class="verder"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }} →</a></p>
+  </ul>
 </section>
 {% endif %}
 
-{% set alsBlok = true %}
+<section class="vlak blok" aria-labelledby="recent">
+  <h2 id="recent" class="sectiekop">{{ t.recent }}</h2>
+  <ol class="rijen rijen--datum">
+  {% for stuk in stukken | eerste(8) %}
+    <li>
+      {{ datumbeeld(stuk.date, taal) }}
+      <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>
+      {% if stuk.data.samenvatting %}<p>{{ stuk.data.samenvatting }}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  <p><a class="knop" href="{{ t.url.stukken }}">{{ t.alleStukken }}</a></p>
+</section>
+
+{% if site.intro %}
+<section class="vlak blok" aria-labelledby="over">
+  <h2 id="over" class="sectiekop"><a href="{{ t.url.over }}">{{ t.over }}</a></h2>
+  <p class="lead">{{ site.intro | safe }}</p>
+</section>
+{% endif %}
+
+{% if consultancy.klaar or eleventy.env.runMode != "build" %}
+<section class="vlak blok" aria-labelledby="consultancy">
+  <h2 id="consultancy" class="sectiekop"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }}</a></h2>
+  <p class="lead">{{ consultancy.intro }}</p>
+  <ul class="werk">
+  {% for soort in consultancy.werk %}
+    <li>
+      <h3>{{ soort.titel }}</h3>
+      <p>{{ soort.tekst }}</p>
+    </li>
+  {% endfor %}
+  </ul>
+  <p><a class="knop" href="{{ t.url.consultancy }}">{{ consultancy.titel }}</a></p>
+</section>
+{% endif %}
+
 {% include "partials/aanmelden.njk" %}

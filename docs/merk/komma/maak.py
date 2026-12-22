@@ -44,13 +44,17 @@ defs = "".join(f'<path id="k{n}" transform="scale({S_}) translate(-0.5 -0.85)" d
 # viewBox strak om de grote komma (met marge voor de staarten van de kleine)
 vb = "-92 -128 166 248"
 uses = "".join(f'<use href="#k{round(t*(STAPPEN-1))}" x="{x:.1f}" y="{y:.1f}"/>' for x, y, t in items)
-wm = open(os.path.join(ROOT, "src/_includes/partials/woordmerk.njk")).read()
-woord = re.search(r'<path class="wm-woord" d="([^"]+)"', wm).group(1)
+wm = open(os.path.join(ROOT, "src/merk/aldus-woordmerk.svg")).read()
+woord = max(re.findall(r'\bd="([^"]+)"', wm), key=len)   # het langste pad is het woord, de andere zijn de tekens
 partial = ('{# Merk: komma van komma\'s + woord "aldus". Gemaakt door docs/merk/komma/maak.py; niet met de hand bewerken. #}\n'
   f'<svg class="komma-logo" viewBox="{vb}" aria-hidden="true" focusable="false"><defs>{defs}</defs><g class="kl-veld">{uses}</g></svg>'
+  '{% include "partials/kommawoord.njk" %}\n')
+open(os.path.join(ROOT, "src/_includes/partials/kommalogo.njk"), "w").write(partial)
+# Het woord apart: de voet zet het naast src/merk/aldus-komma-wit.svg.
+woordpartial = ("{# Het woord aldus uit het merk. Gemaakt door docs/merk/komma/maak.py; niet met de hand bewerken. #}\n"
   # Het woord is bewust boven de x-hoogte afgesneden: l en d staan even hoog als a, u, s (Pieter, 21-12-2026).
   f'<svg class="komma-woord" viewBox="37 36 182 52" aria-hidden="true" focusable="false"><path class="wm-woord" d="{woord}"/></svg>\n')
-open(os.path.join(ROOT, "src/_includes/partials/kommalogo.njk"), "w").write(partial)
+open(os.path.join(ROOT, "src/_includes/partials/kommawoord.njk"), "w").write(woordpartial)
 
 # Losse bestanden
 volle = "".join(f'<path transform="translate({x:.2f} {y:.2f}) scale({S_}) translate(-0.5 -0.85)" d="{komma(t)}"/>' for x, y, t in items)

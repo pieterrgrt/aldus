@@ -3,8 +3,8 @@ layout: layouts/base.njk
 ---
 <article class="artikel project" data-pagefind-body>
   <header>
-    <p class="bovenregel"><a href="{{ t.url.consultancy }}">{{ consultancy.titel }}</a>{% if concept %} · {{ t.concept }}{% endif %}</p>
     <h1>{{ title }}</h1>
+    {% if concept %}<p><span class="label">{{ t.concept }}</span></p>{% endif %}
     {% if samenvatting %}<p class="lead">{{ samenvatting }}</p>{% endif %}
     <dl class="feiten">
       {% if opdrachtgever %}<div><dt>{{ t.opdrachtgever }}</dt><dd>{{ opdrachtgever }}</dd></div>{% endif %}
@@ -18,4 +18,4 @@ layout: layouts/base.njk
   </div>
 </article>
 {% include "partials/contact.njk" %}
-<nav class="terug"><a href="{{ t.url.consultancy }}">← {{ t.alleProjecten }}</a></nav>
+<nav class="vlak terug" aria-label="{{ t.terug }}"><a href="{{ t.url.consultancy }}">{{ t.alleProjecten }}</a></nav>

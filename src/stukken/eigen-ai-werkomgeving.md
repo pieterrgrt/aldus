@@ -2,6 +2,7 @@
 title: Overstappen naar een eigen AI-werkomgeving
 samenvatting: Ik haal mijn werk met AI uit de app en zet het op mijn eigen server. Niet om van Claude af te komen, maar om te kunnen wisselen.
 date: 2026-10-26
+stekker: Server
 ---
 
 Het afgelopen jaar deed ik steeds meer van mijn werk in de Claude-app: onderzoek, concepten, planning, en de projecten voor mijn talen en mijn studie. De app onthield wie ik ben, welke projecten ik heb en hoe ik wil dat er met mij gewerkt wordt. Dat is handig. Het betekent ook dat een groot deel van mijn werkgeheugen in één app van één bedrijf zat.

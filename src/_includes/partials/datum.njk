@@ -1,0 +1,4 @@
+{#- Datum als beeld: „23.11” groot met het jaar ernaast; schermlezers krijgen de volle datum. -#}
+{% macro datumbeeld(d, taal, metJaar = true) -%}
+<time class="datum" datetime="{{ d | isoDatum }}"><span class="verborgen">{{ d | datum(taal) }}</span><span class="dag" aria-hidden="true" data-pagefind-ignore>{{ d | dagMaand }}</span>{% if metJaar %}<span class="jaar" aria-hidden="true" data-pagefind-ignore>{{ d | jaar }}</span>{% endif %}</time>
+{%- endmacro %}

@@ -1,5 +1,26 @@
 # Merk
 
+## Stijl: Nu-Brutalism (sinds 22 december 2026)
+
+Gekozen door Pieter. Naar de [omschrijving van CARI](https://cari.institute/aesthetics/nu-brutalism): schreefloze letters, hard contrast, nadruk op typografie. Beelden zijn alleen inspiratie; er is niets overgenomen.
+
+| Onderdeel | Waarde |
+|---|---|
+| Aldus-blauw | `#0d3793`, volle vlakken met witte tekst (contrast 10,8:1), in licht en donker gelijk |
+| Papier en inkt | `#ffffff` en `#000000`; donker: `#000000` en `#f2f2f2` |
+| Geel | `#ffd800`, alleen kabel, focusrand en gemarkeerde tekst |
+| Lijn op blauw | `#7f97cf`, 1 px |
+| Blauw als tekst in donker | `#9db4f5` |
+| Koppen, cijfers, bediening | Archivo (variabel, 700 tot 900), SIL OFL 1.1, `lib/fonts/OFL-Archivo.md` |
+| Lopende tekst | Source Serif 4, SIL OFL 1.1, `lib/fonts/OFL-SourceSerif4.md` |
+| Maten voor Archivo | reus 64–144 px, groot 36–80 px, kop 22–28 px, klein 15 px |
+| Lijnen en hoeken | 2 px zwart tussen vlakken en rijen; geen ronde hoeken, geen schaduw, geen verloop |
+
+- **Datum als beeld:** `23.11` groot, het jaar klein ernaast (`src/_includes/partials/datum.njk`).
+- **Hardware:** het schakelbord op de homepage: vijf stekkergaten en een gele kabel.
+- **Beweging:** één bewegend onderdeel per pagina, dat op een tik reageert. De kabel veert in ongeveer een seconde naar het gekozen gat, het woord klapt in drie harde stappen op zijn breedte. Geen tekst die zacht invalt. Bij *minder beweging* staat meteen het eindbeeld er.
+- **Niet:** expres onhandige knoppen, neonkleuren, streepjescodes als versiering, abstracte AI-beelden, harde maten in de lopende tekst.
+
 ## Komma van komma's (sinds 21 december 2026)
 
 Gekozen door Pieter na drie rondes (stekker, speling, kommaveld; zie `docs/merk/komma/`).
@@ -8,7 +29,8 @@ Gekozen door Pieter na drie rondes (stekker, speling, kommaveld; zie `docs/merk/
 - **Klein:** op 16–32 px vloeit het veld samen tot één massieve harde komma. De favicon en het app-icoon zijn daarom die ene komma, wit op een blauw vlak.
 - **In de kop:** het teken naast het woord „aldus” (zonder aanhalingstekens). Het woord is bewust afgesneden op y = 36: de stokken van l en d vallen weg, zodat alle letters even hoog zijn. Zo hoort het (Pieter, 21-12-2026); niet „repareren”. Met de muis erop vliegen de komma's van de cursor weg door het scherm, groeien onderweg en komen terug (`src/js/komma.js`). Niet op aanraakschermen en niet bij *minder beweging*.
 - **Bestanden:** `src/merk/aldus-komma.svg` (blauw), `-wit.svg`, `-profiel.svg` en `aldus-komma-profiel-1080.png` (profielfoto Substack, Instagram; wit op blauwe cirkel). Alles komt uit `docs/merk/komma/maak.py`; draai dat opnieuw na een wijziging, ook voor de kop (`src/_includes/partials/kommalogo.njk`).
-- Het woordmerk „aldus” hieronder blijft in de voet en de nieuwsbrief tot er een besluit over is.
+- **In de voet:** hetzelfde merk als in de kop, over de volle breedte (Pieter, 22-12-2026). Het woord staat apart in `src/_includes/partials/kommawoord.njk`, ook uit `maak.py`.
+- Het woordmerk „aldus” hieronder wordt alleen nog in de nieuwsbrief gebruikt.
 
 ## Merk van 13 december 2026
 

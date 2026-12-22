@@ -22,6 +22,8 @@ export default {
     alleStukken: "Alle stukken",
     nieuwsbrief: "Nieuwsbrief",
     recent: "Recent",
+    schakelbord: "Vijf nieuwste stukken",
+    terug: "Terug",
     minLezen: "min lezen",
     concept: "Concept",
 
