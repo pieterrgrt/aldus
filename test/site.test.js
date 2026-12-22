@@ -60,6 +60,19 @@ test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
 
+// Het schakelbord toont de vijf nieuwste stukken; zonder JavaScript zijn het gewone links.
+test("het schakelbord heeft vijf stukken, met de nieuwste in de kop", () => {
+  const html = pagina("index.html");
+  const bord = html.slice(html.indexOf('<section class="bord"'), html.indexOf("</section>"));
+  const rijen = [...bord.matchAll(/<li><a href="([^"]+)" data-woord="([^"]+)"/g)];
+  assert.equal(rijen.length, 5);
+  for (const [, url, woord] of rijen) {
+    assert.ok(existsSync(new URL(`../_site${url}index.html`, import.meta.url)), url);
+    assert.ok(woord.length <= 9, `stekker "${woord}" is langer dan 9 tekens en past niet op de telefoon`);
+  }
+  assert.match(bord, new RegExp(`<h2 class="bord-titel"><a href="${rijen[0][1]}">`));
+});
+
 test("de site is alleen Nederlands", () => {
   assert.match(pagina("index.html"), /<html[^>]+lang="nl"/);
   assert.ok(!existsSync(new URL("../_site/en/", import.meta.url)), "er staat nog een /en/-map");

@@ -15,9 +15,10 @@ const datumNotatie = Object.fromEntries(
 export default function (eleventyConfig) {
   const stukkenPerTaal = new Map();
 
-  // Lettertypes rechtstreeks uit het npm-pakket, zodat er niets van een CDN komt.
+  // Lettertypes rechtstreeks uit de npm-pakketten (licenties: lib/fonts/), zodat er niets van een CDN komt.
   const fontDir = "node_modules/@fontsource-variable/source-serif-4/files";
   eleventyConfig.addPassthroughCopy({
+    "node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2": "fonts/archivo.woff2",
     [`${fontDir}/source-serif-4-latin-opsz-normal.woff2`]: "fonts/source-serif-4-normal.woff2",
     [`${fontDir}/source-serif-4-latin-opsz-italic.woff2`]: "fonts/source-serif-4-italic.woff2",
   });
@@ -81,6 +82,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("datum", (d, taal = "nl") => datumNotatie[taal].format(d));
   eleventyConfig.addFilter("isoDatum", (d) => d.toISOString().slice(0, 10));
+  eleventyConfig.addFilter("dagMaand", (d) => `${d.getUTCDate()}.${d.getUTCMonth() + 1}`);
   eleventyConfig.addFilter("jaar", (d) => d.getUTCFullYear());
   eleventyConfig.addFilter("eerste", (arr, n) => arr.slice(0, n));
 

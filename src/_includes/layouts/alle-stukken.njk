@@ -1,17 +1,18 @@
 ---
 layout: layouts/base.njk
 ---
+{% from "partials/datum.njk" import datumbeeld %}
 <section class="intro">
   <h1>{{ t.alleStukken }}</h1>
 </section>
 {% for jaar, stukken in collections["stukken_" + taal] | perJaar %}
-<section class="blok" aria-labelledby="jaar-{{ jaar }}">
+<section class="vlak blok" aria-labelledby="jaar-{{ jaar }}">
   <h2 id="jaar-{{ jaar }}" class="sectiekop">{{ jaar }}</h2>
-  <ol class="rijen rijen--kort">
+  <ol class="rijen rijen--datum">
   {% for stuk in stukken %}
     <li>
+      {{ datumbeeld(stuk.date, taal, false) }}
       <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>
-      <time datetime="{{ stuk.date | isoDatum }}">{{ stuk.date | datum(taal) }}</time>
     </li>
   {% endfor %}
   </ol>

@@ -11,6 +11,9 @@ window.addEventListener("DOMContentLoaded", () => {
     return;
   }
   const ui = new PagefindUI({ element: "#zoeken", showSubResults: true, showImages: false, resetStyles: false });
+  // Pagefind geeft het zoekveld alleen een title; schermlezers hebben een echt label nodig.
+  const veld = plek.querySelector("input");
+  if (veld) veld.setAttribute("aria-label", veld.title || veld.placeholder);
   const q = new URLSearchParams(location.search).get("q");
   if (q) ui.triggerSearch(q);
 });

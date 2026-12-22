@@ -34,6 +34,7 @@ Maak een nieuw bestand in `src/stukken/`, bijvoorbeeld `src/stukken/mijn-stuk.md
 ---
 title: Titel van het stuk
 samenvatting: Eén zin die onder de titel en in het overzicht staat.
+stekker: Woord
 date: 2026-10-01
 ---
 
@@ -44,7 +45,7 @@ citaten met `>`, en voetnoten.[^1]
 ```
 
 De bestandsnaam wordt het adres: `mijn-stuk.md` → `/stukken/mijn-stuk/`.
-Het stuk verschijnt vanzelf op de homepage (vijf nieuwste) en in *Alle stukken* (per jaar).
+Het stuk verschijnt vanzelf op de homepage (schakelbord: vijf nieuwste, lijst: acht nieuwste) en in *Alle stukken* (per jaar).
 
 ## Consultancy
 
@@ -160,12 +161,12 @@ lib/in-taal.js            kiest teksten per taal uit de gegevensbestanden (nu al
 
 ## Huisstijl
 
-Merk sinds december 2026: het woordmerk „aldus” en het losse teken van aanhalingstekens (zie `docs/merk/`).
+Stijl sinds 22 december 2026: Nu-Brutalism. Uitgewerkt in `docs/merk/README.md`.
 
-- **Woordmerk:** `src/merk/aldus-woordmerk.svg` (tekens blauw, woord inkt), `-blauw` en `-wit`. In kop en voet staat het inline (`src/_includes/partials/woordmerk.njk`), zodat het de kleuren van het donkere thema volgt.
-- **Beeldmerk:** `src/merk/aldus-beeldmerk.svg` (blauw), `-wit`, en `aldus-tegel.svg` (wit teken op blauw vlak) voor favicon, app-icoon en profielfoto.
-- **Kleur:** Aldus-blauw `#0d3793` op wit. Tekst `#161a26`, gedempt `#555c70`, lijnen `#e5e5e5`. Donkere modus volgt de systeeminstelling.
-- **Letters:** Helvetica (vet) voor merknaam, koppen en interface, net als het logo. Source Serif 4 voor lopende tekst, zelf gehost vanuit een npm-pakket. Helvetica is een licentieletter en wordt niet meegeleverd: Apple-apparaten tonen de echte Helvetica, Windows en Android vallen terug op Arial.
-- **Maat:** ca. 65 tekens per regel, tekst 18–21 px, regelafstand 1,6. Verticale afstanden zijn veelvouden van één regel (`--ruimte`).
+- **Merk:** de komma van komma's met het woord „aldus”, wit op blauw, in kop en voet (`src/_includes/partials/kommalogo.njk`, gemaakt door `docs/merk/komma/maak.py`).
+- **Kleur:** volle vlakken in Aldus-blauw `#0d3793`, wit en zwart. Geel `#ffd800` alleen voor de kabel, de focusrand en gemarkeerde tekst. De donkere modus volgt de systeeminstelling: het blauw blijft, het papier wordt zwart.
+- **Letters:** Archivo (koppen, cijfers, bediening) en Source Serif 4 (lopende tekst), allebei SIL Open Font License en zelf gehost vanuit een npm-pakket. Licenties in `lib/fonts/`.
+- **Maat:** vier vaste maten voor Archivo (`--reus`, `--groot`, `--kop`, `--klein`); lopende tekst ca. 65 tekens per regel, 17–20 px, regelafstand 1,6. Lijnen 2 px, geen ronde hoeken, geen schaduw.
+- **Schakelbord:** de homepage toont de vijf nieuwste stukken als stekkers (`src/js/schakelbord.js`). Het woord staat als `stekker` bovenaan het stuk (hooguit 9 tekens); zonder `stekker` staat de datum er.
 
 Alles staat als variabelen bovenaan `src/css/style.css`.

@@ -2,6 +2,7 @@
 title: Wie kiest er als de agent kiest?
 samenvatting: AI-agents gaan namens ons boeken, kopen en afspreken. Daarbij worden subjectieve keuzes ingekaderd door het systeem, en de wet begint in te vullen hoe dat moet.
 date: 2026-11-30
+stekker: Agent
 ---
 
 Vraag een AI-agent om een hotel in Rome voor volgend weekend, en hij kiest er een dat volgens hem bij je past. Maar wat past bij je? Rustig of centraal, goedkoop of mooi, dicht bij het station of bij het Forum Romanum? Dat zijn keuzes die je zelf vaak pas maakt als je de opties ziet. Een agent maakt ze vooraf, op basis van wat hij denkt te weten.

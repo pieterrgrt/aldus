@@ -31,10 +31,10 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <script src="/js/verschijn.js" defer></script>
-  <script src="/js/wiel.js" defer></script>
+  {% if page.url == t.url.home %}<script src="/js/schakelbord.js" defer></script>{% endif %}
   <script src="/js/komma.js" defer></script>
 </head>
 <body>
@@ -61,8 +61,8 @@
       <a href="{{ t.url.feed }}">{{ t.rss }}</a>
       <a href="{{ site.auteurUrl }}/{{ taal }}/">{{ site.auteurUrl | replace("https://", "") }}</a>
     </nav>
-    <p>{{ site.titel }} · {{ site.url | replace("https://", "") }}</p>
-    <span class="woordmerk">{% set klasse = "woordmerk-voet" %}{% include "partials/woordmerk.njk" %}</span>
+    <div class="voetmerk"><div class="merk"><img class="komma-logo" src="/merk/aldus-komma-wit.svg" alt="" width="166" height="248" loading="lazy">{% include "partials/kommawoord.njk" %}</div></div>
+    <p>{{ site.titel }}, {{ site.url | replace("https://", "") }}</p>
   </footer>
 </body>
 </html>

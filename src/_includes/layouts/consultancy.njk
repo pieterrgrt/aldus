@@ -6,22 +6,20 @@ layout: layouts/base.njk
   <p class="lead">{{ consultancy.intro }}</p>
 </section>
 
-<section class="blok" aria-labelledby="werk">
+<section class="vlak blok" aria-labelledby="werk">
   <h2 id="werk" class="sectiekop">{{ t.watIkDoe }}</h2>
-  <ol class="werk">
+  <ul class="werk">
   {% for soort in consultancy.werk %}
     <li>
-      <div>
-        <h3>{{ soort.titel }}</h3>
-        <p>{{ soort.tekst }}</p>
-      </div>
+      <h3>{{ soort.titel }}</h3>
+      <p>{{ soort.tekst }}</p>
     </li>
   {% endfor %}
-  </ol>
+  </ul>
 </section>
 
 {% if consultancy.aanbod.length %}
-<section class="blok" aria-labelledby="aanbod">
+<section class="vlak blok" aria-labelledby="aanbod">
   <h2 id="aanbod" class="sectiekop">{{ t.aanbod }}</h2>
   <ul class="aanbod">
   {% for product in consultancy.aanbod %}
@@ -38,13 +36,13 @@ layout: layouts/base.njk
 
 {% set projecten = collections["projecten_" + taal] %}
 {% if projecten.length %}
-<section class="blok" aria-labelledby="projecten">
+<section class="vlak blok" aria-labelledby="projecten">
   <h2 id="projecten" class="sectiekop">{{ t.projecten }}</h2>
   <ol class="rijen projecten">
   {% for project in projecten %}
     <li>
       <a class="naam" href="{{ project.url }}">{{ project.data.title }}</a>{% if project.data.concept %} <span class="label">{{ t.concept }}</span>{% endif %}
-      <p class="regel">{{ project.data.opdrachtgever }} · {{ project.data.periode }}</p>
+      <p class="regel">{{ project.data.opdrachtgever }}, {{ project.data.periode }}</p>
       {% if project.data.samenvatting %}<p>{{ project.data.samenvatting }}</p>{% endif %}
     </li>
   {% endfor %}
@@ -53,9 +51,9 @@ layout: layouts/base.njk
 {% endif %}
 
 {% if consultancy.achtergrond.punten.length %}
-<section class="blok" aria-labelledby="achtergrond">
+<section class="vlak blok" aria-labelledby="achtergrond">
   <h2 id="achtergrond" class="sectiekop">{{ consultancy.achtergrond.titel }}</h2>
-  <ul class="achtergrond">
+  <ul>
   {% for punt in consultancy.achtergrond.punten %}
     <li>{{ punt | safe }}</li>
   {% endfor %}

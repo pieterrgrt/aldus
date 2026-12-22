@@ -15,7 +15,7 @@ permalink: /colofon/
 
 ## De site
 
-Aldus Lab is gebouwd met [Eleventy](https://www.11ty.dev/) en draait op een eigen server, in een Docker-container achter nginx. Zoeken gaat met [Pagefind](https://pagefind.app), in je eigen browser. De letter is [Source Serif 4](https://github.com/adobe-fonts/source-serif) (SIL Open Font License), vanaf deze server geladen.
+Aldus Lab is gebouwd met [Eleventy](https://www.11ty.dev/) en draait op een eigen server, in een Docker-container achter nginx. Zoeken gaat met [Pagefind](https://pagefind.app), in je eigen browser. De letters zijn [Archivo](https://github.com/Omnibus-Type/Archivo) en [Source Serif 4](https://github.com/adobe-fonts/source-serif) (allebei SIL Open Font License), vanaf deze server geladen.
 
 Geen cookies, geen trackers, geen advertenties en niets van een CDN. Wat er wel gebeurt met je gegevens, staat in de [privacyverklaring](/privacy/).
 
