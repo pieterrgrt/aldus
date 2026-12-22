@@ -1,7 +1,7 @@
 import markdownItFootnote from "markdown-it-footnote";
 import { mkdir, writeFile } from "node:fs/promises";
 import { inTaal } from "./lib/in-taal.js";
-import { deelbeeldPng } from "./lib/deelbeeld.js";
+import { deelbeeldPng, ogPng } from "./lib/deelbeeld.js";
 import teksten from "./src/_data/teksten.js";
 
 // Datums per taal: „20 november 2025” en "20 November 2025".
@@ -11,6 +11,9 @@ const datumNotatie = Object.fromEntries(
     new Intl.DateTimeFormat(t.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }),
   ])
 );
+
+// Datum als beeld: „23.11”.
+const dagMaand = (d) => `${d.getUTCDate()}.${d.getUTCMonth() + 1}`;
 
 export default function (eleventyConfig) {
   const stukkenPerTaal = new Map();
@@ -24,7 +27,6 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/js");
-  eleventyConfig.addPassthroughCopy({ "src/og.png": "og.png" });
   eleventyConfig.addPassthroughCopy("src/merk");
   eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg", "src/favicon-32.png": "favicon-32.png", "src/apple-touch-icon.png": "apple-touch-icon.png" });
   // Voor de server: /health geeft 200 zolang de site gebouwd en online is.
@@ -68,13 +70,15 @@ export default function (eleventyConfig) {
   }
 
   // Per stuk een eigen deelbeeld (og:image) met titel en datum: <url>deelbeeld.png.
+  // De andere pagina's delen og.png.
   eleventyConfig.on("eleventy.after", async ({ directories }) => {
-    for (const [taal, stukken] of stukkenPerTaal) {
+    await writeFile(`${directories.output}og.png`, ogPng());
+    for (const stukken of stukkenPerTaal.values()) {
       for (const stuk of stukken) {
         if (!stuk.url) continue;
         const map = `${directories.output}${stuk.url}`;
         await mkdir(map, { recursive: true });
-        const png = deelbeeldPng({ titel: stuk.data.title, datum: datumNotatie[taal].format(stuk.date) });
+        const png = deelbeeldPng({ titel: stuk.data.title, dag: dagMaand(stuk.date), jaar: String(stuk.date.getUTCFullYear()) });
         await writeFile(`${map}deelbeeld.png`, png);
       }
     }
@@ -82,7 +86,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("datum", (d, taal = "nl") => datumNotatie[taal].format(d));
   eleventyConfig.addFilter("isoDatum", (d) => d.toISOString().slice(0, 10));
-  eleventyConfig.addFilter("dagMaand", (d) => `${d.getUTCDate()}.${d.getUTCMonth() + 1}`);
+  eleventyConfig.addFilter("dagMaand", dagMaand);
   eleventyConfig.addFilter("jaar", (d) => d.getUTCFullYear());
   eleventyConfig.addFilter("eerste", (arr, n) => arr.slice(0, n));
 

@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { readdirSync } from "node:fs";
+import { breedte, zetTitel } from "../lib/deelbeeld.js";
 
 const pagina = (pad) => readFileSync(new URL(`../_site/${pad}`, import.meta.url), "utf8");
 
@@ -155,6 +156,19 @@ for (const slug of readdirSync(new URL("../src/stukken/", import.meta.url))
     assert.match(pagina(`stukken/${slug}/index.html`), new RegExp(`og:image" content="[^"]*/stukken/${slug}/deelbeeld\\.png"`));
   });
 }
+
+test("lange woorden en lange titels passen op het deelbeeld", () => {
+  for (const titel of [
+    "Verantwoordelijkheid",
+    "De gegevensbeschermingseffectbeoordeling",
+    "Wat de Commissie voorstelt voor aanbestedende diensten, wat de Raad ervan maakte en waarom dat voor gemeenten uitmaakt",
+  ]) {
+    const { grootte, regels } = zetTitel(titel);
+    for (const regel of regels) assert.ok(breedte(regel, grootte) <= 1088, `"${regel}" is te breed op ${grootte} px`);
+    assert.ok(regels.length * grootte <= 336, `"${titel}" is te hoog`);
+    assert.equal(regels.join(" "), titel);
+  }
+});
 
 test("pagina's zonder stuk houden og.png", () => {
   assert.match(pagina("index.html"), /og:image" content="[^"]*\/og\.png"/);
