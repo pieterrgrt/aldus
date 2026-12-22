@@ -50,7 +50,7 @@ Het idee: Aldus gaat over wat er gezegd is en wat ermee bedoeld werd. Het citaat
 | `aldus-woordmerk.svg` | op wit: tekens blauw, woord `#161a26` |
 | `aldus-woordmerk-blauw.svg` | in één kleur blauw (zoals in de voet) |
 | `aldus-woordmerk-wit.svg` | op blauw of donker |
-| `aldus-woordmerk-1200.png` | nieuwsbrief (Listmonk), op wit |
+| `aldus-woordmerk-1200.png` | oude kop van de nieuwsbrief; blijft staan voor al verstuurde mails |
 | `aldus-beeldmerk.svg` / `-wit.svg` | los teken, transparant |
 | `aldus-tegel.svg` | wit teken op blauw vlak |
 | `aldus-beeldmerk-512.png`, `aldus-profielfoto-1080.png` | tegel als PNG: avatar, Instagram, Substack |
