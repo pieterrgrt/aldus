@@ -2,6 +2,7 @@
 title: „Aldus sprak”
 samenvatting: Over het kleine woord waarmee een citaat eindigt en een interpretatie begint.
 date: 2025-11-20
+onderwerp: taal-en-samenleving
 ---
 
 Wie *aldus* schrijft, sluit iets af. Het woord staat aan het eind van een uitspraak en zegt: dit was het, zo is het gezegd. Tegelijk opent het iets. Want wat er gezegd is, is nog niet wat er bedoeld werd.

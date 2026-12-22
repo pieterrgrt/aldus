@@ -3,38 +3,38 @@ layout: layouts/base.njk
 ---
 {% from "partials/datum.njk" import datumbeeld %}
 {% set stukken = collections["stukken_" + taal] %}
-{% set eerste = stukken[0] %}
+{% set nu = termijnen.lijst | laatstIngegaan %}
 <h1 class="verborgen">{{ site.titel }}</h1>
-{#- Rolodex met één kaart per stuk, nieuwste vooraan (js/molen.js en js/rolodex.js). Zonder
-    JavaScript staat het nieuwste stuk er zonder tekening. -#}
-{% if eerste %}
-<section class="molen" aria-label="{{ t.molen }}">
-  <div class="molen-stuk" aria-live="polite">
-    <p class="molen-dag" aria-hidden="true">{{ eerste.date | dagMaand }}</p>
-    <div>
-      <h2 class="molen-titel"><a href="{{ eerste.url }}">{{ eerste.data.title }}</a></h2>
-      <time datetime="{{ eerste.date | isoDatum }}">{{ eerste.date | datum(taal) }}</time>
+<p class="opening">{{ site.ondertitel }}</p>
+{#- Rolodex met één kaart per termijn uit _data/termijnen.js (js/molen.js en js/rolodex.js). Hij opent
+    bij de regel die het laatst is ingegaan. Zonder JavaScript staat die er zonder tekening. -#}
+<section class="molen" aria-labelledby="termijnen">
+  <div class="molen-stuk">
+    <h2 id="termijnen" class="molen-kop"><a href="{{ t.url.termijnen }}">{{ t.termijnen }}</a></h2>
+    <div class="molen-kaart" aria-live="polite">
+      <time class="molen-datum" datetime="{{ nu.datum | isoDatum }}"><span class="verborgen">{{ nu.datum | datum(taal) }}</span><span class="molen-dag" aria-hidden="true">{{ nu.datum | dagMaand }}</span><span class="molen-jaar" aria-hidden="true">{{ nu.datum | jaar }}</span></time>
+      <p class="molen-titel"><a href="/stukken/{{ nu.stuk }}/">{{ nu.titel }}</a></p>
+      <p class="molen-regel"><strong class="molen-stand"></strong><span>{{ nu.regel }}</span></p>
     </div>
   </div>
   <div class="molen-kast">
     <div class="molen-toneel" aria-hidden="true"><svg viewBox="66 18 268 292" focusable="false"></svg></div>
     <div class="molen-knoppen">
-      <button type="button" data-stap="-1">{{ t.nieuwer }}</button>
-      <button type="button" data-stap="1">{{ t.ouder }}</button>
+      <button type="button" data-stap="-1">{{ t.eerder }}</button>
+      <button type="button" data-stap="1">{{ t.later }}</button>
     </div>
   </div>
   <ol class="molen-kaarten" hidden>
-  {% for stuk in stukken | eerste(30) %}
-    <li><a href="{{ stuk.url }}" data-dag="{{ stuk.date | dagMaand }}" data-datum="{{ stuk.date | datum(taal) }}" data-iso="{{ stuk.date | isoDatum }}">{{ stuk.data.title }}</a></li>
+  {% for termijn in termijnen.lijst %}
+    <li><a href="/stukken/{{ termijn.stuk }}/" data-iso="{{ termijn.datum | isoDatum }}" data-datum="{{ termijn.datum | datum(taal) }}" data-dag="{{ termijn.datum | dagMaand }}" data-jaar="{{ termijn.datum | jaar }}" data-regel="{{ termijn.regel }}">{{ termijn.titel }}</a></li>
   {% endfor %}
   </ol>
 </section>
-{% endif %}
 
 <section class="vlak blok" aria-labelledby="recent">
   <h2 id="recent" class="sectiekop">{{ t.recent }}</h2>
   <ol class="rijen rijen--datum">
-  {% for stuk in stukken | eerste(8) %}
+  {% for stuk in stukken | eerste(4) %}
     <li>
       {{ datumbeeld(stuk.date, taal) }}
       <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>

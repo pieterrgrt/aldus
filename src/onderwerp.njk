@@ -1,0 +1,11 @@
+---
+layout: layouts/alle-stukken.njk
+pagination:
+  data: onderwerpen
+  size: 1
+  alias: onderwerp
+  addAllPagesToCollections: true
+permalink: "/onderwerp/{{ onderwerp.slug }}/"
+eleventyComputed:
+  title: "{{ onderwerp.naam }}"
+---

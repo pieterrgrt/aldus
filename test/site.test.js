@@ -4,6 +4,8 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { readdirSync } from "node:fs";
 import { breedte, zetTitel } from "../lib/deelbeeld.js";
+import onderwerpen from "../src/_data/onderwerpen.js";
+import termijnen from "../src/_data/termijnen.js";
 
 const pagina = (pad) => readFileSync(new URL(`../_site/${pad}`, import.meta.url), "utf8");
 
@@ -16,6 +18,8 @@ const routes = [
   "index.html",
   "stukken/index.html",
   "zoeken/index.html",
+  "wat-geldt-wanneer/index.html",
+  "onderwerp/ai-regels/index.html",
   "winkel/index.html",
   "consultancy/index.html",
   "404.html",
@@ -61,17 +65,53 @@ test("de homepage linkt naar de stukken", () => {
   assert.match(pagina("index.html"), /href="\/stukken\//);
 });
 
-// De rolodex heeft één kaart per stuk; zonder JavaScript staat het nieuwste stuk er als gewone link.
-test("de rolodex heeft een kaart per stuk, met de nieuwste in de kop", () => {
+// De rolodex heeft één kaart per termijn (_data/termijnen.js); zonder JavaScript staat er één als gewone link.
+test("de rolodex heeft een kaart per termijn, op volgorde van datum", () => {
   const html = pagina("index.html");
   const molen = html.slice(html.indexOf('<section class="molen"'), html.indexOf("</section>"));
-  const kaarten = [...molen.matchAll(/<li><a href="([^"]+)" data-dag="([\d.]+)" data-datum="[^"]+" data-iso="([^"]+)">/g)];
-  const stukken = htmlPaginas.filter((f) => /^stukken\/[^/]+\/index\.html$/.test(f));
-  assert.equal(kaarten.length, Math.min(30, stukken.length));
+  const kaarten = [...molen.matchAll(/<li><a href="([^"]+)" data-iso="([^"]+)"/g)];
+  assert.equal(kaarten.length, termijnen.lijst.length);
   for (const [, url] of kaarten) assert.ok(existsSync(new URL(`../_site${url}index.html`, import.meta.url)), url);
-  const datums = kaarten.map((k) => k[3]);
-  assert.deepEqual(datums, [...datums].sort().reverse());
-  assert.ok(molen.includes(`<h2 class="molen-titel"><a href="${kaarten[0][1]}">`));
+  const datums = kaarten.map((k) => k[2]);
+  assert.deepEqual(datums, [...datums].sort());
+  assert.match(molen, /<p class="molen-titel"><a href="\/stukken\/[^"]+">[^<]+<\/a>/);
+});
+
+test("elke termijn past op de kaart, heeft een wettekst als bron en staat op /wat-geldt-wanneer/", () => {
+  const html = pagina("wat-geldt-wanneer/index.html");
+  for (const { titel, regel, bron, uitleg } of termijnen.lijst) {
+    assert.ok(titel.length <= 52, `te lang voor de kaart: ${titel}`);
+    assert.match(bron, /^https:\/\/eur-lex\.europa\.eu\/eli\//, titel);
+    for (const tekst of [titel, regel, uitleg]) assert.ok(html.includes(tekst), tekst);
+  }
+});
+
+test("elk stuk staat bij precies één onderwerp en verwijst naar andere stukken", () => {
+  const stukken = htmlPaginas.filter((f) => /^stukken\/[^/]+\/index\.html$/.test(f));
+  const overzichten = onderwerpen.map((o) => pagina(`onderwerp/${o.slug}/index.html`));
+  for (const f of stukken) {
+    const url = `/${f.replace("index.html", "")}`;
+    assert.equal(overzichten.filter((html) => html.includes(`class="naam" href="${url}"`)).length, 1, url);
+    const html = pagina(f);
+    const verwant = html.slice(html.indexOf('id="verwant"'));
+    const links = [...verwant.matchAll(/class="naam" href="(\/stukken\/[^"]+)"/g)].map((m) => m[1]);
+    assert.equal(links.length, 2, url);
+    assert.ok(!links.includes(url), url);
+  }
+});
+
+test("een opdracht onder een stuk bestaat op de consultancypagina", () => {
+  const consultancy = pagina("consultancy/index.html");
+  let gevonden = 0;
+  for (const f of htmlPaginas.filter((f) => f.startsWith("stukken/"))) {
+    const anker = pagina(f).match(/href="\/consultancy\/#([^"]+)"/)?.[1];
+    if (!anker) continue;
+    gevonden++;
+    assert.ok(consultancy.includes(`id="${anker}"`), `${f}: ${anker}`);
+  }
+  const bron = new URL("../src/stukken/", import.meta.url);
+  const verwacht = readdirSync(bron).filter((f) => /^opdracht: /m.test(readFileSync(new URL(f, bron), "utf8"))).length;
+  assert.equal(gevonden, verwacht);
 });
 
 test("de site is alleen Nederlands", () => {

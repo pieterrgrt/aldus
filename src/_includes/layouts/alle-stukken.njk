@@ -1,15 +1,22 @@
 ---
 layout: layouts/base.njk
 ---
+{#- Overzicht per jaar: alle stukken, of met `onderwerp` (src/onderwerp.njk) alleen die ene groep. -#}
 {% from "partials/datum.njk" import datumbeeld %}
+{% set stukken = collections["stukken_" + taal] %}
 <section class="intro">
-  <h1>{{ t.alleStukken }}</h1>
+  <h1>{{ title }}</h1>
 </section>
-{% for jaar, stukken in collections["stukken_" + taal] | perJaar %}
+<nav class="filter" aria-label="{{ t.onderwerpen }}">
+  <a href="{{ t.url.stukken }}"{% if not onderwerp %} aria-current="page"{% endif %}>{{ t.alles }}</a>
+  {% for o in onderwerpen %}<a href="/onderwerp/{{ o.slug }}/"{% if onderwerp.slug == o.slug %} aria-current="page"{% endif %}>{{ o.naam }}</a>
+  {% endfor %}
+</nav>
+{% for jaar, lijst in (stukken | metOnderwerp(onderwerp.slug) if onderwerp else stukken) | perJaar %}
 <section class="vlak blok" aria-labelledby="jaar-{{ jaar }}">
   <h2 id="jaar-{{ jaar }}" class="sectiekop">{{ jaar }}</h2>
   <ol class="rijen rijen--datum">
-  {% for stuk in stukken %}
+  {% for stuk in lijst %}
     <li>
       {{ datumbeeld(stuk.date, taal, false) }}
       <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>

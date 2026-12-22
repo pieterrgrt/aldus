@@ -2,6 +2,8 @@
 title: "De AI Act en de financiële sector: uitstel als val"
 samenvatting: Het uitstel van de hoogrisicoregels ontlast banken en verzekeraars minder dan het lijkt. Hun toezichthouder kijkt al mee, via DORA en de AVG.
 date: 2026-08-17
+onderwerp: ai-regels
+opdracht: AI Act- en DORA-check
 ---
 
 Het uitstel van de hoogrisicoverplichtingen uit de AI Act werd in de financiële sector met opluchting ontvangen. Kredietbeoordeling en risicobeoordeling bij levens- en ziektekostenverzekeringen staan in bijlage III, en voor die systemen gelden de zware eisen nu pas vanaf 2 december 2027. Zestien maanden extra, terwijl de geharmoniseerde normen nog niet af waren.

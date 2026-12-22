@@ -2,6 +2,7 @@
 title: Wat mag ik nog gebruiken?
 samenvatting: Digitale soevereiniteit is geen boycot. Voor wie er gewoon mee wil werken, telt vooral één vuistregel.
 date: 2026-07-06
+onderwerp: soevereiniteit
 ---
 
 Wie zich een paar weken in digitale soevereiniteit verdiept, krijgt vroeg of laat de vraag van vrienden: mag je je iPhone dan nog wel gebruiken? En WhatsApp? En Claude, dat toch ook gewoon een Amerikaans bedrijf is?

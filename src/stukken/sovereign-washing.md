@@ -2,6 +2,8 @@
 title: Sovereign washing in aanbestedingen
 samenvatting: Elke cloudaanbieder noemt zich inmiddels soeverein. Het voorstel voor de Cloud and AI Development Act maakt dat toetsbaar, maar laat op het laagste niveau de aanbieder zelf het oordeel vellen.
 date: 2026-09-14
+onderwerp: soevereiniteit
+opdracht: Aanbestedingscheck soevereine cloud
 ---
 
 Wie dit jaar een aanbesteding voor clouddiensten uitschrijft, krijgt van bijna elke inschrijver hetzelfde woord terug: soeverein. Europese aanbieders gebruiken het, maar ook de Amerikaanse hyperscalers, met een "sovereign cloud" die in de EU draait en door Europese medewerkers wordt beheerd. Het woord is een verkoopargument geworden. Dat is het moment om te vragen wat het betekent, en wie dat vaststelt.

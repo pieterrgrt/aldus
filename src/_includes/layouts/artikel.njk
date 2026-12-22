@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 ---
 {% from "partials/datum.njk" import datumbeeld %}
+{% set groep = onderwerpen | metSlug(onderwerp) %}
 <article class="artikel" data-pagefind-body>
   <header>
     <h1>{{ title }}</h1>
@@ -9,11 +10,37 @@ layout: layouts/base.njk
     <div class="stempel">
       {{ datumbeeld(page.date, taal) }}
       <p class="meta leestijd">{{ content | leestijd }} {{ t.minLezen }}</p>
+      <p class="meta"><a class="tik" href="/onderwerp/{{ groep.slug }}/">{{ groep.naam }}</a></p>
     </div>
   </header>
   <div class="tekst">
     {{ content | safe }}
   </div>
 </article>
+{#- `opdracht:` in de kop van het stuk is de titel van een opdracht uit src/_data/consultancy.js. -#}
+{% set aanbod = consultancy.aanbod | metTitel(opdracht) %}
+{% if aanbod and consultancy.klaar %}
+<section class="vlak blok" aria-labelledby="opdracht">
+  <h2 id="opdracht" class="sectiekop">{{ consultancy.titel }}</h2>
+  <ul class="rijen">
+    <li>
+      <a class="naam" href="{{ t.url.consultancy }}#{{ aanbod.titel | slugify }}">{{ aanbod.titel }}</a>
+      <p>{{ aanbod.tekst }}</p>
+    </li>
+  </ul>
+</section>
+{% endif %}
+<section class="vlak blok" aria-labelledby="verwant">
+  <h2 id="verwant" class="sectiekop">{{ t.verwant }}</h2>
+  <ol class="rijen rijen--datum">
+  {% for stuk in collections["stukken_" + taal] | verwant(page.url, onderwerp) %}
+    <li>
+      {{ datumbeeld(stuk.date, taal) }}
+      <a class="naam" href="{{ stuk.url }}">{{ stuk.data.title }}</a>
+      {% if stuk.data.samenvatting %}<p>{{ stuk.data.samenvatting }}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  <p><a class="knop" href="{{ t.url.stukken }}">{{ t.alleStukken }}</a></p>
+</section>
 {% include "partials/aanmelden.njk" %}
-<nav class="vlak terug" aria-label="{{ t.terug }}"><a href="{{ t.url.stukken }}">{{ t.alleStukken }}</a></nav>

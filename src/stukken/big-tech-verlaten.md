@@ -2,6 +2,8 @@
 title: Wat kost het om Big Tech te verlaten?
 samenvatting: Voor professionals is digitale soevereiniteit geen principekwestie maar een verhuizing, met per trede een eigen prijs.
 date: 2026-07-20
+onderwerp: soevereiniteit
+opdracht: Minder afhankelijk
 ---
 
 In mei heb ik in drie dagen het grootste deel van mijn digitale werk verhuisd. Een server bij Hetzner in Neurenberg, met daarop Nextcloud voor bestanden, agenda en taken, en Vaultwarden voor wachtwoorden. Proton bleef voor mail. Notion en Todoist gingen op de lijst om op te zeggen. Wat bleef: mijn iPhone en WhatsApp.

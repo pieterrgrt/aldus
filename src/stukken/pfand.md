@@ -2,6 +2,7 @@
 title: Een betere geefsamenleving begint bij Pfand
 samenvatting: In Berlijn zet je een lege fles naast de vuilnisbak, niet erin. Wat zou er gebeuren als we dat statiegeld uitbreidden naar veel meer voorwerpen?
 date: 2026-10-05
+onderwerp: taal-en-samenleving
 ---
 
 Een van de eerste dingen die me in Berlijn opvielen, is wat mensen met lege flessen doen. Ze gooien ze niet weg. Ze zetten ze naast de vuilnisbak, of op de rand ervan, zodat iemand anders ze kan meenemen. Er is zelfs een campagne voor: *Pfand gehört daneben*, statiegeld hoort ernaast.

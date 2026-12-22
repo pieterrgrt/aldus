@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+title: Wat geldt wanneer
+samenvatting: De datums waarop Europese regels over AI, data en digitale weerbaarheid gaan gelden, met de wettekst erbij.
+permalink: /wat-geldt-wanneer/
+---
+{% from "partials/datum.njk" import datumbeeld %}
+<section class="intro">
+  <h1>{{ title }}</h1>
+  <p class="lead">{{ samenvatting }}</p>
+</section>
+{% for jaar, lijst in termijnen.lijst | perJaar("datum") %}
+<section class="vlak blok" aria-labelledby="jaar-{{ jaar }}">
+  <h2 id="jaar-{{ jaar }}" class="sectiekop">{{ jaar }}</h2>
+  <ol class="rijen rijen--datum termijnen">
+  {% for termijn in lijst %}
+    {% set stuk = collections["stukken_" + taal] | metSlug(termijn.stuk) %}
+    <li>
+      {{ datumbeeld(termijn.datum, taal, false) }}
+      <h3>{{ termijn.titel }}</h3>
+      <p>{{ termijn.uitleg }}</p>
+      <p class="regel"><a href="{{ termijn.bron }}">{{ termijn.regel }}</a></p>
+      <p class="regel"><a href="{{ stuk.url }}">{{ stuk.data.title }}</a></p>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endfor %}
+<section class="vlak"><p class="meta">Een selectie: alleen regels waar een stuk op Aldus over gaat. Datums nagekeken in de wettekst op {{ termijnen.nagekeken | datum(taal) }}.</p></section>
