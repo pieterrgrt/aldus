@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
+import { readdirSync } from "node:fs";
 
 const pagina = (pad) => readFileSync(new URL(`../_site/${pad}`, import.meta.url), "utf8");
 
@@ -69,7 +70,6 @@ test("de zoekindex van Pagefind is gebouwd", () => {
 });
 
 // Alle gebouwde HTML-pagina's, voor de controles hieronder.
-import { readdirSync } from "node:fs";
 const htmlPaginas = readdirSync(new URL("../_site/", import.meta.url), { recursive: true })
   .filter((f) => f.endsWith(".html") && !f.startsWith("pagefind"));
 
@@ -84,7 +84,7 @@ test("elke pagina heeft Open Graph-gegevens en een link naar de feed", () => {
   for (const f of htmlPaginas) {
     const html = pagina(f);
     assert.match(html, /<meta property="og:title" content="[^"]+">/, f);
-    assert.match(html, /<meta property="og:image" content="https:\/\/alduslab\.eu\/og\.png">/, f);
+    assert.match(html, /<meta property="og:image" content="https:\/\/alduslab\.eu\/(og\.png|stukken\/[^"\/]+\/deelbeeld\.png)">/, f);
     assert.match(html, /<link rel="alternate" type="application\/atom\+xml"/, f);
   }
   assert.ok(existsSync(new URL("../_site/og.png", import.meta.url)));
@@ -127,4 +127,22 @@ test("Synoptikon en Wunderkammer staan niet in de winkel", () => {
     assert.ok(!existsSync(new URL(`../_site/winkel/${product}/index.html`, import.meta.url)));
     assert.doesNotMatch(pagina("winkel/index.html"), new RegExp(`/winkel/${product}/`));
   }
+});
+
+// Elk stuk heeft een eigen deelbeeld (1200×630 PNG) en verwijst ernaar in og:image.
+for (const slug of readdirSync(new URL("../src/stukken/", import.meta.url))
+  .filter((f) => f.endsWith(".md"))
+  .map((f) => f.replace(/\.md$/, ""))) {
+  if (!existsSync(new URL(`../_site/stukken/${slug}/index.html`, import.meta.url))) continue; // concept
+  test(`/stukken/${slug}/ heeft een eigen deelbeeld`, () => {
+    const png = readFileSync(new URL(`../_site/stukken/${slug}/deelbeeld.png`, import.meta.url));
+    assert.equal(png.toString("latin1", 1, 4), "PNG");
+    assert.equal(png.readUInt32BE(16), 1200);
+    assert.equal(png.readUInt32BE(20), 630);
+    assert.match(pagina(`stukken/${slug}/index.html`), new RegExp(`og:image" content="[^"]*/stukken/${slug}/deelbeeld\\.png"`));
+  });
+}
+
+test("pagina's zonder stuk houden og.png", () => {
+  assert.match(pagina("index.html"), /og:image" content="[^"]*\/og\.png"/);
 });

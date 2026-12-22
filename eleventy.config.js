@@ -1,5 +1,7 @@
 import markdownItFootnote from "markdown-it-footnote";
+import { mkdir, writeFile } from "node:fs/promises";
 import { inTaal } from "./lib/in-taal.js";
+import { deelbeeldPng } from "./lib/deelbeeld.js";
 import teksten from "./src/_data/teksten.js";
 
 // Datums per taal: „20 november 2025” en "20 November 2025".
@@ -11,6 +13,8 @@ const datumNotatie = Object.fromEntries(
 );
 
 export default function (eleventyConfig) {
+  const stukkenPerTaal = new Map();
+
   // Lettertypes rechtstreeks uit het npm-pakket, zodat er niets van een CDN komt.
   const fontDir = "node_modules/@fontsource-variable/source-serif-4/files";
   eleventyConfig.addPassthroughCopy({
@@ -46,10 +50,12 @@ export default function (eleventyConfig) {
   for (const taal of Object.keys(teksten)) {
     const map = taal === "nl" ? "src" : `src/${taal}`;
 
-    // Alle stukken, nieuwste eerst.
-    eleventyConfig.addCollection(`stukken_${taal}`, (api) =>
-      api.getFilteredByGlob(`${map}/stukken/*.md`).sort((a, b) => b.date - a.date)
-    );
+    // Alle stukken, nieuwste eerst. Onthouden voor de deelbeelden (zie eleventy.after).
+    eleventyConfig.addCollection(`stukken_${taal}`, (api) => {
+      const stukken = api.getFilteredByGlob(`${map}/stukken/*.md`).sort((a, b) => b.date - a.date);
+      stukkenPerTaal.set(taal, stukken);
+      return stukken;
+    });
     // Consultancyprojecten, nieuwste eerst.
     eleventyConfig.addCollection(`projecten_${taal}`, (api) =>
       api.getFilteredByGlob(`${map}/consultancy/*.md`).sort((a, b) => b.date - a.date)
@@ -59,6 +65,19 @@ export default function (eleventyConfig) {
       api.getFilteredByGlob(`${map}/winkel/*.md`).sort((a, b) => (a.data.volgorde ?? 99) - (b.data.volgorde ?? 99))
     );
   }
+
+  // Per stuk een eigen deelbeeld (og:image) met titel en datum: <url>deelbeeld.png.
+  eleventyConfig.on("eleventy.after", async ({ directories }) => {
+    for (const [taal, stukken] of stukkenPerTaal) {
+      for (const stuk of stukken) {
+        if (!stuk.url) continue;
+        const map = `${directories.output}${stuk.url}`;
+        await mkdir(map, { recursive: true });
+        const png = deelbeeldPng({ titel: stuk.data.title, datum: datumNotatie[taal].format(stuk.date) });
+        await writeFile(`${map}deelbeeld.png`, png);
+      }
+    }
+  });
 
   eleventyConfig.addFilter("datum", (d, taal = "nl") => datumNotatie[taal].format(d));
   eleventyConfig.addFilter("isoDatum", (d) => d.toISOString().slice(0, 10));
