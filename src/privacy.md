@@ -22,7 +22,7 @@ Er zijn geen cookies en er is geen lokale opslag. Zoeken gebeurt in je eigen bro
 
 ## Mail en bestellingen
 
-Mail je me, of bestel je iets, dan gebruik ik je naam, je e-mailadres en wat je schrijft om je te antwoorden en de bestelling of opdracht af te handelen (uitvoering van een overeenkomst, art. 6 lid 1 onder b AVG). Facturen en wat daarbij hoort bewaar ik zeven jaar, omdat de belastingwet dat vraagt. Andere mail verwijder ik als die niet meer nodig is.
+Mail je me, of bestel je iets, dan gebruik ik je naam, je e-mailadres en wat je schrijft om je te antwoorden en de bestelling of opdracht af te handelen (uitvoering van een overeenkomst, art. 6 lid 1 onder b AVG). Facturen bewaar ik acht jaar en de mail over een bestelling of opdracht zes jaar, gerekend vanaf het eind van het kalenderjaar, omdat de Duitse belastingwet dat vraagt (art. 6 lid 1 onder c AVG, § 147 AO en § 14b UStG). Mail je voor een wachtlijst, dan gebruik ik je adres alleen om je dat ene bericht te sturen (je toestemming, art. 6 lid 1 onder a AVG); daarna verwijder ik het. Andere mail verwijder ik als die niet meer nodig is.
 {% if nieuwsbrief.lijst %}
 ## Nieuwsbrief
 

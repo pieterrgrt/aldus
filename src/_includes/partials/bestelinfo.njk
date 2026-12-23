@@ -1,0 +1,4 @@
+{#- Aan wie de winkel verkoopt en hoe een bestelling loopt; teksten in src/_data/winkel.js. -#}
+<p class="meta">{{ winkel.klanten }} {{ winkel.bestelwijze }}</p>
+<p class="meta">{{ winkel.herroeping }}</p>
+{% if winkel.betalen or winkel.leveren %}<p class="meta">{{ winkel.betalen }} {{ winkel.leveren }}</p>{% endif %}

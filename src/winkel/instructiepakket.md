@@ -3,7 +3,7 @@ concept: true
 title: Claude op kantoor — instructiepakket
 samenvatting: Kant-en-klare projectinstructies en werkwijzen voor Claude, in het Nederlands, voor wie met wet- en regelgeving en zorgvuldige tekst werkt.
 soort: Download
-levering: Direct, als zip
+levering: Per mail, als zip, na betaling
 voor: Juristen, adviseurs, schrijvers
 volgorde: 2
 betaallink: ""

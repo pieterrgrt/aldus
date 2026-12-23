@@ -51,7 +51,7 @@ export default {
     levering: "Levering",
     voor: "Voor",
     bestellen: "Bestellen",
-    bestellenPerMail: "Bestellen per mail",
+    bestellenPerMail: "Aanvragen per mail",
     wachtlijst: "Op de wachtlijst",
 
     emailadres: "E-mailadres",

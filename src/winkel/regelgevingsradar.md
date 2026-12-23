@@ -2,7 +2,7 @@
 title: De regelgevingsradar
 samenvatting: Het script waarmee ik elke week bijhoud wat er in regelgeving verandert. Het leest je feeds en laat Claude samenvatten wat er veranderde, voor wie, en welke deadlines eraan komen.
 soort: Download
-levering: Direct, als zip
+levering: Per mail, als zip, na betaling
 voor: Juristen, compliance, beleidsmakers
 volgorde: 1
 betaallink: ""
