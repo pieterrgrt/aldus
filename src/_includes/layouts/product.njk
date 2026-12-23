@@ -20,6 +20,7 @@ layout: layouts/base.njk
 <section class="vlak bestellen" aria-label="{{ t.bestellen }}">
   {% set product = { title: title, prijs: prijs, betaallink: betaallink, wachtlijst: wachtlijst } %}
   {% include "partials/bestellen.njk" %}
+  {% if not wachtlijst %}{% include "partials/bestelinfo.njk" %}{% endif %}
   <p class="meta">{{ winkel.disclaimer }}</p>
 </section>
 <nav class="vlak terug" aria-label="{{ t.terug }}"><a href="{{ t.url.winkel }}">{{ t.alleProducten }}</a></nav>

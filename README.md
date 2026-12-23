@@ -90,14 +90,14 @@ De winkel staat op `/winkel/`: downloads en sessies rond werken met Claude. Intr
 title: Naam van het product
 samenvatting: Eén zin over wat het is en voor wie.
 soort: Download
-levering: Direct, als zip
+levering: Per mail, als zip, na betaling
 voor: Voor wie het is
 volgorde: 1
 betaallink: "https://…"
 ---
 ```
 
-`volgorde` bepaalt de volgorde op de overzichtspagina. Een product dat er nog niet is, krijgt `wachtlijst`: een adres (zoals `https://synoptikon.regoort.me/wachtlijst`) of `true`, dan wordt de knop een mail met onderwerp *Wachtlijst*. De knop *Bestellen* gaat naar de `betaallink` (bijvoorbeeld een betaallink van Mollie, Stripe of Gumroad; die regelen ook btw en de download). Zonder betaallink wordt het een knop om per mail te bestellen, als `email` in `src/_data/winkel.js` staat. De winkel staat aan (`klaar: true` in `src/_data/winkel.js`); een los product verberg je met `concept: true`, zoals nu het instructiepakket.
+`volgorde` bepaalt de volgorde op de overzichtspagina. Een product dat er nog niet is, krijgt `wachtlijst`: een adres (zoals `https://synoptikon.regoort.me/wachtlijst`) of `true`, dan wordt de knop een mail met onderwerp *Wachtlijst*. De knop *Bestellen* gaat naar de `betaallink` (bijvoorbeeld een betaallink van Mollie, Stripe of Gumroad; die regelen ook btw en de download). Zonder betaallink wordt het een knop om per mail een aanbod te vragen, als `email` in `src/_data/winkel.js` staat. Vul geen `betaallink` in voordat de laatste knop bij de betaaldienst „bestellen en betalen” of iets gelijkwaardigs zegt, de verplichte gegevens er direct boven staan en er een herroepingsknop is (§§ 312j en 356a BGB). De winkel verkoopt ook aan consumenten: `klanten`, `bestelwijze` en `herroeping` in hetzelfde bestand staan op elke productpagina die te koop is; vul `betalen` en `leveren` in vóór de eerste verkoop aan een consument. De winkel staat aan (`klaar: true` in `src/_data/winkel.js`); een los product verberg je met `concept: true`, zoals nu het instructiepakket.
 
 ## Portfolio
 

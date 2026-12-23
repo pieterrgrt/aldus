@@ -214,3 +214,13 @@ test("lange woorden en lange titels passen op het deelbeeld", () => {
 test("pagina's zonder stuk houden og.png", () => {
   assert.match(pagina("index.html"), /og:image" content="[^"]*\/og\.png"/);
 });
+
+// De winkel verkoopt ook aan consumenten; die moeten zien hoe een bestelling loopt en dat ze kunnen herroepen.
+test("de winkel en elk product dat te koop is, noemen consumenten en herroeping", () => {
+  for (const pad of ["winkel/index.html", "winkel/regelgevingsradar/index.html", "winkel/instelsessie/index.html", "winkel/teamsessie/index.html"]) {
+    assert.match(pagina(pad), /organisaties en consumenten/, pad);
+    assert.match(pagina(pad), /binnen veertien dagen herroepen/, pad);
+  }
+  assert.doesNotMatch(pagina("winkel/nieuwsbrief-verdieping/index.html"), /herroepen/);
+  assert.match(pagina("winkel/regelgevingsradar/index.html"), /Aanvragen per mail/);
+});
