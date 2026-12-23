@@ -1,6 +1,6 @@
 # Aldus online zetten op alduslab.eu
 
-Aldus draait op de Contabo-server (45.8.133.138, map `/home/claude/aldus`), net als liveaux: in een eigen Docker-container op een interne poort, met de nginx van de server ervoor voor het domein en HTTPS. Het verschil met liveaux: Aldus is een statische site. Er is geen database, geen `.env` en geen admin. De container bouwt de site met Eleventy en serveert de bestanden met nginx.
+Aldus draait op de Contabo-server (45.8.133.138, map `/home/claude/aldus`), net als liveaux: in een eigen Docker-container op een interne poort, met de nginx van de server ervoor voor het domein en HTTPS. Het verschil met liveaux: Aldus is een statische site. Er is geen database en geen admin. Alleen het contactformulier heeft een `.env` nodig (zie `.env.example`): een tweede, kleine container (`contact/`) verstuurt de berichten per mail. De container bouwt de site met Eleventy en serveert de bestanden met nginx.
 
 | Website | Domein | Interne poort | Map op de server | Repository |
 | --- | --- | --- | --- | --- |

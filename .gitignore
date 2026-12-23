@@ -3,3 +3,4 @@ _site/
 .DS_Store
 listmonk-import.csv
 *.csv
+.env

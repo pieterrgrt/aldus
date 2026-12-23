@@ -160,6 +160,7 @@ docs/online-zetten.md     stappenplan, beheer en automatisch online zetten
 docs/nieuwsbrief.md       Listmonk: installeren, Substack-overstap, beheer
 docs/radar.md             de wekelijkse regelgevingsradar
 Dockerfile, docker/       de container die de site bouwt en serveert
+contact/                  de kleine dienst die berichten van /contact/ mailt (instellingen: .env.example)
 deploy/update.sh          nieuwe versie live zetten (op de server)
 .github/workflows/        tests bij elke push en pull request
 test/                     basistests op de gebouwde site (npm test)

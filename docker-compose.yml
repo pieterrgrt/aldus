@@ -5,3 +5,9 @@ services:
     # Alleen bereikbaar op de server zelf; de nginx van de server stuurt alduslab.eu hierheen.
     ports:
       - "127.0.0.1:8003:80"
+
+  # Verstuurt de berichten van /contact/ per mail. Alleen bereikbaar via de nginx van `web`.
+  contact:
+    build: contact
+    restart: unless-stopped
+    env_file: .env

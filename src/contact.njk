@@ -1,0 +1,19 @@
+---
+layout: layouts/pagina.njk
+title: Contact
+permalink: /contact/
+---
+<p>E-mail: <a href="mailto:{{ juridisch.email }}">{{ juridisch.email }}</a></p>
+<noscript><p>Het formulier werkt alleen met JavaScript.</p></noscript>
+<form id="contactformulier" class="contactformulier" data-email="{{ juridisch.email }}" hidden>
+  <label for="contact-naam">Naam (mag leeg blijven)</label>
+  <input id="contact-naam" name="naam" autocomplete="name" maxlength="100">
+  <label for="contact-email">E-mailadres</label>
+  <input id="contact-email" name="email" type="email" autocomplete="email" spellcheck="false" required maxlength="254">
+  <label for="contact-bericht">Bericht</label>
+  <textarea id="contact-bericht" name="bericht" rows="8" required maxlength="5000"></textarea>
+  <div hidden><label for="contact-website">Website</label><input id="contact-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <button class="knop" type="submit">Versturen</button>
+</form>
+<p id="contactmelding" class="contactmelding" role="status"></p>
+<p class="meta">Ik gebruik je gegevens alleen om te antwoorden. Zie <a href="{{ t.url.privacy }}">Privacy</a>.</p>
