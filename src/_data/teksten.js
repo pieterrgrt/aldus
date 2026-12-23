@@ -13,6 +13,7 @@ export default {
       over: "/over/",
       colofon: "/colofon/",
       impressum: "/impressum/",
+      contact: "/contact/",
       privacy: "/privacy/",
       voorwaarden: "/voorwaarden/",
       termijnen: "/wat-geldt-wanneer/",

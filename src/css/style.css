@@ -420,6 +420,27 @@ main > .filter { display: flex; flex-wrap: wrap; padding-inline: calc(var(--zij)
 .aanmeldformulier .knop { flex: 1 0 auto; justify-content: center; }
 .aanmeldformulier input::placeholder { color: inherit; opacity: 0.7; }
 
+/* ── Contactformulier ──────────────────────────────────────────────── */
+.contactformulier { display: grid; max-width: 36rem; font-family: var(--sans); }
+.contactformulier[hidden] { display: none; }
+.contactformulier label { margin-bottom: 0.4rem; font-weight: 700; }
+.contactformulier :is(input, textarea) {
+  width: 100%;
+  min-height: 3.25rem;
+  margin-bottom: var(--ruimte);
+  padding: 0.75rem 1rem;
+  border: var(--lijn);
+  border-radius: 0;
+  background: var(--papier);
+  color: var(--inkt);
+  font: 500 1.0625rem/1.4 var(--sans);
+}
+.contactformulier textarea { resize: vertical; }
+.contactformulier .knop { justify-self: start; }
+.contactmelding { font: 700 1.0625rem/1.4 var(--sans); }
+.contactmelding:empty { margin: 0; }
+.contactmelding:not(:empty) { margin-top: var(--ruimte); }
+
 /* ── Contact ───────────────────────────────────────────────────────── */
 .bestellen .meta { margin-top: var(--ruimte); }
 .contact .groot { font: 900 clamp(1.5rem, 0.7rem + 3.4vw, 3.25rem)/1.1 var(--sans); letter-spacing: -0.035em; overflow-wrap: anywhere; }

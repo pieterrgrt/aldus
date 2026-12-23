@@ -1,0 +1,8 @@
+{
+  "name": "aldus-contact",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node start.mjs" },
+  "dependencies": { "nodemailer": "^10.0.12" }
+}
