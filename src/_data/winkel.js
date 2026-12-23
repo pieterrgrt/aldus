@@ -12,10 +12,10 @@ export default {
   klanten: "Ik verkoop aan ondernemers, organisaties en consumenten. Zet in je mail of je voor je werk of als consument koopt.",
   bestelwijze: "Een aanvraag verplicht je tot niets. Je krijgt per mail een aanbod met de totaalprijs, de levering en de manier van betalen. Pas als je daar per mail mee akkoord gaat, is er een bestelling.",
   herroeping: "Consumenten kunnen een bestelling in de regel binnen veertien dagen herroepen, zonder reden. De uitleg en het herroepingsformulier krijg je bij het aanbod.",
-  // Vul deze twee in vóór de eerste verkoop aan een consument (§ 312j Abs. 1 BGB).
+  // Betaalwijze en leverlanden horen op de site te staan (§ 312j Abs. 1 BGB).
   // Leeg: de regel staat niet op de site.
-  betalen: "",   // bijvoorbeeld: "Betalen kan per bankoverschrijving."
-  leveren: "",   // bijvoorbeeld: "Ik lever aan klanten in Nederland, Duitsland en België."
+  betalen: "Betalen kan per bankoverschrijving.",
+  leveren: "Ik lever aan klanten in Nederland, België en Duitsland.",
 
   // Wie geen betaallink heeft, krijgt een knop om per mail een aanbod te vragen.
   email: "pieter@regoort.me",
