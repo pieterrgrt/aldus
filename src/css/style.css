@@ -437,8 +437,9 @@ main > .filter { display: flex; flex-wrap: wrap; padding-inline: calc(var(--zij)
 }
 .contactformulier textarea { resize: vertical; }
 .contactformulier .knop { justify-self: start; }
-.contactmelding:empty { display: none; }
-.contactmelding { font: 700 1.0625rem/1.4 var(--sans); margin-top: var(--ruimte); }
+.contactmelding { font: 700 1.0625rem/1.4 var(--sans); }
+.contactmelding:empty { margin: 0; }
+.contactmelding:not(:empty) { margin-top: var(--ruimte); }
 
 /* ── Contact ───────────────────────────────────────────────────────── */
 .bestellen .meta { margin-top: var(--ruimte); }

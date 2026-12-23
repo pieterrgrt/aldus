@@ -14,8 +14,11 @@ formulier.addEventListener("submit", async (event) => {
       body: JSON.stringify(Object.fromEntries(new FormData(formulier))),
     });
     const { fout } = await antwoord.json();
-    if (antwoord.ok) formulier.hidden = true;
     melding.textContent = antwoord.ok ? "Je bericht is verstuurd. Het antwoord komt per mail." : fout;
+    if (antwoord.ok) {
+      melding.focus(); // de knop met de focus verdwijnt
+      formulier.hidden = true;
+    }
   } catch {
     melding.textContent = `Je bericht is niet verstuurd. Probeer het later opnieuw of mail naar ${formulier.dataset.email}.`;
   } finally {

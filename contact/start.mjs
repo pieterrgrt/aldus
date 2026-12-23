@@ -7,7 +7,14 @@ if (!SMTP_URL || !MAIL_VAN) {
   process.exit(1);
 }
 // Korter dan de 60 seconden van nginx, zodat de bezoeker onze eigen melding krijgt als de mailserver hangt.
-const url = new URL(SMTP_URL);
+let url;
+try {
+  url = new URL(SMTP_URL);
+} catch {
+  // De fout van URL zelf bevat het hele adres, met wachtwoord; die hoort niet in het logboek.
+  console.error("SMTP_URL is geen geldig adres. Schrijf leestekens in het wachtwoord als %-code.");
+  process.exit(1);
+}
 for (const [naam, ms] of [["connectionTimeout", 10000], ["greetingTimeout", 10000], ["socketTimeout", 20000]]) {
   if (!url.searchParams.has(naam)) url.searchParams.set(naam, ms);
 }
