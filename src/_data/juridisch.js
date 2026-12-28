@@ -8,7 +8,7 @@ export default {
   handelsnaam: "Aldus Lab",
   email: "pieter@regoort.me",
   kvk: "",
-  btw: "",
+  btw: "NL003771174B98",
   // Bezoekadres of vestigingsadres, als één regel: "Straat 1, 1234 AB Plaats, Nederland".
   adres: "",
 
