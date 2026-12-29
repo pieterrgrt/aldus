@@ -56,7 +56,15 @@ export default {
       regel: "Data Act, art. 29",
       uitleg: "Tot die dag mogen aanbieders nog verlaagde kosten rekenen.",
       bron: "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
-      stuk: "eigen-ai-werkomgeving",
+      stuk: "cloud-12-januari",
+    },
+    {
+      datum: new Date("2027-01-18"),
+      titel: "AVG-register alleen nog bij hoog risico",
+      regel: "AVG, art. 30, lid 5",
+      uitleg: "Voor organisaties waar minder dan duizend mensen werken. Voor een verwerking met een waarschijnlijk hoog risico blijft het register verplicht.",
+      bron: "https://eur-lex.europa.eu/eli/reg/2026/2835/oj",
+      stuk: "register-onder-duizend",
     },
     {
       datum: new Date("2027-08-02"),
